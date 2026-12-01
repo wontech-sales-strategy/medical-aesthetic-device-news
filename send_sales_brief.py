@@ -52,15 +52,16 @@ BG = "#F4F2EF"
 FONT = "'Malgun Gothic','Apple SD Gothic Neo',Arial,sans-serif"
 
 DEFAULT_GROUPS = {
-    "클래시스": ["클래시스", "Classys", "CLASSYS", "슈링크", "Shurink", "울트라포머", "Ultraformer", "볼뉴머", "Volnewmer", "쿼드세이"],
-    "제이시스메디칼": ["제이시스", "Jeisys", "덴서티", "포텐자", "Potenza", "리니어지", "LinearZ"],
+    "클래시스": ["클래시스", "Classys", "CLASSYS", "슈링크", "Shurink", "울트라포머", "Ultraformer", "볼뉴머", "Volnewmer", "쿼드세이", "포트라", "울핏", "스카이저", "리팟", "펜토", "클라투", "시크릿 듀오"],
+    "제이시스메디칼": ["제이시스", "Jeisys", "덴서티", "포텐자", "Potenza", "리니어지", "LinearZ", "덴서티 누아", "트라이빔", "셀렉V"],
     "루트로닉·사이노슈어": ["루트로닉", "Lutronic", "사이노슈어", "Cynosure", "세르프", "XERF", "피코플러스", "PicoPlus"],
     "멀츠 (울쎄라)": ["멀츠", "Merz", "울쎄라", "Ultherapy"],
     "솔타 (써마지)": ["솔타", "Solta", "써마지", "Thermage", "프락셀", "Fraxel"],
     "인모드": ["인모드", "InMode", "모피어스", "Morpheus8"],
-    "비올메디컬": ["비올", "VIOL", "실펌", "Sylfirm", "셀리뉴"],
-    "하이로닉": ["하이로닉", "Hironic", "더블로", "Doublo", "브이로", "V-RO"],
+    "비올메디컬": ["비올", "VIOL", "실펌", "Sylfirm", "셀리뉴", "스칼렛", "실펌X", "Sylfirm X"],
+    "하이로닉": ["하이로닉", "Hironic", "더블로", "Doublo", "브이로", "V-RO", "실크로", "더블로 골드", "피코하이", "미글로우", "시너젯", "플라소닉", "울트라베라"],
     "아스테라시스": ["아스테라시스", "Asterasys", "리프테라", "Liftera", "쿨페이즈", "쿨소닉"],
+    "레이저옵텍": ["레이저옵텍", "Laseroptek", "헬리오스", "HELIOS", "피콜로", "PicoLO", "바스큐라", "VASCURA", "스컬피오", "SCULPIO"],
 }
 PRIORITY_CATS = {"신제품·출시": 3, "인허가·규제": 3, "시장동향": 2, "글로벌사업": 2, "학회·임상": 1}
 
@@ -666,10 +667,29 @@ def kpi_strip(cells):
         f'<td width="{100 // len(cells)}%" valign="top" style="padding:14px 6px;text-align:center;vertical-align:top;border-right:1px solid {LINE}">'
         f'<div style="font:400 11px {FONT};color:{SUB}">{e(c[0])}</div>'
         f'<div style="font:800 22px {FONT};color:{OR if c[2] else INK};margin-top:4px">{e(c[1])}</div>'
-        + (f'<table role="presentation" align="center" cellpadding="0" cellspacing="0" style="margin-top:5px"><tr><td style="text-align:left;font:700 11px/1.6 {FONT};color:{INK}">{c[3]}</td></tr></table>' if len(c) > 3 and c[3] else "")
+        + (f'<table role="presentation" align="center" cellpadding="0" cellspacing="0" style="margin-top:5px"><tr><td style="text-align:left;white-space:nowrap;font:700 11px/1.6 {FONT};color:{INK}">{c[3]}</td></tr></table>' if len(c) > 3 and c[3] else "")
         + '</td>'
         for c in cells)
     return f'<tr><td style="padding:18px 32px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}"><tr>{tds}</tr></table></td></tr>'
+
+
+def sns_cell():
+    """'SNS 언급' 칸 (이번 실행의 임시 폴더에서만 읽음, 저장하지 않음). 없으면 None."""
+    path = os.path.join(os.environ.get("RUNNER_TEMP", ""), "sns_buzz.json")
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    o, c = d.get("own", {}), d.get("comp", {})
+    o_n = (o.get("blog") or 0) + (o.get("youtube") or 0)
+    c_n = (c.get("blog") or 0) + (c.get("youtube") or 0)
+    parts = [f"블로그 <b style=\"color:{OR}\">{o.get('blog', 0):,}</b>"]
+    if d.get("youtube_on"):
+        parts.append(f"유튜브 <b style=\"color:{OR}\">{o.get('youtube') or 0:,}</b>")
+    note = "<br>".join("• " + x for x in parts)
+    if o_n + c_n:
+        note += f"<br>• 브랜드 Share <b style=\"color:{OR}\">{o_n / (o_n + c_n) * 100:.1f}%</b>"
+    return (f"SNS 언급 · {d.get('days', 7)}일", f"{o_n:,}건", True, note)
 
 
 def mini_bars(hist, color=OR):
@@ -811,6 +831,7 @@ def build(cfg, now):
         ("원텍 언급 · 7일", f"{k_own:,}건", True,
          (f"• 전체 중 <b style=\"color:{OR}\">{k_own / k_total * 100:.1f}%</b><br>• 브랜드 Share <b style=\"color:{OR}\">{k_own / (k_own + k_comp) * 100:.1f}%</b>"
           if k_total and (k_own + k_comp) else "")),
+    ] + ([sc] if (sc := sns_cell()) else []) + [
         ("해외 기사 · 7일", f"{k_ov:,}건", False),
     ]))
 
@@ -818,6 +839,7 @@ def build(cfg, now):
     use_ai_issues = bool(ai and len(ai.get("issues") or []) >= 2)
     brief = brief_box(week, k_own, k_comp)
     rows.append(brief)
+    buzz = ""
     sec_no = iter(f"{i:02d}" for i in range(1, 20))
     rows.append(section(next(sec_no), "Today’s Top 3",
                         "AI 요약" if use_ai_issues else "회사별 대표 기사"))
@@ -945,7 +967,10 @@ def build(cfg, now):
 
     toc = toc_row(rows)
     if toc:
-        rows.insert(rows.index(brief) + 1 if brief in rows else 2, toc)
+        at = rows.index(brief) + 1 if brief in rows else 2
+        if buzz and buzz in rows:
+            at += 1  # 블로그 언급 줄 다음에 목차
+        rows.insert(at, toc)
     body = "".join(rows)
     # 휴대폰에서 좌우 여백 줄이기 (지원하는 메일 앱에서만 적용, PC 메일은 그대로)
     body = re.sub(r'<td([^>]*?) style="padding:(\S+) 32px', r'<td\1 class="px" style="padding:\2 32px', body)
