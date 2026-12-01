@@ -679,6 +679,17 @@ def kpi_strip(cells):
     return f'<tr><td style="padding:18px 32px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}"><tr>{tds}</tr></table></td></tr>'
 
 
+def wow(cur, prev):
+    """'전주 대비' 한 줄 (전주 자료가 없으면 빈칸). 증가는 빨강▲, 감소는 파랑▼ (주가 표와 같은 색)."""
+    if not prev:
+        return ""
+    d = cur - prev
+    if d == 0:
+        return f'<span style="color:{MUTED};font-weight:400">전주 대비 –</span>'
+    col, mark = ("#E03131", "▲") if d > 0 else ("#1C7ED6", "▼")
+    return f'<span style="font-weight:400;color:{SUB}">전주 대비</span> <b style="color:{col}">{mark}{abs(d):,}</b>'
+
+
 def sns_data():
     """이번 실행의 임시 폴더(RUNNER_TEMP)에서만 읽음. 저장소·대시보드에는 남기지 않음. 없으면 None."""
     path = os.path.join(os.environ.get("RUNNER_TEMP", ""), "sns_buzz.json")
@@ -912,6 +923,11 @@ def build(cfg, now):
     k_comp = sum(1 for i in week if i.get("competitor_mentions") or i.get("competitor_company_mentions") or i.get("competitor_product_mentions"))
     k_own = sum(1 for i in week if i.get("own_brand_mentions") or i.get("own_company_mentions") or i.get("own_product_mentions"))
     k_ov = sum(1 for i in week if i.get("is_overseas"))
+    # 전주(8~14일 전) 같은 기준 건수 → 상단 숫자 칸의 '전주 대비'
+    pw_since = now - timedelta(days=14)
+    prev_wk = [i for i in news if pub_dt(i) is not None and pw_since <= pub_dt(i) < wk_since]
+    p_comp = sum(1 for i in prev_wk if i.get("competitor_mentions") or i.get("competitor_company_mentions") or i.get("competitor_product_mentions"))
+    p_own = sum(1 for i in prev_wk if i.get("own_brand_mentions") or i.get("own_company_mentions") or i.get("own_product_mentions"))
     items = dedupe(items)
     # 써지컬 전용 기사는 '써지컬 동향' 섹션으로 따로 모음 (기존 경쟁사·해외 섹션은 에스테틱 범위 그대로)
     surg_all = [i for i in items if i.get("segments") == ["써지컬"]]
@@ -983,8 +999,9 @@ def build(cfg, now):
     sns = sns_data()
     rows.append(kpi_strip([
         ("수집 기사 · 최근 7일", f"{k_total:,}건", False, "", True),
-        ("경쟁사 언급 · 7일", f"{k_comp:,}건", False),
+        ("경쟁사 언급 · 7일", f"{k_comp:,}건", False, wow(k_comp, p_comp)),
         ("원텍 언급 · 7일", f"{k_own:,}건", True,
+         (("• " + w_own + "<br>") if (w_own := wow(k_own, p_own)) else "") +
          (f"• 전체 중 <b style=\"color:{OR}\">{k_own / k_total * 100:.1f}%</b><br>• 브랜드 Share <b style=\"color:{OR}\">{k_own / (k_own + k_comp) * 100:.1f}%</b>"
           if k_total and (k_own + k_comp) else "")),
     ] + ([sc] if (sc := sns_cell(sns)) else []) + [
@@ -1017,11 +1034,23 @@ def build(cfg, now):
         rows.append(section(next(sec_no), "SNS 브랜드 버즈", f"{'·'.join((sns.get('windows') or ['7']))}일 · 블로그{'·유튜브' if sns.get('youtube_on') else ''}"))
         rows.append(sns_html)
 
-    # ② 경쟁사 주가
-    stocks = load_json("stocks.json", {})
-    if stocks.get("items"):
-        rows.append(section(next(sec_no), "주요 경쟁사 주가", "종가 기준"))
-        rows.append(stock_table(stocks))
+    # ② 경쟁사
+    rows.append(section(next(sec_no), "경쟁사 동향", f"{len(comp_groups)}개사", more_link(dash, {"seg": "에스테틱"})))
+    if comp_groups:
+        for name, its, total in comp_groups:
+            rows.append(group_header(name, total))
+            for i in its:
+                rows.append(article(i, info.get(i["link"])))
+    else:
+        rows.append(empty("최근 경쟁사 관련 기사가 없습니다."))
+
+    # ③ 원텍
+    rows.append(section(next(sec_no), "원텍 언급 기사", f"{own_total}건 중 {len(own)}건", more_link(dash, {"q": "원텍"})))
+    if own:
+        for i in own:
+            rows.append(article(i, info.get(i["link"]), accent=True))
+    else:
+        rows.append(empty("최근 원텍 언급 기사가 없습니다."))
 
     # ③ 경쟁사 신규 인허가 (새 허가가 있을 때만)
     reg = load_json("regulatory.json", {})
@@ -1035,6 +1064,30 @@ def build(cfg, now):
         rows.append(section(next(sec_no), "경쟁사 주요 공시", "DART · 어제 접수분" if now.weekday() else "DART · 금요일 이후"))
         rows.append(disc_html)
 
+    # 써지컬 (홀린원·베인케어·벨라도나·스카힐·엘리제 시장)
+    rows.append(section(next(sec_no), "써지컬 동향", f"비뇨·정맥·여성·통증 · {surg_span}", more_link(dash, {"seg": "써지컬"})))
+    if surg_groups:
+        for name, its, total in surg_groups:
+            rows.append(group_header(name, total))
+            for i in its:
+                rows.append(article(i, info.get(i["link"])))
+    else:
+        rows.append(empty("최근 7일 써지컬 관련 기사가 없습니다."))
+
+    # ④ 해외
+    rows.append(section(next(sec_no), "해외 시장 소식", f"{len(seen_c)}개국"))
+    if ov_pick:
+        for i in ov_pick:
+            rows.append(article(i, info.get(i["link"])))
+    else:
+        rows.append(empty("최근 해외 기사가 없습니다."))
+
+    # ② 경쟁사 주가
+    stocks = load_json("stocks.json", {})
+    if stocks.get("items"):
+        rows.append(section(next(sec_no), "주요 경쟁사 주가", "종가 기준"))
+        rows.append(stock_table(stocks))
+
     # ④ 글로벌 시장 지역 비중 (대시보드 지도와 동일, 공개 자료만)
     market = load_json("market_regions.json", {})
     if market.get("regions"):
@@ -1047,42 +1100,6 @@ def build(cfg, now):
         if own_share:
             rows.append(region_compare(market, own_share))
             rows.append(f'<tr><td style="padding:0 32px 6px">{map_caption(market, cfg.get("telegram", {}).get("dashboard_url", ""), False)}</td></tr>')
-
-    # ② 경쟁사
-    rows.append(section(next(sec_no), "경쟁사 동향", f"{len(comp_groups)}개사", more_link(dash, {"seg": "에스테틱"})))
-    if comp_groups:
-        for name, its, total in comp_groups:
-            rows.append(group_header(name, total))
-            for i in its:
-                rows.append(article(i, info.get(i["link"])))
-    else:
-        rows.append(empty("최근 경쟁사 관련 기사가 없습니다."))
-
-    # 써지컬 (홀린원·베인케어·벨라도나·스카힐·엘리제 시장)
-    rows.append(section(next(sec_no), "써지컬 동향", f"비뇨·정맥·여성·통증 · {surg_span}", more_link(dash, {"seg": "써지컬"})))
-    if surg_groups:
-        for name, its, total in surg_groups:
-            rows.append(group_header(name, total))
-            for i in its:
-                rows.append(article(i, info.get(i["link"])))
-    else:
-        rows.append(empty("최근 7일 써지컬 관련 기사가 없습니다."))
-
-    # ③ 원텍
-    rows.append(section(next(sec_no), "원텍 언급 기사", f"{own_total}건 중 {len(own)}건", more_link(dash, {"q": "원텍"})))
-    if own:
-        for i in own:
-            rows.append(article(i, info.get(i["link"]), accent=True))
-    else:
-        rows.append(empty("최근 원텍 언급 기사가 없습니다."))
-
-    # ④ 해외
-    rows.append(section(next(sec_no), "해외 시장 소식", f"{len(seen_c)}개국"))
-    if ov_pick:
-        for i in ov_pick:
-            rows.append(article(i, info.get(i["link"])))
-    else:
-        rows.append(empty("최근 해외 기사가 없습니다."))
 
     # ⑤ 지표
     rows.append(section(next(sec_no), "시장 지표", "공식 통계·공시 기준"))
@@ -1103,7 +1120,7 @@ def build(cfg, now):
         if t.date() >= now.date() and s.date() <= (now + timedelta(days=int(se.get("event_days", 21)))).date():
             upcoming.append((s, t, ev))
     upcoming.sort(key=lambda x: x[0])
-    rows.append(section(next(sec_no), "다가오는 학회·전시회", f"향후 {se.get('event_days', 21)}일"))
+    rows.append(section(next(sec_no), "다가오는 학회·전시회", f"향후 {se.get('event_days', 21)}일", more_link(dash, anchor="calTitle")))
     if upcoming:
         trs = "".join(
             f'<tr><td style="padding:10px 12px;border-bottom:1px solid {LINE};font:800 12px {FONT};color:{OR};white-space:nowrap">{s:%m.%d}{"–" + t.strftime("%m.%d") if t != s else ""}</td>'
