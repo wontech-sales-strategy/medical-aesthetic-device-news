@@ -258,6 +258,9 @@ def save_news(items):
     # 2차: AI 검수에서 '무관'으로 판정된 기사 제외
     ai_check(merged, cfg)
     merged = [v for v in merged if v.get("ai_ok") is not False]
+    # 3차: 새로 넣은 경쟁 제품 검색어로만 들어온 기사는 AI가 '관련 있음'으로 확인한 것만 노출
+    strict = {k.lower() for k in cfg.get("relevance", {}).get("ai_required_keywords", [])}
+    merged = [v for v in merged if (v.get("matched_keyword") or "").lower() not in strict or v.get("ai_ok") is True]
 
     for path in (DATA_PATH, DOCS_DATA_PATH):
         os.makedirs(os.path.dirname(path), exist_ok=True)

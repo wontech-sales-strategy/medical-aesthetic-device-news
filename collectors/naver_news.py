@@ -57,7 +57,7 @@ def run():
             title = strip_html(raw.get("title", ""))
             description = strip_html(raw.get("description", ""))
             link = raw.get("originallink") or raw.get("link")
-            if not link:
+            if not link or link in collected:  # 먼저 찾은 검색어 기준 유지 (기존 검색어로도 잡힌 기사는 추가 검수 대상 아님)
                 continue
             combined = f"{title} {description}"
             if kw.lower() not in combined.lower():
@@ -162,24 +162,33 @@ def sns_buzz(cfg, client_id, client_secret):
     headers = {"X-Naver-Client-Id": client_id, "X-Naver-Client-Secret": client_secret}
     yt_key = os.environ.get("YOUTUBE_API_KEY")
 
+    aliases = sb.get("aliases", {})
+
     def side(terms, yt_terms):
-        blog, yt, capped = set(), set(), []
+        """전체(중복 글 1건으로) + 브랜드별(한글·영문 표기를 한 브랜드로 묶음) 건수. 글 내용·링크는 건수 계산 후 버림."""
+        blog, yt, capped, brands = set(), set(), [], {}
         for t in terms:
             b, c = _blog_count(t, headers, since, own_company)
             blog |= b
+            brands.setdefault(aliases.get(t, t), [set(), set()])[0].update(b)
             if c:
                 capped.append(t)
         if yt_key:
             for t in yt_terms:
-                yt |= _youtube_count(t, yt_key, since_iso, own_company)
-        return {"blog": len(blog), "youtube": len(yt) if yt_key else None, "capped": capped}
+                v = _youtube_count(t, yt_key, since_iso, own_company)
+                yt |= v
+                brands.setdefault(aliases.get(t, t), [set(), set()])[1].update(v)
+        return {"blog": len(blog), "youtube": len(yt) if yt_key else None, "capped": capped,
+                "brands": {k: {"blog": len(b), "youtube": len(y) if yt_key else None}
+                           for k, (b, y) in brands.items() if b or y}}
 
     data = {"days": days, "own": side(own, sb.get("youtube_own", own)),
             "comp": side(comps, sb.get("youtube_competitors", comps)), "youtube_on": bool(yt_key),
             "own_terms": own, "comp_terms": comps}
     with open(os.path.join(out_dir, "sns_buzz.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
-    print(f"[SNS] 최근 {days}일 원텍 {data['own']} / 경쟁 {data['comp']}")
+    print(f"[SNS] 최근 {days}일 원텍 블로그 {data['own']['blog']}·유튜브 {data['own']['youtube']} / "
+          f"경쟁 블로그 {data['comp']['blog']}·유튜브 {data['comp']['youtube']} / 1,000건 상한 도달: {data['own']['capped'] + data['comp']['capped']}")
 
 
 if __name__ == "__main__":

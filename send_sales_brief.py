@@ -673,16 +673,25 @@ def kpi_strip(cells):
     return f'<tr><td style="padding:18px 32px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}"><tr>{tds}</tr></table></td></tr>'
 
 
-def sns_cell():
-    """'SNS 언급' 칸 (이번 실행의 임시 폴더에서만 읽음, 저장하지 않음). 없으면 None."""
+def sns_data():
+    """이번 실행의 임시 폴더(RUNNER_TEMP)에서만 읽음. 저장소·대시보드에는 남기지 않음. 없으면 None."""
     path = os.path.join(os.environ.get("RUNNER_TEMP", ""), "sns_buzz.json")
     try:
-        d = json.load(open(path, encoding="utf-8"))
+        return json.load(open(path, encoding="utf-8"))
     except (OSError, ValueError):
         return None
+
+
+def _sns_n(x):
+    return (x.get("blog") or 0) + (x.get("youtube") or 0)
+
+
+def sns_cell(d):
+    """KPI 'SNS 언급' 칸."""
+    if not d:
+        return None
     o, c = d.get("own", {}), d.get("comp", {})
-    o_n = (o.get("blog") or 0) + (o.get("youtube") or 0)
-    c_n = (c.get("blog") or 0) + (c.get("youtube") or 0)
+    o_n, c_n = _sns_n(o), _sns_n(c)
     parts = [f"블로그 <b style=\"color:{OR}\">{o.get('blog', 0):,}</b>"]
     if d.get("youtube_on"):
         parts.append(f"유튜브 <b style=\"color:{OR}\">{o.get('youtube') or 0:,}</b>")
@@ -690,6 +699,72 @@ def sns_cell():
     if o_n + c_n:
         note += f"<br>• 브랜드 Share <b style=\"color:{OR}\">{o_n / (o_n + c_n) * 100:.1f}%</b>"
     return (f"SNS 언급 · {d.get('days', 7)}일", f"{o_n:,}건", True, note)
+
+
+def sns_detail(d, top=10):
+    """'SNS 언급 상세': 채널별 원텍·경쟁 건수, 브랜드 순위, 직접 확인용 검색 링크. 건수만 사용(글 내용·링크 미보관)."""
+    if not d:
+        return ""
+    from urllib.parse import quote
+    o, c, yt_on, days = d.get("own", {}), d.get("comp", {}), d.get("youtube_on"), d.get("days", 7)
+    o_n, c_n = _sns_n(o), _sns_n(c)
+    if not o_n + c_n:
+        return ""
+    pct = lambda a, b: f"{a / b * 100:.1f}%" if b else "-"
+    td = f"padding:8px 12px;border-top:1px solid {LINE};font:400 13px {FONT};color:{INK}"
+    th = f"padding:8px 12px;font:700 11px {FONT};color:{SUB};background:{BG}"
+    chans = [("네이버 블로그", "blog")] + ([("유튜브", "youtube")] if yt_on else [])
+    ch_rows = "".join(
+        f'<tr><td style="{td}">{n}</td><td align="right" style="{td};font-weight:700;color:{OR}">{o.get(k) or 0:,}</td>'
+        f'<td align="right" style="{td}">{c.get(k) or 0:,}</td><td align="right" style="{td};font-weight:700">{pct(o.get(k) or 0, (o.get(k) or 0) + (c.get(k) or 0))}</td></tr>'
+        for n, k in chans)
+    ch_rows += (f'<tr><td style="{td};font-weight:700">합계</td><td align="right" style="{td};font-weight:800;color:{OR}">{o_n:,}</td>'
+                f'<td align="right" style="{td};font-weight:700">{c_n:,}</td><td align="right" style="{td};font-weight:800;color:{OR}">{pct(o_n, o_n + c_n)}</td></tr>')
+    chan_tbl = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">'
+                f'<tr><td style="{th}">채널</td><td align="right" style="{th}">원텍</td><td align="right" style="{th}">경쟁사</td><td align="right" style="{th}">원텍 Share</td></tr>{ch_rows}</table>')
+
+    # 브랜드 순위: 경쟁 브랜드 + 원텍(전체 합) 한 줄
+    rank = [(k, _sns_n(v), v, False) for k, v in (c.get("brands") or {}).items()]
+    rank.append(("원텍 (전 제품)", o_n, o, True))
+    rank.sort(key=lambda x: -x[1])
+    own_pos = next(i for i, r in enumerate(rank, 1) if r[3])
+    shown = rank[:top] + ([r for r in rank[top:] if r[3]])
+    yt_col = lambda v: f'<td align="right" style="{td}">{v.get("youtube") or 0:,}</td>' if yt_on else ""
+    rk_rows = "".join(
+        f'<tr style="{"background:" + OR_SOFT if own else ""}"><td style="{td};color:{MUTED};width:28px">{rank.index((k, n, v, own)) + 1}</td>'
+        f'<td style="{td};{"font-weight:800;color:" + OR if own else ""}">{e(k)}</td>'
+        f'<td align="right" style="{td}">{v.get("blog") or 0:,}</td>{yt_col(v)}<td align="right" style="{td};font-weight:700">{n:,}</td></tr>'
+        for k, n, v, own in shown)
+    rank_tbl = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE};margin-top:10px">'
+                f'<tr><td style="{th}">#</td><td style="{th}">브랜드 (상위 {top})</td><td align="right" style="{th}">블로그</td>'
+                + (f'<td align="right" style="{th}">유튜브</td>' if yt_on else "") + f'<td align="right" style="{th}">합계</td></tr>{rk_rows}</table>')
+
+    # 원텍 제품별
+    ob = sorted((o.get("brands") or {}).items(), key=lambda x: -_sns_n(x[1]))
+    own_line = " · ".join(f"{e(k)} <b>{_sns_n(v):,}</b>" for k, v in ob if _sns_n(v))
+
+    # 직접 확인용 검색 페이지 링크 (네이버·유튜브 자체 검색 화면, 최근 1주 필터)
+    def links(q):
+        nv = f"https://search.naver.com/search.naver?ssc=tab.blog.all&query={quote(q)}&nso=so%3Add%2Cp%3A1w"
+        yt = f"https://www.youtube.com/results?search_query={quote(q)}&sp=EgIIAw%253D%253D"
+        a = f"color:{OR};text-decoration:none;font-weight:700"
+        return (f'{e(q)} <a href="{nv}" target="_blank" style="{a}">블로그</a>'
+                + (f' · <a href="{yt}" target="_blank" style="{a}">유튜브</a>' if yt_on else ""))
+    top_own = [k for k, v in ob if _sns_n(v) and k != "원텍(회사명)"][:3]
+    link_line = " &nbsp;|&nbsp; ".join(links(q) for q in ["원텍"] + top_own)
+
+    capped = (o.get("capped") or []) + (c.get("capped") or [])
+    return f"""
+<tr><td style="padding:0 32px 6px">
+ <div style="font:700 13px/1.7 {FONT};color:{INK};margin-bottom:8px">최근 {days}일 브랜드 언급 <b>{o_n + c_n:,}건</b> 중 원텍 <b style="color:{OR}">{o_n:,}건</b> ({pct(o_n, o_n + c_n)}) · 브랜드 순위 <b style="color:{OR}">{own_pos}위</b> / {len(rank)}개</div>
+ {chan_tbl}
+ {rank_tbl}
+ {f'<div style="font:400 12px/1.7 {FONT};color:{INK};margin-top:10px"><b>원텍 제품별</b> &nbsp;{own_line}</div>' if own_line else ''}
+ <div style="font:400 12px/1.7 {FONT};color:{INK};margin-top:6px"><b>글 직접 보기</b> &nbsp;{link_line}</div>
+ <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: 네이버 검색 API(블로그){', YouTube Data API' if yt_on else ''} · 핸드북 기준 에스테틱 제품명이 제목·요약에 들어간 글 수 · 한 글에 여러 브랜드가 나오면 브랜드별로 각각 셈(합계는 1건)
+ {' · 유튜브는 대표 브랜드만, 검색어당 최신 50개까지 확인' if yt_on else ''} · '글 직접 보기'는 네이버·유튜브 검색 화면(최근 1주)이라 집계 건수와 다를 수 있음{(' · 1,000건 상한 도달: ' + e(', '.join(capped))) if capped else ''}</div>
+ <div style="font:700 11px/1.6 {FONT};color:{SUB};margin-top:4px">※ SNS 집계는 내부 공유용으로 이 메일에만 제공되며, 외부에 공개된 대시보드에는 게시하지 않습니다.</div>
+</td></tr>"""
 
 
 def mini_bars(hist, color=OR):
@@ -825,13 +900,14 @@ def build(cfg, now):
  <div style="font:800 26px {FONT};color:#fff;margin-top:18px;letter-spacing:-0.3px">Sales Morning Brief</div>
  <div style="font:400 12px {FONT};color:#fff;opacity:.9;margin-top:4px">미용·수술용 의료기기 시장 · 경쟁사 · 해외 동향 &nbsp;|&nbsp; 영업전략팀</div>
 </td></tr>""")
+    sns = sns_data()
     rows.append(kpi_strip([
         ("수집 기사 · 최근 7일", f"{k_total:,}건", False),
         ("경쟁사 언급 · 7일", f"{k_comp:,}건", False),
         ("원텍 언급 · 7일", f"{k_own:,}건", True,
          (f"• 전체 중 <b style=\"color:{OR}\">{k_own / k_total * 100:.1f}%</b><br>• 브랜드 Share <b style=\"color:{OR}\">{k_own / (k_own + k_comp) * 100:.1f}%</b>"
           if k_total and (k_own + k_comp) else "")),
-    ] + ([sc] if (sc := sns_cell()) else []) + [
+    ] + ([sc] if (sc := sns_cell(sns)) else []) + [
         ("해외 기사 · 7일", f"{k_ov:,}건", False),
     ]))
 
@@ -854,6 +930,12 @@ def build(cfg, now):
 </td></tr>""")
     if not issues:
         rows.append(empty("오늘은 특기할 이슈가 없습니다."))
+
+    # SNS 브랜드 버즈 (아침 정기 발송에서만 집계됨) — Top 3 바로 다음
+    sns_html = sns_detail(sns)
+    if sns_html:
+        rows.append(section(next(sec_no), "SNS 브랜드 버즈", f"최근 {sns.get('days', 7)}일 · 블로그{'·유튜브' if sns.get('youtube_on') else ''}"))
+        rows.append(sns_html)
 
     # ② 경쟁사 주가
     stocks = load_json("stocks.json", {})
