@@ -388,14 +388,17 @@ def more_link(dash, query="", anchor="newsTop"):
 
 
 def section(num, title, sub="", more=""):
-    more_html = (f'<br><a href="{e(more)}" style="font:700 11px {FONT};color:{OR};text-decoration:none">대시보드에서 더 보기 →</a>'
+    """섹션 제목: 왼쪽 번호·제목, 오른쪽 한 줄(설명 + '더 보기' 작은 버튼)."""
+    more_html = (f'<a href="{e(more)}" target="_blank" style="display:inline-block;margin-left:8px;padding:3px 9px;border:1px solid {OR};'
+                 f'border-radius:10px;font:700 10px {FONT};color:{OR};text-decoration:none;white-space:nowrap">대시보드 →</a>'
                  if more else "")
     return f"""<!--SEC:{e(title)}-->
-<tr><td style="padding:30px 32px 10px">
+<tr><td style="padding:34px 32px 12px">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-    <td style="font:800 11px {FONT};color:{OR};letter-spacing:1px;width:28px;vertical-align:middle">{num}</td>
-    <td style="font:800 17px {FONT};color:{INK};vertical-align:middle">{e(title)}</td>
-    <td align="right" style="font:400 11px {FONT};color:{MUTED};vertical-align:middle;line-height:1.6">{e(sub)}{more_html}</td>
+    <td style="vertical-align:bottom;white-space:nowrap">
+      <span style="display:inline-block;font:800 11px {FONT};color:#fff;background:{OR};border-radius:3px;padding:2px 6px;margin-right:9px;vertical-align:3px">{num}</span><span style="font:800 18px {FONT};color:{INK};letter-spacing:-0.3px">{e(title)}</span>
+    </td>
+    <td align="right" style="font:400 11px {FONT};color:{MUTED};vertical-align:bottom;padding-bottom:2px"><span class="hide-sm">{e(sub)}</span>{more_html}</td>
   </tr></table>
   <div style="height:2px;background:{INK};margin-top:10px;line-height:2px;font-size:0">&nbsp;</div>
 </td></tr>"""
@@ -416,18 +419,18 @@ def article(i, info=None, accent=False):
 <tr><td style="padding:0 32px 12px">
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid {LINE};border-left:3px solid {border};background:#fff">
   <tr><td style="padding:14px 16px">
-   <a href="{e(i.get('link'))}" target="_blank" style="font:700 14px/1.45 {FONT};color:{INK};text-decoration:none">{tag}{e(title)}</a>
+   <a href="{e(i.get('link'))}" target="_blank" style="font:700 15px/1.5 {FONT};color:{INK};text-decoration:none;letter-spacing:-0.2px">{tag}{e(title)}</a>
    {f'<div style="font:400 11px {FONT};color:{MUTED};margin-top:3px">{e(orig)}</div>' if orig else ''}
    <div style="font:400 11px {FONT};color:{MUTED};margin-top:5px">{e(i.get('source'))} · {fmt_date(i)}{f' · 유사 보도 {i["_dup"]}건' if i.get('_dup') else ''}</div>
-   {f'<div style="font:400 13px/1.65 {FONT};color:#333;margin-top:8px">{e(summ)}</div>' if summ else ''}
+   {f'<div style="font:400 13px/1.7 {FONT};color:{SUB};margin-top:8px">{e(summ)}</div>' if summ else ''}
    {f'<div style="margin-top:9px;background:{OR_SOFT};padding:8px 11px;font:400 12px/1.6 {FONT};color:#7a2a07"><b style="color:{OR}">▶ 영업 포인트</b>&nbsp; {e(point)}</div>' if point else ''}
   </td></tr>
  </table>
 </td></tr>"""
 
 
-TOC_SHORT = {"Today’s Top 3": "Top 3", "주요 경쟁사 주가": "주가", "🔔 경쟁사 신규 인허가": "신규 인허가",
-             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "📑 경쟁사 주요 공시": "공시",
+TOC_SHORT = {"Today’s Top 3": "Top 3", "주요 경쟁사 주가": "주가", "경쟁사 신규 인허가": "신규 인허가",
+             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
              "다가오는 학회·전시회": "학회·전시회"}
 
 
@@ -661,10 +664,13 @@ def empty(msg):
     return f'<tr><td style="padding:0 32px 12px"><div style="border:1px solid {LINE};background:#fff;padding:14px 16px;font:400 13px {FONT};color:{MUTED}">{e(msg)}</div></td></tr>'
 
 
+HIDE_SM = ' class="hide-sm"'
+
+
 def kpi_strip(cells):
-    """cells: (제목, 값, 강조 여부[, 아래 작은 글씨])"""
+    """cells: (제목, 값, 강조 여부[, 아래 작은 글씨[, 휴대폰에서 숨김]])"""
     tds = "".join(
-        f'<td width="{100 // len(cells)}%" valign="top" style="padding:14px 6px;text-align:center;vertical-align:top;border-right:1px solid {LINE}">'
+        f'<td{HIDE_SM if len(c) > 4 and c[4] else ""} width="{100 // len(cells)}%" valign="top" style="padding:14px 6px;text-align:center;vertical-align:top;border-right:1px solid {LINE}">'
         f'<div style="font:400 11px {FONT};color:{SUB}">{e(c[0])}</div>'
         f'<div style="font:800 22px {FONT};color:{OR if c[2] else INK};margin-top:4px">{e(c[1])}</div>'
         + (f'<table role="presentation" align="center" cellpadding="0" cellspacing="0" style="margin-top:5px"><tr><td style="text-align:left;white-space:nowrap;font:700 11px/1.6 {FONT};color:{INK}">{c[3]}</td></tr></table>' if len(c) > 3 and c[3] else "")
@@ -708,8 +714,18 @@ def sns_cell(d):
     return (f"SNS 언급 · {w}일", f"{_fmt(o_n, o_cap)}건", True, note)
 
 
+def _bar(pct_, color=OR, h=6):
+    """메일용 가로 막대 (표 셀 배경으로 그려 Outlook에서도 보이게)."""
+    p = max(0, min(100, round(pct_)))
+    if p == 0:
+        return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="background:{LINE};height:{h}px;line-height:{h}px;font-size:0">&nbsp;</td></tr></table>'
+    rest = f'<td style="background:{LINE};height:{h}px;line-height:{h}px;font-size:0">&nbsp;</td>' if p < 100 else ""
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+            f'<td width="{p}%" style="background:{color};height:{h}px;line-height:{h}px;font-size:0">&nbsp;</td>{rest}</tr></table>')
+
+
 def sns_detail(d, top=10):
-    """'SNS 브랜드 버즈': 기간별(1·7·30일) 원텍·경쟁 건수와 Share, 채널별, 브랜드 순위, 직접 확인용 검색 링크.
+    """'SNS 브랜드 버즈': 기간별(1·7·30일) 원텍 Share 카드, 채널별, 브랜드 순위(막대), 원텍 제품별, 직접 확인용 검색 링크.
     건수만 사용(글 내용·링크 미보관)."""
     if not d:
         return ""
@@ -720,88 +736,114 @@ def sns_detail(d, top=10):
     c_n, _ = _sns_n(c, base)
     if not o_n + c_n:
         return ""
-    pct = lambda a, b: f"{a / b * 100:.1f}%" if b else "-"
-    td = f"padding:8px 10px;border-top:1px solid {LINE};font:400 13px {FONT};color:{INK}"
-    th = f"padding:8px 10px;font:700 11px {FONT};color:{SUB};background:{BG}"
-    tbl = lambda head, body, mt=10: (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
-                                     f'style="background:#fff;border:1px solid {LINE};margin-top:{mt}px"><tr>{head}</tr>{body}</table>')
-    lab = lambda w: "1일 (어제~)" if w == "1" else f"{w}일"
+    pct = lambda a, b: a / b * 100 if b else 0
+    lab = lambda w: "최근 1일" if w == "1" else f"최근 {w}일"
+    cap_txt = lambda w: "어제 0시~" if w == "1" else ""
+    small = f"font:400 11px/1.5 {FONT};color:{SUB}"
 
-    # 브랜드 순위(기간별): 경쟁 브랜드 + 원텍 전체 한 줄
     def ranking(w):
         r = [(k, *_sns_n(v, w), False) for k, v in (c.get("brands") or {}).items()]
-        r.append(("원텍 (전 제품)", *_sns_n(o, w), True))
+        r.append(("원텍", *_sns_n(o, w), True))
         r.sort(key=lambda x: -x[1])
         return r
 
-    # ① 기간별 요약
-    rows1 = ""
-    for w in wins:
-        (on, ocap), (cn, ccap) = _sns_n(o, w), _sns_n(c, w)
+    def rank_txt(w):
         rk = ranking(w)
         pos = next(i for i, x in enumerate(rk, 1) if x[3])
-        # 한도(+)에 걸린 브랜드가 원텍보다 아래 있으면 실제로는 위일 수 있어 순위를 범위로 표시
-        unsure = sum(1 for x in rk[pos:] if x[2])
-        pos = f"{pos}~{pos + unsure}" if unsure else pos
-        bold = "font-weight:800;" if w == base else ""
-        rows1 += (f'<tr><td style="{td};{bold}">{lab(w)}</td><td align="right" style="{td};font-weight:700;color:{OR}">{_fmt(on, ocap)}</td>'
-                  f'<td align="right" style="{td}">{_fmt(cn, ccap)}</td><td align="right" style="{td};{bold}color:{OR}">{pct(on, on + cn)}</td>'
-                  f'<td align="right" style="{td};{bold}">{pos}위 / {len(rk)}</td></tr>')
-    t1 = tbl(f'<td style="{th}">기간</td><td align="right" style="{th}">원텍</td><td align="right" style="{th}">경쟁사</td>'
-             f'<td align="right" style="{th}">원텍 Share</td><td align="right" style="{th}">브랜드 순위</td>', rows1, 0)
+        unsure = sum(1 for x in rk[pos:] if x[2])  # 한도(+)에 걸린 브랜드가 아래 있으면 범위로
+        return f"{pos}~{pos + unsure}" if unsure else f"{pos}", len(rk)
 
-    # ② 채널별 (기준 기간)
+    # ① 기간별 Share 카드 (기준 기간 강조)
+    cards = ""
+    for j, w in enumerate(wins):
+        (on, ocap), (cn, ccap) = _sns_n(o, w), _sns_n(c, w)
+        pos, n_br = rank_txt(w)
+        hot = w == base
+        pad = f"0 {0 if j == len(wins) - 1 else 4}px 0 {0 if j == 0 else 4}px"
+        cards += (
+            f'<td width="{100 // len(wins)}%" valign="top" style="padding:{pad}">'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{"#fff" if hot else "#FCFBFA"};border:1px solid {OR if hot else LINE};border-top:3px solid {OR if hot else LINE}">'
+            f'<tr><td style="padding:12px 12px 12px">'
+            f'<div style="font:700 11px {FONT};color:{OR if hot else SUB};letter-spacing:.3px">{lab(w)} <span class="hide-sm" style="font-weight:400;color:{MUTED}">{cap_txt(w)}</span></div>'
+            f'<div style="font:800 26px/1.15 {FONT};color:{OR};margin-top:6px;letter-spacing:-.5px">{pct(on, on + cn):.1f}<span style="font-size:15px">%</span></div>'
+            f'<div style="{small};margin-top:1px">원텍 Share</div>'
+            f'<div style="margin-top:8px">{_bar(pct(on, on + cn), OR, 4)}</div>'
+            f'<div style="font:400 11px/1.6 {FONT};color:{INK};margin-top:8px">원텍 <b>{_fmt(on, ocap)}</b> <span class="hide-sm" style="color:{MUTED}">/ 전체 {_fmt(on + cn, ocap or ccap)}</span></div>'
+            f'<div style="font:400 11px/1.6 {FONT};color:{INK}">브랜드 <b style="color:{OR}">{pos}위</b> <span class="hide-sm" style="color:{MUTED}">/ {n_br}개</span></div>'
+            f'</td></tr></table></td>')
+    t1 = f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{cards}</tr></table>'
+
+    # ② 채널별 (기준 기간) — 한 줄 막대
     chans = [("네이버 블로그", "blog")] + ([("유튜브", "youtube")] if yt_on else [])
-    rows2 = ""
+    ch = ""
     for name, k in chans:
         a_, b_ = (o.get(k) or {}).get(base, 0), (c.get(k) or {}).get(base, 0)
-        rows2 += (f'<tr><td style="{td}">{name}</td><td align="right" style="{td};font-weight:700;color:{OR}">{a_:,}</td>'
-                  f'<td align="right" style="{td}">{b_:,}</td><td align="right" style="{td};font-weight:700">{pct(a_, a_ + b_)}</td></tr>')
-    t2 = tbl(f'<td style="{th}">채널 · {base}일</td><td align="right" style="{th}">원텍</td><td align="right" style="{th}">경쟁사</td>'
-             f'<td align="right" style="{th}">원텍 Share</td>', rows2)
+        ch += (f'<tr><td width="92" style="padding:7px 0;font:700 12px {FONT};color:{INK};white-space:nowrap">{name}</td>'
+               f'<td style="padding:7px 10px">{_bar(pct(a_, a_ + b_), OR, 8)}</td>'
+               f'<td width="128" align="right" style="padding:7px 0;font:400 12px {FONT};color:{SUB};white-space:nowrap">'
+               f'<b style="color:{OR}">{pct(a_, a_ + b_):.1f}%</b> · 원텍 {a_:,} / {a_ + b_:,}</td></tr>')
+    t2 = (f'<div style="font:800 12px {FONT};color:{INK};margin:18px 0 4px">채널별 원텍 Share <span style="font-weight:400;color:{MUTED}">· 최근 {base}일</span></div>'
+          f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{ch}</table>')
 
-    # ③ 브랜드 순위 (기준 기간 정렬, 기간별 건수)
+    # ③ 브랜드 순위 (기준 기간 막대 + 1일·30일)
     rk = ranking(base)
+    mx = max([x[1] for x in rk] + [1])
     shown = [(i, x) for i, x in enumerate(rk, 1) if i <= top or x[3]]
-    src = {k: v for k, v in (c.get("brands") or {}).items()}
+    src = c.get("brands") or {}
+    td = f"padding:7px 8px;border-top:1px solid {LINE};font:400 12px {FONT};color:{INK}"
     rows3 = ""
     for i, (k, n, cap, own) in shown:
         v = o if own else src.get(k, {})
-        cells = "".join(f'<td align="right" style="{td};{"font-weight:700" if w == base else ""}">{_fmt(*_sns_n(v, w))}</td>' for w in wins)
-        rows3 += (f'<tr style="{"background:" + OR_SOFT if own else ""}"><td style="{td};color:{MUTED};width:24px">{i}</td>'
-                  f'<td style="{td};{"font-weight:800;color:" + OR if own else ""}">{e(k)}</td>{cells}</tr>')
-    t3 = tbl(f'<td style="{th}">#</td><td style="{th}">브랜드 (상위 {top}, {base}일 기준)</td>'
-             + "".join(f'<td align="right" style="{th}">{lab(w)}</td>' for w in wins), rows3)
+        others = "".join(f'<td class="hide-sm" align="right" style="{td};color:{SUB};white-space:nowrap">{_fmt(*_sns_n(v, w))}</td>'
+                         for w in wins if w != base)
+        rows3 += (f'<tr style="{"background:" + OR_SOFT if own else ""}">'
+                  f'<td align="center" style="{td};width:22px;font-weight:800;color:{OR if own else (INK if i <= 3 else MUTED)}">{i}</td>'
+                  f'<td style="{td};white-space:nowrap;{"font-weight:800;color:" + OR if own else "font-weight:700"}">{e(k)}</td>'
+                  f'<td style="{td};width:42%">{_bar(n / mx * 100, OR if own else "#C9C4BD", 8)}</td>'
+                  f'<td align="right" style="{td};font-weight:800;white-space:nowrap">{_fmt(n, cap)}</td>{others}</tr>')
+    th = f"padding:7px 8px;font:700 10px {FONT};color:{MUTED};letter-spacing:.3px"
+    head_others = "".join(f'<td class="hide-sm" align="right" style="{th}">{"1일" if w == "1" else w + "일"}</td>' for w in wins if w != base)
+    t3 = (f'<div style="font:800 12px {FONT};color:{INK};margin:18px 0 6px">브랜드 언급 순위 <span style="font-weight:400;color:{MUTED}">· 최근 {base}일 상위 {top}</span></div>'
+          f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">'
+          f'<tr style="background:{BG}"><td style="{th}">#</td><td style="{th}">브랜드</td><td style="{th}"></td><td align="right" style="{th}">{base}일</td>{head_others}</tr>{rows3}</table>')
 
-    # 원텍 제품별 (기준 기간)
-    # 이름이 '_'로 시작하는 묶음(예: 모델명 없는 '코스젯' 글)은 원텍 합계에만 넣고 제품별 줄에는 표시하지 않음
+    # ④ 원텍 제품별 (기준 기간) — 칩
     ob = sorted(((k, *_sns_n(v, base)) for k, v in (o.get("brands") or {}).items() if not k.startswith("_")), key=lambda x: -x[1])
-    own_line = " · ".join(f"{e(k)} <b>{_fmt(n, cp)}</b>" for k, n, cp in ob if n)
+    chips = "".join(
+        f'<span style="display:inline-block;margin:0 4px 6px 0;padding:4px 9px;border-radius:12px;background:{OR_SOFT};border:1px solid #FFD9C7;'
+        f'font:400 11px {FONT};color:{INK};white-space:nowrap">{e(k)} <b style="color:{OR}">{_fmt(n, cp)}</b></span>'
+        for k, n, cp in ob if n)
+    t4 = (f'<div style="font:800 12px {FONT};color:{INK};margin:18px 0 8px">원텍 제품별 <span style="font-weight:400;color:{MUTED}">· 최근 {base}일</span></div>{chips}'
+          if chips else "")
 
-    # 직접 확인용 검색 화면 링크 (네이버·유튜브 자체 검색 화면, 최근 1주)
+    # ⑤ 직접 확인용 검색 화면 링크 (네이버·유튜브 자체 검색 화면, 최근 1주)
     def links(q, label=None):
         nv = f"https://search.naver.com/search.naver?ssc=tab.blog.all&query={quote(q)}&nso=so%3Add%2Cp%3A1w"
         yt = f"https://www.youtube.com/results?search_query={quote(q)}&sp=EgIIAw%253D%253D"
-        a = f"color:{OR};text-decoration:none;font-weight:700"
-        return (f'{e(label or q)} <a href="{nv}" target="_blank" style="{a}">블로그</a>'
-                + (f' · <a href="{yt}" target="_blank" style="{a}">유튜브</a>' if yt_on else ""))
+        btn = f"display:inline-block;padding:2px 7px;border:1px solid {OR};border-radius:3px;color:{OR};text-decoration:none;font:700 10px {FONT};margin-left:3px"
+        return (f'<span style="display:inline-block;margin:0 10px 6px 0;font:700 11px {FONT};color:{INK};white-space:nowrap">{e(label or q)}'
+                f'<a href="{nv}" target="_blank" style="{btn}">블로그</a>'
+                + (f'<a href="{yt}" target="_blank" style="{btn}">유튜브</a>' if yt_on else "") + '</span>')
     top_own = [k for k, n, _ in ob if n and not k.startswith("WONTECH")][:3]
     qs = {k: (v.get("q") or k) for k, v in (o.get("brands") or {}).items()}  # 표시는 영문, 검색은 수집에 쓴 검색어(한글)
-    link_line = " &nbsp;|&nbsp; ".join(links(qs.get(k, k), k) for k in ["원텍"] + top_own)
-    rk_pos = next(i for i, x in enumerate(rk, 1) if x[3])
-    any_cap = any(_sns_n(x, w)[1] for x in (o, c) for w in wins)
+    link_line = "".join(links(qs.get(k, k), k) for k in ["원텍"] + top_own)
+    t5 = f'<div style="font:800 12px {FONT};color:{INK};margin:12px 0 8px">글 직접 보기 <span style="font-weight:400;color:{MUTED}">· 네이버·유튜브 검색 화면(최근 1주)</span></div>{link_line}'
 
+    any_cap = any(_sns_n(x, w)[1] for x in (o, c) for w in wins)
+    note = (f'출처: 네이버 검색 API(블로그){", YouTube Data API" if yt_on else ""} · 핸드북 기준 에스테틱 제품명이 제목·요약에 들어간 글 수 · '
+            f'n일 = n일 전 0시 이후 · 한 글에 여러 브랜드가 나오면 브랜드별로 각각 셈(합계는 1건)'
+            + (" · 유튜브는 대표 브랜드만, 검색어당 최근 30일 최신 50개까지 확인" if yt_on else "")
+            + (" · <b>+</b>는 조회 한도(블로그 검색어당 최신 1,000건, 유튜브 50개)에 걸려 실제는 그 이상, 이 때문에 순위가 확정되지 않으면 범위로 표시" if any_cap else "")
+            + " · '글 직접 보기'는 검색 화면이라 집계 건수와 다를 수 있음")
     return f"""
 <tr><td style="padding:0 32px 6px">
- <div style="font:700 13px/1.7 {FONT};color:{INK};margin-bottom:8px">최근 {base}일 브랜드 언급 <b>{o_n + c_n:,}건</b> 중 원텍 <b style="color:{OR}">{o_n:,}건</b> ({pct(o_n, o_n + c_n)}) · 브랜드 순위 <b style="color:{OR}">{rk_pos}위</b> / {len(rk)}개</div>
  {t1}
  {t2}
  {t3}
- {f'<div style="font:400 12px/1.7 {FONT};color:{INK};margin-top:10px"><b>원텍 제품별 · {base}일</b> &nbsp;{own_line}</div>' if own_line else ''}
- <div style="font:400 12px/1.7 {FONT};color:{INK};margin-top:6px"><b>글 직접 보기</b> &nbsp;{link_line}</div>
- <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: 네이버 검색 API(블로그){', YouTube Data API' if yt_on else ''} · 핸드북 기준 에스테틱 제품명이 제목·요약에 들어간 글 수 · 1일 = 어제 0시 이후, n일 = n일 전 0시 이후 · 한 글에 여러 브랜드가 나오면 브랜드별로 각각 셈(합계는 1건)
- {' · 유튜브는 대표 브랜드만, 검색어당 최근 30일 최신 50개까지 확인' if yt_on else ''}{' · <b>+</b> 표시는 조회 한도(블로그 검색어당 최신 1,000건, 유튜브 50개)에 걸려 실제는 그 이상이며, 이 때문에 순위가 확정되지 않으면 범위(예: 1~3위)로 표시' if any_cap else ''} · '글 직접 보기'는 네이버·유튜브 검색 화면(최근 1주)이라 집계 건수와 다를 수 있음</div>
- <div style="font:700 11px/1.6 {FONT};color:{SUB};margin-top:4px">※ SNS 집계는 내부 공유용으로 이 메일에만 제공되며, 외부에 공개된 대시보드에는 게시하지 않습니다.</div>
+ {t4}
+ {t5}
+ <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:8px;border-top:1px solid {LINE};padding-top:8px">{note}</div>
+ <div style="font:700 10px/1.6 {FONT};color:{SUB};margin-top:2px">※ SNS 집계는 내부 공유용으로 이 메일에만 제공되며, 외부에 공개된 대시보드에는 게시하지 않습니다.</div>
 </td></tr>"""
 
 
@@ -940,13 +982,13 @@ def build(cfg, now):
 </td></tr>""")
     sns = sns_data()
     rows.append(kpi_strip([
-        ("수집 기사 · 최근 7일", f"{k_total:,}건", False),
+        ("수집 기사 · 최근 7일", f"{k_total:,}건", False, "", True),
         ("경쟁사 언급 · 7일", f"{k_comp:,}건", False),
         ("원텍 언급 · 7일", f"{k_own:,}건", True,
          (f"• 전체 중 <b style=\"color:{OR}\">{k_own / k_total * 100:.1f}%</b><br>• 브랜드 Share <b style=\"color:{OR}\">{k_own / (k_own + k_comp) * 100:.1f}%</b>"
           if k_total and (k_own + k_comp) else "")),
     ] + ([sc] if (sc := sns_cell(sns)) else []) + [
-        ("해외 기사 · 7일", f"{k_ov:,}건", False),
+        ("해외 기사 · 7일", f"{k_ov:,}건", False, "", True),
     ]))
 
     # ① 이슈
@@ -985,12 +1027,12 @@ def build(cfg, now):
     reg = load_json("regulatory.json", {})
     reg_html = reg_alerts(reg, now)
     if reg_html:
-        rows.append(section(next(sec_no), "🔔 경쟁사 신규 인허가", "FDA 510(k)", more_link(dash, anchor="regCard")))
+        rows.append(section(next(sec_no), "경쟁사 신규 인허가", "FDA 510(k)", more_link(dash, anchor="regCard")))
         rows.append(reg_html)
 
     disc_html = disc_alerts(load_json("disclosures.json", {}), now)
     if disc_html:
-        rows.append(section(next(sec_no), "📑 경쟁사 주요 공시", "DART · 어제 접수분" if now.weekday() else "DART · 금요일 이후"))
+        rows.append(section(next(sec_no), "경쟁사 주요 공시", "DART · 어제 접수분" if now.weekday() else "DART · 금요일 이후"))
         rows.append(disc_html)
 
     # ④ 글로벌 시장 지역 비중 (대시보드 지도와 동일, 공개 자료만)

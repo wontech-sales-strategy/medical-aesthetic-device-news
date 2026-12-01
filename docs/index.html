@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WONTECH Medical Aesthetic Device News</title>
 <link rel="icon" type="image/png" href="logo-wontech-favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
   --bg:#fff;--surface:#f7f7f5;--surface2:#f1f1ee;--text:#171717;--sub:#666;--muted:#9a9a94;
@@ -515,6 +516,66 @@
 @media(min-width:2200px){.wrap{max-width:2200px}}
 @media(max-width:900px){.main-layout{grid-template-columns:1fr}.desktop-cats{display:none}.mobile-cat{display:block}.mobile-origin{display:block}.right-col{position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.top-metrics{grid-template-columns:1fr}.comp-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.header{align-items:flex-start;flex-direction:column}.brand{align-items:flex-start}.metric-row{grid-template-columns:repeat(2,1fr)}.right-col{grid-template-columns:1fr}.seg-tabs{overflow:auto}.seg-tab{white-space:nowrap}.comp-head{align-items:flex-start;gap:6px;flex-direction:column}.footer{flex-direction:column}}
+
+/* ───────── 디자인 정리 (2026-12): 서체·카드·제목·글자 크기 통일 ───────── */
+:root{--bg:#f6f5f2;--surface:#fff;--surface2:#f1efeb;--border:#e8e5df;--sub:#5f5f5a;--muted:#9a978f;
+  --shadow:0 1px 2px rgba(23,23,20,.04),0 4px 14px rgba(23,23,20,.035);--radius:14px}
+:root.dark{--bg:#141413;--surface:#1f1f1d;--surface2:#2a2a27;--border:#34342f;--shadow:none}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;
+  letter-spacing:-.15px;-webkit-font-smoothing:antialiased}
+/* 상단 바: 스크롤해도 따라오게 */
+.header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);margin:0 0 18px;padding:12px 0;border-bottom:1px solid var(--border)}
+.title h1{font-size:19px;font-weight:800;letter-spacing:-.4px}
+.jump-btn{border-radius:999px;padding:7px 14px;font-weight:700;border-color:var(--border);color:var(--text);background:var(--surface)}
+.jump-btn .jb-arrow{color:var(--accent)}
+.jump-btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}.jump-btn:hover .jb-arrow{color:#fff}
+.iconbtn,.share-btn{border-radius:999px;background:var(--surface)}
+/* 카드 공통 */
+.trend-card,.map-card,.stock-card,.reg-card,.right-card,.metric{background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);box-shadow:var(--shadow)}
+.trend-card{padding:16px 16px 12px}.map-card,.stock-card,.reg-card{padding:18px 20px 16px}.right-card{padding:14px 16px;margin-bottom:14px}
+/* 제목 공통: 15px 굵게 + 주황 막대 */
+.map-head b,.stock-head b,.reg-head b,.news-toolbar .nt-title b,.comp-head b{font-size:15px;font-weight:800;letter-spacing:-.3px;
+  display:inline-flex;align-items:center;gap:8px}
+.map-head b::before,.stock-head b::before,.reg-head b::before,.news-toolbar .nt-title b::before{content:"";width:4px;height:15px;
+  border-radius:2px;background:var(--accent);display:inline-block}
+.news-toolbar .nt-title b{font-size:18px}
+.right-title,.side-title{font-size:12px;font-weight:800;color:var(--text);letter-spacing:-.2px}
+.muted,.stock-note,.reg-note,.map-note,.patent-note{font-size:11.5px}
+/* 시장 지표 카드: 작은 글씨 키우기 */
+.trend-card .label{font-size:12.5px;color:var(--text);line-height:1.4}
+.metric-unit,.spark-item small{font-size:10.5px}
+.metric-scope,.metric-source{font-size:10px;line-height:1.45}
+.cs-row{font-size:11px}
+.spark-item b{font-size:11px}
+/* 뉴스 */
+.news-toolbar{border-top:0;padding-top:6px;margin-top:10px}
+.period{background:var(--surface);border:1px solid var(--border);border-radius:999px}.period button{border-radius:999px;padding:6px 13px}
+.period button.active{background:var(--text);color:var(--bg)}
+.seg-tab{border-radius:999px;font-weight:600}
+.comp-pill{background:var(--surface);border-color:var(--border);font-size:12px}
+.brief{border-radius:var(--radius);padding:16px 18px}.brief b{font-size:12.5px}.brief p{font-size:14px;line-height:1.7}
+.metric{padding:14px 16px}.metric span{font-size:12px}.metric strong{font-size:24px;font-weight:800;letter-spacing:-.5px}
+.search{border-radius:10px;padding:11px 14px;background:var(--surface);font-size:13px}
+.news-list{border-top:0;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;box-shadow:var(--shadow)}
+.news{padding:12px 10px;border-radius:10px}.news:last-child{border-bottom:0}
+.news:hover{background:var(--surface2)}
+.news-title{font-size:14.5px;font-weight:600;line-height:1.5;letter-spacing:-.3px}
+.meta{font-size:11.5px;color:var(--muted)}
+.cat-pill{font-size:10.5px;padding:3px 9px}
+.badge,.badge-overseas{font-size:10px}
+.cat{font-size:13px;padding:8px 12px}
+/* 오른쪽 */
+.cal-grid span{font-size:11px;padding:5px 0}.cal-detail,.event-row{font-size:11.5px}
+.disc-title{font-size:12.5px}.disc-top{font-size:11.5px}
+/* 주가 */
+.stk{border-radius:12px;background:var(--bg)}.stk .px{font-size:20px;letter-spacing:-.4px}.stk .dt{font-size:10.5px}
+/* 인허가 */
+.reg-table{font-size:13px}.reg-table th{font-size:11.5px;font-weight:700;background:var(--surface2)}
+.reg-table tbody tr:hover td{background:var(--surface2)}
+.footer{font-size:11px}
+@media(max-width:640px){.header{position:static;padding:8px 0 12px}.news-title{font-size:14px}}
 </style>
 </head>
 <body>
@@ -525,7 +586,7 @@
       <div class="logo">WONTECH</div>
       <div class="title"><h1>Medical Aesthetic Device News</h1><div class="muted" id="lastUpdated">불러오는 중...</div></div>
     </div>
-    <div class="header-tools"><a class="jump-btn" href="#newsTop" title="뉴스 클리핑으로 이동">📰 뉴스 ↓</a><a class="jump-btn" href="#regCard" id="jumpReg" title="맨 아래 경쟁사 글로벌 인허가 Tracker로 이동">🏷️ 인허가 Tracker ↓</a><button class="iconbtn" id="themeToggle" title="다크모드">🌙</button></div>
+    <div class="header-tools"><a class="jump-btn" href="#newsTop" title="뉴스 클리핑으로 이동">뉴스 클리핑 <span class="jb-arrow">↓</span></a><a class="jump-btn" href="#regCard" id="jumpReg" title="맨 아래 경쟁사 글로벌 인허가 Tracker로 이동">인허가 Tracker <span class="jb-arrow">↓</span></a><button class="iconbtn" id="themeToggle" title="다크모드">🌙</button></div>
   </header>
 
 
@@ -603,7 +664,7 @@
     <div class="nt-title"><b>뉴스 클리핑</b><span class="muted">아래 필터는 뉴스 영역에만 적용됩니다</span></div>
     <nav class="seg-tabs"><button class="seg-tab active" data-seg="전체">전체</button><button class="seg-tab" data-seg="에스테틱">에스테틱</button><button class="seg-tab" data-seg="써지컬">써지컬</button></nav>
     <div class="period"><button data-days="1">오늘</button><button class="active" data-days="7">주간</button><button data-days="30">월간</button></div>
-    <button class="share-btn" id="shareBtn" title="지금 보고 있는 탭·기간 그대로 열리는 링크를 복사합니다">🔗 링크 복사</button>
+    <button class="share-btn" id="shareBtn" title="지금 보고 있는 탭·기간 그대로 열리는 링크를 복사합니다">링크 복사</button>
   </div>
   <section class="comp-list">
     <div class="comp-head">
@@ -717,7 +778,8 @@ function renderExposure(){
 
   competitorExposure.innerHTML=
     `<span class="comp-pill ${state.product==='전체'?'active':''}" data-p="전체">전체</span>` +
-    counts.map(([p,n])=>
+    // 기사가 0건인 제품은 숨기고(선택 중이면 유지), 많은 순으로 정렬
+    counts.filter(([p,n])=>n>0||state.product===p).sort((a,b)=>b[1]-a[1]).map(([p,n])=>
       `<span class="comp-pill ${state.product===p?'active':''}" data-p="${p}">
         <span>${p}</span>
         <span class="pill-count">${n}건</span>
