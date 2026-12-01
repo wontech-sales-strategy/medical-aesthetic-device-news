@@ -3606,7 +3606,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2024-06-19"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
@@ -5740,7 +5740,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2025-02-13"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
@@ -7280,7 +7280,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2023-02-15"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
@@ -21552,13 +21552,13 @@
         "PRMISN_STTEMNT": "1",
         "PRDUCT_PRMISN_NO": "제허 10-719 호",
         "PRMISN_DT": "20100720",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
+        "RTRCN_DSCTN_DIVS_CD": "5",
+        "RTRCN_DSCTN_DT": "2026-12-01",
         "MDEQ_PRDLST_SN": "2010004035",
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2025-05-14"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
@@ -21882,13 +21882,13 @@
         "PRMISN_STTEMNT": "1",
         "PRDUCT_PRMISN_NO": "제허 10-549 호",
         "PRMISN_DT": "20100601",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
+        "RTRCN_DSCTN_DIVS_CD": "5",
+        "RTRCN_DSCTN_DT": "2026-12-01",
         "MDEQ_PRDLST_SN": "2010003061",
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-06-04"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
@@ -21904,13 +21904,13 @@
         "PRMISN_STTEMNT": "1",
         "PRDUCT_PRMISN_NO": "수허 10-550 호",
         "PRMISN_DT": "20100601",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
+        "RTRCN_DSCTN_DIVS_CD": "5",
+        "RTRCN_DSCTN_DT": "2026-12-01",
         "MDEQ_PRDLST_SN": "2010003062",
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "Alma Lasers GmbH",
         "MANUF_NM": "Alma Lasers Ltd",
-        "CHG_DT": "2021-09-03"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
@@ -21948,13 +21948,13 @@
         "PRMISN_STTEMNT": "1",
         "PRDUCT_PRMISN_NO": "제허 10-508 호",
         "PRMISN_DT": "20100520",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
+        "RTRCN_DSCTN_DIVS_CD": "5",
+        "RTRCN_DSCTN_DT": "2026-12-01",
         "MDEQ_PRDLST_SN": "2010002814",
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2010-05-20"
+        "CHG_DT": "2026-12-01"
       }
     },
     {
