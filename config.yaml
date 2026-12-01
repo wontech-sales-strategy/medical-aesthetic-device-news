@@ -6,8 +6,8 @@ brand:
   own_products: ["Oligio","올리지오","Oligio X","올리지오 X","Oligio XM","올리지오 XM","PicoCare","피코케어","Lavieen","라비앙 레이저","라비앙레이저","Tightan","울트라스킨 타이탄","타이탄 리프팅","V-Laser","브이레이저",
                  "Holinwon","홀린원","Veincare","베인케어","Beladona","원텍 벨라도나","Scahil","스카힐","Ellise","원텍 엘리제",
     "Oligio KISS", "올리지오 키스", "PASTELLE", "파스텔레이저", "COSJET", "코스젯", "Velastar", "벨라스타", "PICOCARE MAJESTY", "피코케어 마제스티", "PICO ALEX", "피코알렉스", "SANDRO DUAL", "산드로 듀얼", "아비오 레이저", "Thy-S", "Veincare1940", "Holinwon Pro", "Holinwon Prima",
-    "WONTECH AVVIO", "AVVIO laser", "AVVIO Er:YAG", "원텍 아비오", "원텍 옵세션", "Oligio Obsession", "올리지오 옵세션", "피코앤디", "산드로듀얼", "파스텔프로"]
-  competitor_companies: ["클래시스","Classys","CLASSYS","제이시스메디칼","제이시스","Jeisys","루트로닉","Lutronic","사이노슈어 루트로닉","Cynosure Lutronic","사이노슈어","Cynosure","비올메디컬","비올","VIOL","쉬엔비","SHENB","하이로닉","Hironic","아스테라시스","Asterasys","레이저옵텍","Laseroptek","텐텍","Tentech","일루다","ilooda","유니온메디칼","Union Medical","디노나","Dinona","인모드","InMode","멀츠","Merz Aesthetics","솔타메디칼","Solta Medical","캔델라","켄델라","Candela Medical","큐테라","Cutera","알마레이저","Alma Lasers","포토나","Fotona","루메니스","Lumenis","콴타시스템","Quanta System","데카","DEKA Laser","소프웨이브","Sofwave","비티엘","BTL Aesthetics","Venus Concept","Sciton","Allergan Aesthetics","Galderma","Bausch Health",
+    "WONTECH AVVIO", "AVVIO laser", "AVVIO Er:YAG", "원텍 아비오", "원텍 옵세션", "Oligio Obsession", "올리지오 옵세션", "피코앤디", "산드로듀얼", "파스텔프로", "Pico Duo", "피코듀오", "NOVADERM", "노바덤", "Cosjet SR", "코스젯 ASR"]
+  competitor_companies: ["클래시스","Classys","CLASSYS","제이시스메디칼","제이시스","Jeisys","루트로닉","Lutronic","사이노슈어 루트로닉","Cynosure Lutronic","사이노슈어","Cynosure","비올메디컬","비올","VIOL","쉬엔비","SHENB","하이로닉","Hironic","아스테라시스","Asterasys","레이저옵텍","Laseroptek","텐텍","Tentech","ilooda","유니온메디칼","Union Medical","디노나","Dinona","인모드","InMode","멀츠","Merz Aesthetics","솔타메디칼","Solta Medical","캔델라","켄델라","Candela Medical","큐테라","Cutera","알마레이저","Alma Lasers","포토나","Fotona","루메니스","Lumenis","콴타시스템","Quanta System","데카","DEKA Laser","소프웨이브","Sofwave","비티엘","BTL Aesthetics","Venus Concept","Sciton","Allergan Aesthetics","Galderma","Bausch Health",
                          "Boston Scientific","보스턴사이언티픽","보스턴 사이언티픽","Biolitec","바이오리텍","LSO Medical","Diotech","Multi Radiance","Erchonia",
     "GIGAA", "POTENT", "포텐트", "Asclepion", "아스클레피온"]
   competitor_products: ["슈링크","Shurink","울트라포머","Ultraformer","슈링크 유니버스","Shurink Universe","볼뉴머","Volnewmer","쿼드세이","Quadessy","덴서티","Jeisys Density","포텐자","Potenza","리니어지","LinearZ","리니어펌","LinearFirm","인트라셀","Intracel","세르프","XERF","피코플러스","PicoPlus","라셈드","LaseMD","루트로닉 지니어스","Lutronic Genius","클라리티","Clarity II","더마V","Derma V","헐리우드 스펙트라","Hollywood Spectra","울쎄라","Ultherapy","울쎄라 프라임","Ultherapy Prime","써마지","Thermage","프락셀","Fraxel","클리어앤브릴리언트","Clear + Brilliant","인모드 FX","인모드 포르마","InMode Forma","모피어스8","모피어스","Morpheus8","티타늄 리프팅","티타늄리프팅","하이퍼 티타늄","Alma Titanium","온다 리프팅","온다리프팅","Onda lifting","소프웨이브","Sofwave","리프테라","Liftera","쿨페이즈","Coolfase","쿨소닉","CoolSoniq","퓨테라","Futera","더블로","Doublo","브이로 리프팅","V-RO","실펌","Sylfirm","셀리뉴","듀오타이트","버츄RF","버츄 RF","Virtue RF","텐써마","10Therma","텐쎄라","10Thera","피코로","PicoLO","피코웨이","PicoWay","브이빔","Vbeam","젠틀맥스","GentleMax","프로파운드","Profound Matrix","피코슈어","PicoSure","레블라이트","RevLite","엑셀V","Excel V","시크릿RF","Secret RF","포토나 4D","Fotona 4D","디스커버리 피코","Discovery Pico","엠스컬프트","Emsculpt","엑시온","Exion","엠셀라","Emsella","쿨스컬프팅","CoolSculpting","InMode Evolve","Sciton Moxi",
@@ -73,7 +73,6 @@ search_keywords:
   - "아스테라시스"
   - "레이저옵텍"
   - "텐텍"
-  - "일루다"
   - "유니온메디칼"
   - "디노나"
   # 경쟁사 회사명 (해외, 한국 기사)
@@ -304,7 +303,7 @@ sources:
 
 # 관련도 필터: 아래 '주제어'가 하나도 없거나 '제외어'가 들어간 기사는 수집·표시하지 않습니다.
 relevance:
-  context_terms: ["의료","피부","시술","리프팅","레이저","미용","병원","의원","피부과","성형","탄력","주름","고주파","초음파","하이푸","HIFU","의료기기","에스테틱","안티에이징","더마","클래시스","원텍","제이시스","루트로닉","사이노슈어","비올","하이로닉","멀츠","인모드","솔타","아스테라시스","레이저옵텍","쉬엔비","텐텍","일루다","유니온메디칼","디노나","실펌","포텐자","더블로","울트라포머","모피어스","프락셀","피코웨이","피코슈어","써마지","울쎄라","슈링크",
+  context_terms: ["의료","피부","시술","리프팅","레이저","미용","병원","의원","피부과","성형","탄력","주름","고주파","초음파","하이푸","HIFU","의료기기","에스테틱","안티에이징","더마","클래시스","원텍","제이시스","루트로닉","사이노슈어","비올","하이로닉","멀츠","인모드","솔타","아스테라시스","레이저옵텍","쉬엔비","텐텍","유니온메디칼","디노나","실펌","포텐자","더블로","울트라포머","모피어스","프락셀","피코웨이","피코슈어","써마지","울쎄라","슈링크",
                   "aesthetic","skin","dermatolog","laser","radiofrequency","ultrasound","microneedling","lifting","tightening","wrinkle","med spa","medspa","cosmetic","InMode","Sofwave","Ultherapy","Thermage","Cutera","Candela Medical","Lutronic","Classys","Jeisys","Solta","Merz","Emsculpt","CoolSculpting","body contouring","Venus Concept","Sciton","BTL Aesthetics"]
   # 국내 기사 규칙 (자세한 기준은 collectors/utils.py is_relevant 설명 참고)
   specific_terms: ["피부과","성형외과","에스테틱","피부미용","미용의료","의료미용","미용기기","미용 의료기기","하이푸","HIFU","마이크로니들","안티에이징",
@@ -361,18 +360,35 @@ sns_buzz:
   # 핸드북(EBD Device Handbook 11/24) 에스테틱 제품 기준. 포함 검색이라 '올리지오'로 X·XM·키스, '써마지'로 FLX 등 하위 모델까지 잡힘
   # 다른 뜻이 있는 이름(타이탄·파스텔·헬리오스·피콜로·소프라노 등)은 '○○ 레이저/리프팅'처럼 조합어로만 셈
   # 써지컬 제품(홀린원·베인케어 등)은 블로그 소비자 언급 성격이 달라 제외
-  own: ["원텍", "올리지오", "Oligio", "울트라스킨 타이탄", "타이탄 리프팅", "Tightan", "파스텔 레이저", "파스텔프로", "PASTELLE", "코스젯", "COSJET", "벨라스타", "Velastar", "피코케어", "PicoCare", "피코알렉스", "피코앤디", "산드로 듀얼", "산드로듀얼", "라비앙", "Lavieen", "아비오 레이저", "원텍 아비오", "원텍 옵세션", "올리지오 옵세션"]
-  competitors: ["슈링크", "Shurink", "볼뉴머", "Volnewmer", "쿼드세이", "포쉐이프", "시크릿 듀오", "시크릿RF", "울핏", "스카이저", "리팟", "포트라", "클라투", "덴서티", "포텐자", "Potenza", "리니어지", "트라이빔", "셀렉V", "세르프", "루트로닉 지니어스", "헐리우드 스펙트라", "더마V", "피코슈어", "피코플러스", "클라리티 레이저", "라셈드", "써마지", "Thermage", "프락셀", "Fraxel", "울쎄라", "Ultherapy", "브이로", "더블로", "실크로", "피코하이", "미글로우", "시너젯", "플라소닉", "울트라베라", "프로파운드", "피코웨이", "PicoWay", "브이빔", "젠틀맥스", "노들리스", "헬리오스 레이저", "스컬피오", "피콜로 레이저", "바스큐라", "하이페리온", "인모드", "모피어스", "소프웨이브", "쿨페이즈", "리프테라", "퓨테라", "쿨소닉", "실펌", "스칼렛", "셀리뉴", "듀오타이트", "엑셀V", "인라이튼", "트루스컬프", "에비클리어", "소프라노 티타늄", "티타늄 리프팅", "엠스컬프트", "엑시온", "엠페이스", "엠셀라", "라이트쉬어", "스플렌더X", "울트라펄스", "포토나", "스타워커", "온다 리프팅", "피코스타"]
-  days: 7
-  # 메일 'SNS 언급 상세'에서 같은 브랜드의 한글·영문·조합 표기를 하나로 묶어 보여줄 이름 (없는 검색어는 그대로 표시)
-  aliases: {"원텍": "원텍(회사명)", "Oligio": "올리지오", "울트라스킨 타이탄": "타이탄", "타이탄 리프팅": "타이탄", "Tightan": "타이탄",
-            "파스텔 레이저": "파스텔", "파스텔프로": "파스텔", "PASTELLE": "파스텔", "COSJET": "코스젯", "Velastar": "벨라스타",
-            "PicoCare": "피코케어", "산드로듀얼": "산드로 듀얼", "Lavieen": "라비앙", "아비오 레이저": "아비오", "원텍 아비오": "아비오",
-            "원텍 옵세션": "옵세션", "올리지오 옵세션": "옵세션",
-            "Shurink": "슈링크", "Volnewmer": "볼뉴머", "시크릿 듀오": "시크릿", "시크릿RF": "시크릿", "Potenza": "포텐자",
-            "Thermage": "써마지", "Fraxel": "프락셀", "Ultherapy": "울쎄라", "PicoWay": "피코웨이", "헬리오스 레이저": "헬리오스",
-            "피콜로 레이저": "피콜로", "루트로닉 지니어스": "지니어스", "클라리티 레이저": "클라리티", "소프라노 티타늄": "소프라노",
+  own: ["원텍", "올리지오", "Oligio", "울트라스킨 타이탄", "타이탄 리프팅", "Tightan", "파스텔 레이저", "파스텔프로", "PASTELLE", "코스젯", "COSJET", "코스젯 ATR", "코스젯ATR", "COSJET ATR", "코스젯 SR", "코스젯SR", "COSJET SR", "코스젯 ASR", "COSJET ASR", "벨라스타", "Velastar", "브이레이저", "V-Laser", "V레이저", "피코케어", "PicoCare", "피코케어 마제스티", "PICOCARE MAJESTY", "피코알렉스", "피코앤디", "피코듀오", "피코 듀오", "Pico Duo", "산드로 듀얼", "산드로듀얼", "라비앙", "Lavieen", "NOVADERM", "노바덤", "아비오 레이저", "원텍 아비오", "원텍 옵세션", "올리지오 옵세션"]
+  competitors: ["슈링크", "Shurink", "볼뉴머", "Volnewmer", "쿼드세이", "포쉐이프", "시크릿 듀오", "시크릿RF", "시크릿 RF", "시크릿 프로", "울핏", "스카이저", "리팟", "포트라", "클라투", "덴서티", "포텐자", "Potenza", "리니어지", "트라이빔", "셀렉V", "세르프", "루트로닉 지니어스", "헐리우드 스펙트라", "더마V", "피코슈어", "피코플러스", "클라리티 레이저", "라셈드", "써마지", "Thermage", "프락셀", "Fraxel", "울쎄라", "Ultherapy", "브이로", "더블로", "실크로", "피코하이", "미글로우", "시너젯", "플라소닉", "울트라베라", "프로파운드", "피코웨이", "PicoWay", "브이빔", "젠틀맥스", "노들리스", "헬리오스 레이저", "스컬피오", "피콜로 레이저", "바스큐라", "하이페리온", "인모드", "모피어스", "소프웨이브", "쿨페이즈", "리프테라", "퓨테라", "쿨소닉", "실펌", "스칼렛", "셀리뉴", "듀오타이트", "엑셀V", "인라이튼", "트루스컬프", "에비클리어", "소프라노 티타늄", "티타늄 리프팅", "엠스컬프트", "엑시온", "엠페이스", "엠셀라", "라이트쉬어", "스플렌더X", "울트라펄스", "포토나", "스타워커", "온다 리프팅", "피코스타"]
+  days: 7              # 상단 숫자 칸·순위 기준 기간
+  windows: [1, 7, 30]   # 메일 'SNS 브랜드 버즈'에 함께 보여줄 기간 (1일 = 어제 0시 이후)
+  # 메일 'SNS 브랜드 버즈'에서 같은 브랜드의 한글·영문·조합 표기를 하나로 묶어 보여줄 이름 (없는 검색어는 그대로 표시)
+  aliases: {"원텍": "WONTECH (회사명)", "올리지오": "Oligio", "Oligio": "Oligio",
+            "울트라스킨 타이탄": "Tightan", "타이탄 리프팅": "Tightan", "Tightan": "Tightan",
+            "파스텔 레이저": "Pastelle", "파스텔프로": "Pastelle", "PASTELLE": "Pastelle",
+            "코스젯": "_코스젯 모델 미표기", "COSJET": "_코스젯 모델 미표기",
+            "코스젯 ATR": "Cosjet ATR", "코스젯ATR": "Cosjet ATR", "COSJET ATR": "Cosjet ATR",
+            "코스젯 SR": "Cosjet SR", "코스젯SR": "Cosjet SR", "COSJET SR": "Cosjet SR", "코스젯 ASR": "Cosjet SR", "COSJET ASR": "Cosjet SR",
+            "벨라스타": "Velastar", "Velastar": "Velastar", "브이레이저": "Velastar", "V-Laser": "Velastar", "V레이저": "Velastar",
+            "피코케어": "Picocare", "PicoCare": "Picocare", "피코케어 마제스티": "Picocare Majesty", "PICOCARE MAJESTY": "Picocare Majesty",
+            "피코알렉스": "PicoAlex", "피코앤디": "Pico Andy", "피코듀오": "Pico Duo", "피코 듀오": "Pico Duo", "Pico Duo": "Pico Duo",
+            "산드로 듀얼": "SANDRO Dual", "산드로듀얼": "SANDRO Dual",
+            "라비앙": "Lavieen", "Lavieen": "Lavieen", "NOVADERM": "Lavieen", "노바덤": "Lavieen",
+            "아비오 레이저": "AVVIO", "원텍 아비오": "AVVIO", "원텍 옵세션": "Obsession", "올리지오 옵세션": "Obsession",
+            "Shurink": "슈링크", "Volnewmer": "볼뉴머", "시크릿 듀오": "시크릿 듀오", "시크릿RF": "시크릿 RF", "시크릿 RF": "시크릿 RF", "시크릿 프로": "시크릿 프로", "Potenza": "포텐자",
+            "Thermage": "써마지", "Fraxel": "프락셀", "Ultherapy": "울쎄라", "PicoWay": "피코웨이", "헬리오스 레이저": "헬리오스", "스타워커": "스타워커",
+            "피콜로 레이저": "피콜로", "루트로닉 지니어스": "지니어스", "클라리티 레이저": "클라리티", "소프라노 티타늄": "소프라노 티타늄",
             "티타늄 리프팅": "티타늄", "온다 리프팅": "온다"}
+  # 이 검색어로 셀 때, 아래 말이 같이 적힌 글은 빼고 셈 (모델·제품별로 따로 세는 글이 중복되지 않게)
+  #  - 코스젯: ATR·SR이 적힌 글은 'COSJET ATR/SR'로 따로 셈 → 모델명 없이 '코스젯'만 적힌 글은 원텍 전체 합계에만 포함(제품별 줄에는 표시 안 함)
+  #  - 피코케어: 마제스티가 적힌 글은 'Picocare Majesty'로 따로 셈 (Picocare 450은 Picocare에 포함, 영업 표준 품목명 기준)
+  #  - 올리지오: 옵세션(별도 제품, MN-RF)이 적힌 글은 'OBSESSION'으로만 셈
+  exclude_if: {"코스젯": ["ATR", "SR"], "COSJET": ["ATR", "SR"], "피코케어": ["마제스티", "Majesty"], "PicoCare": ["마제스티", "Majesty"], "올리지오": ["옵세션", "Obsession"], "Oligio": ["옵세션", "Obsession"]}
+  # 이 검색어는 글에 아래 말 중 하나가 같이 있을 때만 셈 (일반 시술명과 겹치는 옛 제품명)
+  #  - 브이레이저(V-Laser): Velastar의 이전 이름. 원텍 언급이 함께 있는 글만 Velastar로 셈
+  require_with: {"브이레이저": ["원텍", "WONTECH"], "V-Laser": ["원텍", "WONTECH"], "V레이저": ["원텍", "WONTECH"]}
   # 유튜브는 하루 무료 할당량(10,000포인트, 검색 1회 100포인트) 때문에 대표 브랜드만 셈
-  youtube_own: ["원텍", "올리지오", "타이탄 리프팅", "피코케어", "라비앙", "산드로 듀얼", "파스텔 레이저", "코스젯"]
+  youtube_own: ["원텍", "올리지오", "타이탄 리프팅", "피코케어", "라비앙", "산드로 듀얼", "파스텔 레이저", "코스젯", "코스젯 ATR", "코스젯 SR"]
   youtube_competitors: ["써마지", "울쎄라", "슈링크", "볼뉴머", "덴서티", "포텐자", "세르프", "브이로", "인모드", "소프웨이브", "피코웨이", "젠틀맥스", "리팟", "포트라", "피코슈어", "모피어스", "티타늄 리프팅", "온다 리프팅"]
