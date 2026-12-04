@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 07:42",
+  "updated": "2026-12-04 20:26",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,32 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "증권발행결과(자율공시) (일반공모-소액공모)",
+      "type": "기타",
+      "important": false,
+      "date": "20261204",
+      "filer": "라메디텍",
+      "rcept_no": "20261204900681",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900681",
+      "is_new": true,
+      "found": "2026-12-04"
+    },
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "소액공모실적보고서",
+      "type": "기타",
+      "important": false,
+      "date": "20261204",
+      "filer": "라메디텍",
+      "rcept_no": "20261204000466",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000466",
+      "is_new": true,
+      "found": "2026-12-04"
+    },
     {
       "company": "클래시스",
       "own": false,
