@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 20:26",
+  "updated": "2026-12-07 07:42",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -20,7 +20,7 @@
       "filer": "라메디텍",
       "rcept_no": "20261204900681",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900681",
-      "is_new": true,
+      "is_new": false,
       "found": "2026-12-04"
     },
     {
@@ -33,7 +33,7 @@
       "filer": "라메디텍",
       "rcept_no": "20261204000466",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000466",
-      "is_new": true,
+      "is_new": false,
       "found": "2026-12-04"
     },
     {
@@ -800,71 +800,6 @@
       "filer": "클래시스",
       "rcept_no": "20260616900593",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260616900593",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "하이로닉",
-      "own": false,
-      "title": "중간(분기)배당을위한주주명부폐쇄(기준일)결정",
-      "type": "기타",
-      "important": true,
-      "date": "20260609",
-      "filer": "하이로닉",
-      "rcept_no": "20260609900776",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260609900776",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "하이로닉",
-      "own": false,
-      "title": "[첨부추가]주식소각결정",
-      "type": "기타",
-      "important": true,
-      "date": "20260609",
-      "filer": "하이로닉",
-      "rcept_no": "20260609900774",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260609900774",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "[기재정정]타인에대한채무보증결정",
-      "type": "기타",
-      "important": true,
-      "date": "20260609",
-      "filer": "클래시스",
-      "rcept_no": "20260609900700",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260609900700",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "하이로닉",
-      "own": false,
-      "title": "주식매수선택권부여에관한신고",
-      "type": "기타",
-      "important": true,
-      "date": "20260609",
-      "filer": "하이로닉",
-      "rcept_no": "20260609000471",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260609000471",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "하이로닉",
-      "own": false,
-      "title": "임시주주총회결과",
-      "type": "기타",
-      "important": true,
-      "date": "20260608",
-      "filer": "하이로닉",
-      "rcept_no": "20260608900472",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260608900472",
       "is_new": false,
       "found": "2026-11-11"
     }
