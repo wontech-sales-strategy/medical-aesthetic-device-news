@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 07:40",
+  "updated": "2026-12-11 20:54",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,32 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "type": "참고",
+      "important": false,
+      "date": "20261211",
+      "filer": "최종석",
+      "rcept_no": "20261211000554",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000554",
+      "is_new": true,
+      "found": "2026-12-11"
+    },
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "주식등의대량보유상황보고서(일반)",
+      "type": "참고",
+      "important": false,
+      "date": "20261211",
+      "filer": "최종석",
+      "rcept_no": "20261211000553",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000553",
+      "is_new": true,
+      "found": "2026-12-11"
+    },
     {
       "company": "클래시스",
       "own": false,
