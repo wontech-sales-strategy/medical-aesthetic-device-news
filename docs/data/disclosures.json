@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 20:54",
+  "updated": "2026-12-14 07:41",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -20,7 +20,7 @@
       "filer": "최종석",
       "rcept_no": "20261211000554",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000554",
-      "is_new": true,
+      "is_new": false,
       "found": "2026-12-11"
     },
     {
@@ -33,7 +33,7 @@
       "filer": "최종석",
       "rcept_no": "20261211000553",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000553",
-      "is_new": true,
+      "is_new": false,
       "found": "2026-12-11"
     },
     {
@@ -826,19 +826,6 @@
       "filer": "라메디텍",
       "rcept_no": "20260617900498",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617900498",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "기업설명회(IR)개최",
-      "type": "참고",
-      "important": false,
-      "date": "20260616",
-      "filer": "클래시스",
-      "rcept_no": "20260616900593",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260616900593",
       "is_new": false,
       "found": "2026-11-11"
     }
