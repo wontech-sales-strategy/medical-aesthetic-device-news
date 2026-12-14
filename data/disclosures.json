@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 19:23",
+  "updated": "2026-12-15 07:44",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -20,7 +20,7 @@
       "filer": "하이로닉",
       "rcept_no": "20261214900875",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900875",
-      "is_new": true,
+      "is_new": false,
       "found": "2026-12-14"
     },
     {
@@ -826,19 +826,6 @@
       "filer": "최종석",
       "rcept_no": "20260624000286",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260624000286",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "라메디텍",
-      "own": false,
-      "title": "전환가액의조정 (제1회차)",
-      "type": "기타",
-      "important": true,
-      "date": "20260617",
-      "filer": "라메디텍",
-      "rcept_no": "20260617900498",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260617900498",
       "is_new": false,
       "found": "2026-11-11"
     }
