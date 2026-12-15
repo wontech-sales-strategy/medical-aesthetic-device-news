@@ -33,67 +33,67 @@
     "keyword": "고주파 리프팅",
     "seg": "에스테틱",
     "year": 2026,
-    "count": 15
+    "count": 16
   },
   {
     "keyword": "집속초음파",
     "seg": "에스테틱",
     "year": 2021,
-    "count": 263
+    "count": 266
   },
   {
     "keyword": "집속초음파",
-    "seg": "에스테틱",
-    "year": 2022,
-    "count": 197
-  },
-  {
-    "keyword": "집속초음파",
-    "seg": "에스테틱",
-    "year": 2023,
-    "count": 192
-  },
-  {
-    "keyword": "집속초음파",
-    "seg": "에스테틱",
-    "year": 2024,
-    "count": 121
-  },
-  {
-    "keyword": "집속초음파",
-    "seg": "에스테틱",
-    "year": 2025,
-    "count": 86
-  },
-  {
-    "keyword": "집속초음파",
-    "seg": "에스테틱",
-    "year": 2026,
-    "count": 34
-  },
-  {
-    "keyword": "피코 레이저",
-    "seg": "에스테틱",
-    "year": 2021,
-    "count": 310
-  },
-  {
-    "keyword": "피코 레이저",
     "seg": "에스테틱",
     "year": 2022,
     "count": 200
   },
   {
+    "keyword": "집속초음파",
+    "seg": "에스테틱",
+    "year": 2023,
+    "count": 193
+  },
+  {
+    "keyword": "집속초음파",
+    "seg": "에스테틱",
+    "year": 2024,
+    "count": 123
+  },
+  {
+    "keyword": "집속초음파",
+    "seg": "에스테틱",
+    "year": 2025,
+    "count": 88
+  },
+  {
+    "keyword": "집속초음파",
+    "seg": "에스테틱",
+    "year": 2026,
+    "count": 38
+  },
+  {
+    "keyword": "피코 레이저",
+    "seg": "에스테틱",
+    "year": 2021,
+    "count": 314
+  },
+  {
+    "keyword": "피코 레이저",
+    "seg": "에스테틱",
+    "year": 2022,
+    "count": 202
+  },
+  {
     "keyword": "피코 레이저",
     "seg": "에스테틱",
     "year": 2023,
-    "count": 134
+    "count": 135
   },
   {
     "keyword": "피코 레이저",
     "seg": "에스테틱",
     "year": 2024,
-    "count": 68
+    "count": 69
   },
   {
     "keyword": "피코 레이저",
@@ -105,49 +105,49 @@
     "keyword": "피코 레이저",
     "seg": "에스테틱",
     "year": 2026,
-    "count": 13
+    "count": 14
   },
   {
     "keyword": "의료용 레이저",
     "seg": "에스테틱",
     "year": 2021,
-    "count": 354
+    "count": 361
   },
   {
     "keyword": "의료용 레이저",
     "seg": "에스테틱",
     "year": 2022,
-    "count": 276
+    "count": 279
   },
   {
     "keyword": "의료용 레이저",
     "seg": "에스테틱",
     "year": 2023,
-    "count": 212
+    "count": 214
   },
   {
     "keyword": "의료용 레이저",
     "seg": "에스테틱",
     "year": 2024,
-    "count": 95
+    "count": 98
   },
   {
     "keyword": "의료용 레이저",
     "seg": "에스테틱",
     "year": 2025,
-    "count": 102
+    "count": 103
   },
   {
     "keyword": "의료용 레이저",
     "seg": "에스테틱",
     "year": 2026,
-    "count": 33
+    "count": 38
   },
   {
     "keyword": "수술용 레이저",
     "seg": "써지컬",
     "year": 2021,
-    "count": 60
+    "count": 63
   },
   {
     "keyword": "수술용 레이저",
@@ -183,7 +183,7 @@
     "keyword": "홀뮴 레이저",
     "seg": "써지컬",
     "year": 2021,
-    "count": 155
+    "count": 159
   },
   {
     "keyword": "홀뮴 레이저",
@@ -195,7 +195,7 @@
     "keyword": "홀뮴 레이저",
     "seg": "써지컬",
     "year": 2023,
-    "count": 49
+    "count": 51
   },
   {
     "keyword": "홀뮴 레이저",
@@ -219,25 +219,25 @@
     "keyword": "정맥 레이저",
     "seg": "써지컬",
     "year": 2021,
-    "count": 281
+    "count": 284
   },
   {
     "keyword": "정맥 레이저",
     "seg": "써지컬",
     "year": 2022,
-    "count": 195
+    "count": 196
   },
   {
     "keyword": "정맥 레이저",
     "seg": "써지컬",
     "year": 2023,
-    "count": 150
+    "count": 152
   },
   {
     "keyword": "정맥 레이저",
     "seg": "써지컬",
     "year": 2024,
-    "count": 80
+    "count": 81
   },
   {
     "keyword": "정맥 레이저",
@@ -249,43 +249,43 @@
     "keyword": "정맥 레이저",
     "seg": "써지컬",
     "year": 2026,
-    "count": 11
+    "count": 12
   },
   {
     "keyword": "질 레이저",
     "seg": "써지컬",
     "year": 2021,
-    "count": 4463
+    "count": 4514
   },
   {
     "keyword": "질 레이저",
     "seg": "써지컬",
     "year": 2022,
-    "count": 3150
+    "count": 3192
   },
   {
     "keyword": "질 레이저",
     "seg": "써지컬",
     "year": 2023,
-    "count": 2312
+    "count": 2337
   },
   {
     "keyword": "질 레이저",
     "seg": "써지컬",
     "year": 2024,
-    "count": 1439
+    "count": 1460
   },
   {
     "keyword": "질 레이저",
     "seg": "써지컬",
     "year": 2025,
-    "count": 767
+    "count": 786
   },
   {
     "keyword": "질 레이저",
     "seg": "써지컬",
     "year": 2026,
-    "count": 192
+    "count": 213
   },
   {
     "keyword": "통증 레이저",
@@ -297,30 +297,30 @@
     "keyword": "통증 레이저",
     "seg": "써지컬",
     "year": 2022,
-    "count": 163
+    "count": 166
   },
   {
     "keyword": "통증 레이저",
     "seg": "써지컬",
     "year": 2023,
-    "count": 153
+    "count": 155
   },
   {
     "keyword": "통증 레이저",
     "seg": "써지컬",
     "year": 2024,
-    "count": 99
+    "count": 100
   },
   {
     "keyword": "통증 레이저",
     "seg": "써지컬",
     "year": 2025,
-    "count": 71
+    "count": 72
   },
   {
     "keyword": "통증 레이저",
     "seg": "써지컬",
     "year": 2026,
-    "count": 26
+    "count": 30
   }
 ]

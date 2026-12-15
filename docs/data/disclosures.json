@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 07:44",
+  "updated": "2026-12-15 16:15",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,32 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "클래시스",
+      "own": false,
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "type": "기타",
+      "important": false,
+      "date": "20261215",
+      "filer": "클래시스",
+      "rcept_no": "20261215901291",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901291",
+      "is_new": true,
+      "found": "2026-12-15"
+    },
+    {
+      "company": "레이저옵텍",
+      "own": false,
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "type": "기타",
+      "important": false,
+      "date": "20261215",
+      "filer": "레이저옵텍",
+      "rcept_no": "20261215900103",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900103",
+      "is_new": true,
+      "found": "2026-12-15"
+    },
     {
       "company": "하이로닉",
       "own": false,
