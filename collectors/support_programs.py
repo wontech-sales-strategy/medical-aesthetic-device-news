@@ -34,7 +34,7 @@ EXPORT = ["수출", "해외", "전시회", "박람회", "한국관", "상담회"
 # 원텍과 맞지 않는 공고 (소상공인·창업·정책자금·인력·연구과제 등)
 EXCLUDE = ["착한가격업소", "소상공인", "육성자금", "정책자금", "융자", "이차보전", "보증", "일경험", "인턴", "유학생", "창업",
            "정보보호", "에너지", "신약", "투자이음", "라이브커머스", "국제공동연구", "공동연구", "연구개발과제", "k-뷰티론"]
-OWN_REGION = "대전"  # 원텍 본사 소재지: '[지역]'이 붙은 공고는 이 지역만 남김
+OWN_REGIONS = ["대전", "경기"]  # 원텍 사업장 소재지(대전 본사, 판교 사무실): '[지역]'이 붙은 공고는 이 지역만 남김
 
 
 def g(d, *keys):
@@ -93,9 +93,9 @@ def classify(it):
     org = " ".join([g(it, "jrsdInsttNm", "author"), g(it, "excInsttNm")])
     text = " ".join([title, g(it, "bsnsSumryCn", "description"), g(it, "hashtags", "hashTags"), org,
                      g(it, "pldirSportRealmLclasCodeNm", "lcategory")]).lower()
-    # '[강원]'처럼 지역이 붙은 공고는 그 지역 기업 대상 → 대전만 남김
+    # '[강원]'처럼 지역이 붙은 공고는 그 지역 기업 대상 → 대전·경기만 남김
     m = re.match(r"\s*\[([^\]]+)\]", title)
-    if m and OWN_REGION not in m.group(1):
+    if m and not any(r in m.group(1) for r in OWN_REGIONS):
         return None
     if any(x.lower() in text for x in EXCLUDE):
         return None
