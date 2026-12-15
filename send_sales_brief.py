@@ -438,17 +438,21 @@ TOC_SHORT = {"Today’s Top 3": "Top 3", "주요 경쟁사 주가": "주가", "�
 
 def pair_articles(rows):
     """넓은 화면에서 세로 길이를 줄이려고, 같은 묶음 안에서 이어지는 기사 카드 2개를 한 줄(2단)에 배치.
-    휴대폰에서는 .stack 규칙으로 다시 한 줄에 하나씩."""
-    key = '<td style="padding:0 32px 12px">'
-    inner = lambda r: r[r.index(key) + len(key):r.rindex("</td></tr>")]
+    두 카드를 같은 표의 같은 줄 칸으로 만들어 높이가 항상 같게 맞춤. 휴대폰에서는 한 줄에 하나씩."""
+    def parts(r):
+        border = re.search(r"border-left:3px solid ([^;\"]+)", r).group(1)
+        body = r[r.index('<td style="padding:14px 16px">') + len('<td style="padding:14px 16px">'):r.rindex("</td></tr>\n </table>")]
+        return border, body
     out, i = [], 0
     while i < len(rows):
         r = rows[i]
         if r.startswith("<!--ART-->") and i + 1 < len(rows) and rows[i + 1].startswith("<!--ART-->"):
-            a, b = inner(r), inner(rows[i + 1])
+            (ba, a), (bb, b) = parts(r), parts(rows[i + 1])
+            cell = lambda bd, body, cls: (f'<td class="c2{cls}" width="49%" valign="top" style="vertical-align:top;background:#fff;'
+                                          f'border:1px solid {LINE};border-left:3px solid {bd};padding:14px 16px">{body}</td>')
             out.append('<!--ART--><!--ART-->\n<tr><td style="padding:0 32px 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
-                       f'<td class="stack" width="50%" valign="top" style="padding-right:6px">{a}</td>'
-                       f'<td class="stack pr2" width="50%" valign="top" style="padding-left:6px">{b}</td></tr></table></td></tr>')
+                       + cell(ba, a, "") + '<td class="hide-sm" width="2%" style="font-size:0;line-height:0">&nbsp;</td>' + cell(bb, b, " c2b")
+                       + '</tr></table></td></tr>')
             i += 2
         else:
             out.append(r)
@@ -988,6 +992,8 @@ def build(cfg, now):
     prev_wk = [i for i in news if pub_dt(i) is not None and pw_since <= pub_dt(i) < wk_since]
     p_comp = sum(1 for i in prev_wk if i.get("competitor_mentions") or i.get("competitor_company_mentions") or i.get("competitor_product_mentions"))
     p_own = sum(1 for i in prev_wk if i.get("own_brand_mentions") or i.get("own_company_mentions") or i.get("own_product_mentions"))
+    p_total, p_ov = len(prev_wk), sum(1 for i in prev_wk if i.get("is_overseas"))
+    k_cty = len({i.get("country") or "글로벌" for i in week if i.get("is_overseas")})
     items = dedupe(items)
     # 써지컬 전용 기사는 '써지컬 동향' 섹션으로 따로 모음 (기존 경쟁사·해외 섹션은 에스테틱 범위 그대로)
     surg_all = [i for i in items if i.get("segments") == ["써지컬"]]
@@ -1058,14 +1064,17 @@ def build(cfg, now):
 </td></tr>""")
     sns = sns_data()
     rows.append(kpi_strip([
-        ("수집 기사 · 최근 7일", f"{k_total:,}건", False, "", True),
-        ("경쟁사 언급 · 7일", f"{k_comp:,}건", False, wow(k_comp, p_comp)),
+        ("수집 기사 · 최근 7일", f"{k_total:,}건", False,
+         (("• " + w_tot + "<br>") if (w_tot := wow(k_total, p_total)) else "")
+         + f"• 국내 <b>{k_total - k_ov:,}</b> · 해외 <b>{k_ov:,}</b>", True),
+        ("경쟁사 언급 · 7일", f"{k_comp:,}건", False, ("• " + w_c) if (w_c := wow(k_comp, p_comp)) else ""),
         ("원텍 언급 · 7일", f"{k_own:,}건", True,
          (("• " + w_own + "<br>") if (w_own := wow(k_own, p_own)) else "") +
          (f"• 전체 중 <b style=\"color:{OR}\">{k_own / k_total * 100:.1f}%</b><br>• 브랜드 Share <b style=\"color:{OR}\">{k_own / (k_own + k_comp) * 100:.1f}%</b>"
           if k_total and (k_own + k_comp) else "")),
     ] + ([sc] if (sc := sns_cell(sns)) else []) + [
-        ("해외 기사 · 7일", f"{k_ov:,}건", False, "", True),
+        ("해외 기사 · 7일", f"{k_ov:,}건", False,
+         (("• " + w_ov + "<br>") if (w_ov := wow(k_ov, p_ov)) else "") + f"• <b>{k_cty}</b>개국", True),
     ]))
 
     # ① 이슈
@@ -1231,7 +1240,7 @@ def build(cfg, now):
     # 휴대폰에서 좌우 여백 줄이기 (지원하는 메일 앱에서만 적용, PC 메일은 그대로)
     body = re.sub(r'<td([^>]*?) style="padding:(\S+) 32px', r'<td\1 class="px" style="padding:\2 32px', body)
     doc = f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WONTECH Sales Morning Brief</title>
-<style>@media only screen and (max-width:480px){{.px{{padding-left:14px!important;padding-right:14px!important}}.stack{{display:block!important;width:100%!important;box-sizing:border-box;padding-left:0!important;padding-right:0!important}}.pr2{{padding-top:12px!important}}.hide-sm{{display:none!important}}}}</style></head>
+<style>@media only screen and (max-width:480px){{.px{{padding-left:14px!important;padding-right:14px!important}}.stack{{display:block!important;width:100%!important;box-sizing:border-box;padding-left:0!important;padding-right:0!important}}.c2{{display:block!important;width:100%!important;box-sizing:border-box}}.c2b{{margin-top:12px!important}}.hide-sm{{display:none!important}}}}</style></head>
 <body style="margin:0;padding:0;background:{BG}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{BG}"><tr><td align="center" style="padding:24px 8px">
 <table role="presentation" width="960" cellpadding="0" cellspacing="0" style="max-width:960px;width:100%;background:#FAF9F7;border:1px solid {LINE}">
