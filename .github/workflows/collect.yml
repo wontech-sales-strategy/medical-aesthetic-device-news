@@ -67,7 +67,13 @@ jobs:
         continue-on-error: true
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
-        run: python dart_disclosures.py        
+        run: python dart_disclosures.py  
+      - name: KOTRA 해외시장뉴스
+        working-directory: collectors
+        continue-on-error: true
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: python kotra_news.py
       - name: 변경사항 커밋 및 푸시
         run: |
           git config user.name "news-clipping-bot"
