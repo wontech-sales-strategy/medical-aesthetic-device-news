@@ -6,6 +6,7 @@
 - 저작권: KOTRA 해외시장뉴스는 공공누리 유형 표시(대부분 4유형: 출처표시·상업적 이용금지·변경금지).
   그래서 본문은 저장·가공하지 않고, 제목·국가·무역관·게시일·KOTRA가 단 키워드·원문 링크만 출처와 함께 게시함
 """
+import html
 import json
 import os
 import re
@@ -29,11 +30,13 @@ KEEP_DAYS = 120                 # 보관 기간
 # 관련 판정: 제목·키워드·요약에 아래 말이 하나라도 있으면 관련
 STRONG = ["미용의료", "미용 의료", "미용기기", "미용 기기", "피부미용", "에스테틱", "aesthetic", "의료미용", "의료 미용",
           "레이저", "laser", "고주파", "hifu", "하이푸", "초음파 리프팅", "리프팅", "피부과", "성형", "보톡스", "필러",
-          "안티에이징", "뷰티 디바이스", "뷰티디바이스", "홈뷰티", "의료관광", "뷰티", "클리닉",
+          "안티에이징", "뷰티 디바이스", "뷰티디바이스", "뷰티기기", "뷰티 기기", "홈뷰티", "의료관광", "시술",
           "전립선", "요로결석", "하지정맥", "정맥류", "치핵", "비뇨"]
 # '의료기기'는 범위가 넓어 의료바이오 분야 글에서만 인정
 MEDICAL = ["의료기기", "의료 기기", "의료장비", "의료 장비", "medical device"]
-EXCLUDE = ["반려동물", "펫", "식품", "농산물", "수산", "제약 원료", "백신", "의약품 원료"]
+EXCLUDE = ["반려동물", "펫", "식품", "농산물", "수산", "제약 원료", "백신", "의약품 원료",
+           # 화장품만 다루는 글은 제외 (위 STRONG 단어가 같이 있으면 유지)
+           "화장품", "스킨케어", "색조", "선케어", "선크림", "향수", "그루밍", "k-뷰티", "k뷰티"]
 
 
 def fetch(key, params):
@@ -61,12 +64,12 @@ def fetch(key, params):
 
 
 def clean(v):
-    return re.sub(r"\s+", " ", str(v or "").replace('"', "")).strip()
+    return re.sub(r"\s+", " ", html.unescape(str(v or "")).replace('"', "")).strip()
 
 
 def relevant(it):
     text = " ".join(clean(it.get(k)) for k in ("newsTitl", "kwrd", "cntntSumar", "cmdltNmKorn")).lower()
-    if any(x.lower() in text for x in EXCLUDE) and not any(x.lower() in text for x in STRONG[:12]):
+    if any(x.lower() in text for x in EXCLUDE) and not any(x.lower() in text for x in STRONG):
         return False
     if any(x.lower() in text for x in STRONG):
         return True
@@ -104,7 +107,9 @@ def run():
         print(f"[KOTRA] {e} → 기존 자료 유지", file=sys.stderr)
         return
 
-    old = {i["id"]: i for i in load_old()}
+    # 기준이 바뀌어도 맞게: 예전에 저장한 글도 제목·키워드로 다시 걸러냄
+    old = {i["id"]: i for i in load_old()
+           if relevant({"newsTitl": i.get("title"), "kwrd": ",".join(i.get("keywords", [])), "indstCdList": i.get("industry_cd", "")})}
     found = now.strftime("%Y-%m-%d")
     for it in raw:
         sn = clean(it.get("bbstxSn"))
@@ -119,6 +124,7 @@ def run():
             "date": clean(it.get("othbcDt"))[:10],
             "type": clean(it.get("infoCl")),
             "industry": clean(it.get("indstCl")),
+            "industry_cd": clean(it.get("indstCdList")),
             "keywords": [k.strip() for k in clean(it.get("kwrd")).split(",") if k.strip()][:6],
             "url": clean(it.get("kotraNewsUrl")),
             "license": clean(it.get("dataType")),
