@@ -588,6 +588,9 @@ body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFo
 .iconbtn:hover{color:var(--accent);border-color:var(--accent)}
 .kotra-kw{font-size:11px;color:var(--muted);margin-top:3px}
 #kotraCard{scroll-margin-top:84px}
+.sp-dd{font-weight:800;color:var(--text)}.sp-dd.hot{color:var(--accent)}
+.disc-type.sp-ok{background:#e6f6f4;color:#0f766e}.disc-type.sp-sme{background:var(--surface2);color:var(--sub)}.disc-type.sp-chk{background:#fff4e0;color:#b45309}
+#supportCard{scroll-margin-top:84px}
 </style>
 </head>
 <body>
@@ -710,6 +713,7 @@ body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFo
     </main>
 
     <aside class="right-col">
+      <div class="right-card" id="supportCard" style="display:none"><div class="right-title">정부 지원사업 공고 · 의료기기·수출</div><div id="supportList"></div><button class="disc-more" id="supportMore">더보기 ▾</button><div class="patent-note" id="supportNote"></div></div>
       <div class="right-card" id="kotraCard" style="display:none"><div class="right-title">KOTRA 해외시장뉴스 · 원텍 관련</div><div id="kotraList"></div><button class="disc-more" id="kotraMore">더보기 ▾</button><div class="patent-note" id="kotraNote"></div></div>
       <div class="right-card" id="discCard" style="display:none"><div class="right-title">경쟁사 주요 공시 · DART</div><div id="discList"></div><button class="disc-more" id="discMore">더보기 ▾</button><div class="patent-note" id="discNote"></div></div>
       <div class="right-card"><div class="cal-head"><button id="prev">‹</button><b id="calTitle"></b><button id="next">›</button></div><div class="cal-grid" id="calendar"></div><div class="cal-detail" id="calDetail">날짜를 클릭하면 학회·전시회 정보를 볼 수 있습니다.</div></div>
@@ -1064,6 +1068,23 @@ async function loadKotra(){
   kotraCard.style.display='';
 }
 loadKotra();
+
+// ───── 정부 지원사업 공고 (기업마당) ─────
+let supShow=6;
+async function loadSupport(){
+  let d;try{const r=await fetch('data/support_programs.json',{cache:'no-store'});if(!r.ok)return;d=await r.json()}catch(e){return}
+  const it=d.items||[];if(!it.length)return;
+  const t0=new Date();t0.setHours(0,0,0,0);
+  const dday=i=>{if(!i.end)return'상시';const n=Math.round((new Date(i.end+'T00:00:00')-t0)/864e5);return n<=0?'오늘 마감':'D-'+n};
+  const cls={'중견 가능':'sp-ok','중소 전용':'sp-sme','대상 확인':'sp-chk'};
+  const draw=()=>{supportList.innerHTML=it.slice(0,supShow).map(i=>{const dd=dday(i);const hot=dd==='오늘 마감'||(dd.startsWith('D-')&&+dd.slice(2)<=7);
+      return `<a class="disc-row" href="${escH(i.url)}" target="_blank" rel="noopener"><div class="disc-top"><span class="sp-dd${hot?' hot':''}">${dd}</span><span class="disc-type ${cls[i.elig]||'sp-chk'}">${escH(i.elig)}</span>${i.kotra?'<span class="disc-type">KOTRA</span>':''}</div><div class="disc-title">${escH(i.title)}</div><div class="kotra-kw">${escH(i.exec||i.org||'')}</div></a>`}).join('');
+    supportMore.style.display=it.length>supShow?'':'none';supportMore.textContent=`더보기 ▾ (${it.length-supShow}건 더)`};
+  supportMore.onclick=()=>{supShow+=10;draw()};draw();
+  supportNote.textContent=`출처: ${d.source} · ${d.note} · 갱신 ${d.updated_at}`;
+  supportCard.style.display='';
+}
+loadSupport();
 
 // ───── 경쟁사 글로벌 인허가 Tracker ─────
 let regData=null,regShow=12,regCo='전체';

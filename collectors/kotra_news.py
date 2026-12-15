@@ -146,3 +146,10 @@ def run():
 
 if __name__ == "__main__":
     run()
+
+    # 같은 공공데이터포털 키를 쓰는 '정부 지원사업 공고' 수집도 이 단계에서 함께 실행 (워크플로 수정 없이)
+    try:
+        import support_programs
+        support_programs.run()
+    except Exception as e:  # noqa: BLE001
+        print(f"[지원사업] 실행 실패: {e}", file=sys.stderr)

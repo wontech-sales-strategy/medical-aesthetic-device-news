@@ -430,7 +430,7 @@ def article(i, info=None, accent=False):
 
 
 TOC_SHORT = {"Today’s Top 3": "Top 3", "주요 경쟁사 주가": "주가", "경쟁사 신규 인허가": "신규 인허가",
-             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "KOTRA 해외시장 소식": "KOTRA", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
+             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "KOTRA 해외시장 소식": "KOTRA", "지원사업 공고": "지원사업", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
              "다가오는 학회·전시회": "학회·전시회"}
 
 
@@ -673,6 +673,44 @@ def kotra_alerts(kd, now, days=7, limit=6):
 <tr><td style="padding:0 32px 6px">
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">{rows}</table>
  <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: KOTRA 해외시장뉴스(공공데이터포털) · 의료바이오·뷰티 분야 중 원텍 관련 글 · 본문은 제목을 누르면 KOTRA 원문에서 볼 수 있습니다</div>
+</td></tr>"""
+
+
+def support_alerts(sp, now, days=30, limit=6):
+    """정부 지원사업 공고 중 의료기기·수출 관련, 마감 days일 이내(상시 포함) 공고. 마감 빠른 순."""
+    today = now.strftime("%Y-%m-%d")
+    until = (now + timedelta(days=days)).strftime("%Y-%m-%d")
+    out = [i for i in sp.get("items") or [] if (not i.get("end")) or today <= i["end"] <= until]
+    out = sorted(out, key=lambda i: (i.get("end") or "9999", i.get("elig") != "중견 가능"))[:limit]
+    if not out:
+        return ""
+    chip_c = {"중견 가능": ("#E6F6F4", "#0F766E"), "중소 전용": ("#F1EFEB", "#6B6B6B"), "대상 확인": ("#FFF4E0", "#B45309")}
+
+    def dday(i):
+        if not i.get("end"):
+            return "상시"
+        d = (datetime.strptime(i["end"], "%Y-%m-%d").date() - now.date()).days
+        return "오늘 마감" if d == 0 else f"D-{d}"
+    def span_txt(i):
+        if i.get("start") and i.get("end"):
+            return i["start"][5:].replace("-", ".") + "~" + i["end"][5:].replace("-", ".")
+        return i.get("period", "")
+    rows = ""
+    for i in out:
+        bg, fg = chip_c.get(i.get("elig"), chip_c["대상 확인"])
+        dd = dday(i)
+        urgent = dd in ("오늘 마감",) or (dd.startswith("D-") and int(dd[2:]) <= 7)
+        rows += (f'<tr><td width="64" align="center" style="padding:10px 8px;border-top:1px solid {LINE};vertical-align:top;'
+                 f'font:800 12px {FONT};color:{OR if urgent else INK};white-space:nowrap">{dd}</td>'
+                 f'<td style="padding:10px 14px 10px 4px;border-top:1px solid {LINE}">'
+                 f'<span style="display:inline-block;background:{bg};color:{fg};font:700 10px {FONT};padding:2px 6px;border-radius:3px;margin-right:6px">{e(i.get("elig"))}</span>'
+                 + (f'<span style="display:inline-block;background:{INK};color:#fff;font:700 10px {FONT};padding:2px 6px;border-radius:3px;margin-right:6px">KOTRA</span>' if i.get("kotra") else "")
+                 + f'<a href="{e(i.get("url", ""))}" target="_blank" style="font:700 14px/1.5 {FONT};color:{INK};text-decoration:none">{e(i.get("title", ""))}</a>'
+                 f'<div style="font:400 11px {FONT};color:{MUTED};margin-top:3px">{e(i.get("exec") or i.get("org", ""))} · 신청 {e(span_txt(i))}</div></td></tr>')
+    return f"""
+<tr><td style="padding:0 32px 6px">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">{rows}</table>
+ <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: 기업마당 지원사업 공고(공공데이터포털) · 의료기기·미용·헬스케어 관련 또는 의료기기 관련 기관의 수출·해외진출 사업 · 지원대상(중견 가능 여부)은 공고 원문에서 꼭 확인해 주세요</div>
 </td></tr>"""
 
 
@@ -1111,6 +1149,12 @@ def build(cfg, now):
         rows.append(section(next(sec_no), "KOTRA 해외시장 소식", "최근 7일 · 의료바이오·뷰티", more_link(dash, anchor="kotraCard")))
         rows.append(k_html or empty("최근 7일 동안 원텍 관련 KOTRA 해외시장뉴스가 없습니다."))
 
+    # 정부 지원사업 공고 (마감 임박, 의료기기·수출 관련)
+    sp = load_json("support_programs.json", {})
+    if sp.get("items") is not None:
+        rows.append(section(next(sec_no), "지원사업 공고", "마감 30일 이내 · 의료기기·수출", more_link(dash, anchor="supportCard")))
+        rows.append(support_alerts(sp, now) or empty("마감 30일 이내의 관련 지원사업 공고가 없습니다."))
+
     # ② 경쟁사 주가
     stocks = load_json("stocks.json", {})
     if stocks.get("items"):
@@ -1168,7 +1212,7 @@ def build(cfg, now):
  </td></tr></table>
 </td></tr>
 <tr><td style="padding:18px 32px 28px;font:400 11px/1.7 {FONT};color:{MUTED}">
- 영업전략팀 발행 · 평일 오전 9시 자동 발송 · 기사: {span} · 숫자 카드: 최근 7일 · 수집 범위: 네이버 뉴스, Google News 22개국판, KOTRA 해외시장뉴스, DART, 식약처, 건강보험심사평가원<br>
+ 영업전략팀 발행 · 평일 오전 9시 자동 발송 · 기사: {span} · 숫자 카드: 최근 7일 · 수집 범위: 네이버 뉴스, Google News 22개국판, KOTRA 해외시장뉴스, 기업마당, DART, 식약처, 건강보험심사평가원<br>
  {'요약·영업 포인트는 원문 기사를 바탕으로 AI(Google Gemini)가 작성했습니다. 정확한 내용은 원문을 확인해 주세요.<br>' if ai else ''}
  문의·수신 변경: 영업전략팀
 </td></tr>""")
