@@ -591,6 +591,7 @@ body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFo
 .sp-dd{font-weight:800;color:var(--text)}.sp-dd.hot{color:var(--accent)}
 .disc-type.sp-ok{background:#e6f6f4;color:#0f766e}.disc-type.sp-sme{background:var(--surface2);color:var(--sub)}.disc-type.sp-chk{background:#fff4e0;color:#b45309}
 #supportCard{scroll-margin-top:84px}
+.badge-kotra{display:inline-block;background:var(--accent);color:#fff;padding:1px 6px;border-radius:99px;font-size:10px;font-weight:700;margin-right:4px}
 </style>
 </head>
 <body>
@@ -714,7 +715,6 @@ body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFo
 
     <aside class="right-col">
       <div class="right-card" id="supportCard" style="display:none"><div class="right-title">정부 지원사업 공고 · 의료기기·수출</div><div id="supportList"></div><button class="disc-more" id="supportMore">더보기 ▾</button><div class="patent-note" id="supportNote"></div></div>
-      <div class="right-card" id="kotraCard" style="display:none"><div class="right-title">KOTRA 해외시장뉴스 · 원텍 관련</div><div id="kotraList"></div><button class="disc-more" id="kotraMore">더보기 ▾</button><div class="patent-note" id="kotraNote"></div></div>
       <div class="right-card" id="discCard" style="display:none"><div class="right-title">경쟁사 주요 공시 · DART</div><div id="discList"></div><button class="disc-more" id="discMore">더보기 ▾</button><div class="patent-note" id="discNote"></div></div>
       <div class="right-card"><div class="cal-head"><button id="prev">‹</button><b id="calTitle"></b><button id="next">›</button></div><div class="cal-grid" id="calendar"></div><div class="cal-detail" id="calDetail">날짜를 클릭하면 학회·전시회 정보를 볼 수 있습니다.</div></div>
       <div class="right-card"><div class="right-title">다가오는 학회 · 전시회</div><div id="eventList"></div></div>
@@ -822,7 +822,7 @@ function renderBrief(items){if(!items.length){briefText.textContent='선택한 �
   const sh=shareOf();if(sh){const b=document.createElement('b');b.className='brief-share';b.textContent=` 원텍 언급 ${sh.o}건으로 전체 뉴스 중 ${sh.a.toFixed(1)}%, 브랜드 언급(원텍 ${sh.o}·경쟁사 ${sh.c}) 중 ${sh.b.toFixed(1)}%의 Share입니다.`;briefText.appendChild(b)}}
 const CATEGORY_COLORS={'RF':{bg:'#fff0e8',text:'#c2410c'},'HIFU':{bg:'#e8f1ff',text:'#1d4ed8'},'Laser·Pico':{bg:'#f1edff',text:'#5846a8'},'RF Microneedling':{bg:'#fde8f1',text:'#be185d'},'Surgical':{bg:'#e6f6f4',text:'#0f766e'},'비뇨·결석':{bg:'#e6f6f4',text:'#0f766e'},'정맥·치핵':{bg:'#e8f0fb',text:'#1e40af'},'여성·CO2':{bg:'#fbe9f3',text:'#9d174d'},'통증·PBM':{bg:'#f3eefc',text:'#6b21a8'},'시장동향':{bg:'#eaf7ea',text:'#15803d'},'신제품·출시':{bg:'#fff7e0',text:'#a16207'},'인허가·규제':{bg:'#fdeaea',text:'#b91c1c'},'학회·임상':{bg:'#e7f5fb',text:'#0369a1'},'글로벌사업':{bg:'#eef2f6',text:'#475569'}};
 function categoryPill(cats){const allow=preferredCats();const c=A(cats).find(x=>allow.includes(x))||'기타';const col=CATEGORY_COLORS[c]||{bg:'var(--surface2)',text:'var(--sub)'};return `<span class="cat-pill" style="background:${col.bg};color:${col.text}">${c}</span>`}
-function renderNews(items){newsList.innerHTML=items.length?items.slice(0,80).map(i=>`<a class="news has-pill" href="${i.link}" target="_blank" rel="noopener">${categoryPill(i.categories)}<div class="news-body"><div class="news-title">${i.is_overseas?`<span class="badge-overseas">${i.country||'해외'}</span>`:''}${own(i)?'<span class="badge">WONTECH</span>':''}${i.title}</div><div class="meta">${i.source||''} · ${A(i.categories).join(' · ')} · ${D(i.pub_date)?D(i.pub_date).toLocaleDateString('ko-KR'):''}${i.is_overseas?` · <span class="tr-link" data-t="${encodeURIComponent(i.title)}">번역</span>`:''}</div></div></a>`).join(''):'<div class="empty">해당 조건의 기사가 없습니다.</div>'}
+function renderNews(items){newsList.innerHTML=items.length?items.slice(0,80).map(i=>`<a class="news has-pill" href="${i.link}" target="_blank" rel="noopener">${categoryPill(i.categories)}<div class="news-body"><div class="news-title">${i.kotra?'<span class="badge-kotra">KOTRA</span>':''}${i.is_overseas?`<span class="badge-overseas">${i.country||'해외'}</span>`:''}${own(i)?'<span class="badge">WONTECH</span>':''}${i.title}</div><div class="meta">${i.source||''} · ${A(i.categories).join(' · ')} · ${D(i.pub_date)?D(i.pub_date).toLocaleDateString('ko-KR'):''}${i.is_overseas?` · <span class="tr-link" data-t="${encodeURIComponent(i.title)}">번역</span>`:''}</div></div></a>`).join(''):'<div class="empty">해당 조건의 기사가 없습니다.</div>'}
 function render(){document.querySelectorAll('.seg-tab').forEach(x=>x.classList.toggle('active',x.dataset.seg===state.segment));document.querySelectorAll('.period button').forEach(x=>x.classList.toggle('active',+x.dataset.days===state.days));renderCats();renderCountries();const items=baseFiltered();renderTop(items);renderExposure();renderMetrics(items);renderBrief(items);renderNews(items);const ds=allNews.map(i=>D(i.pub_date)).filter(Boolean);lastUpdated.textContent=ds.length?`최근 수집 기사: ${new Date(Math.max(...ds)).toLocaleString('ko-KR')}`:'아직 수집된 데이터가 없습니다.';syncUrl()}
 document.querySelectorAll('.seg-tab').forEach(x=>x.onclick=()=>{state.segment=x.dataset.seg;state.category='전체';state.product='전체';state.kpi=null;render();syncReg();renderEvents();loadPatent()});document.querySelectorAll('.period button').forEach(x=>x.onclick=()=>{state.days=+x.dataset.days;render()});searchBox.oninput=e=>{state.q=e.target.value.trim();render()};if(state.q)searchBox.value=state.q;
 shareBtn.onclick=async()=>{const u=location.href;let ok=false;try{await navigator.clipboard.writeText(u);ok=true}catch(e){try{const t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();ok=document.execCommand('copy');t.remove()}catch(_){}}
@@ -840,6 +840,17 @@ async function load(){
   }catch(e){
     allNews=[];
   }
+  // KOTRA 해외시장뉴스(원텍 관련 글)를 뉴스 목록에 합쳐서 'KOTRA' 표시로 보여줌
+  try{
+    const k=await fetch('data/kotra_news.json',{cache:'no-store'});
+    if(k.ok){const kd=await k.json();
+      const surg=/전립선|요로|결석|정맥|치핵|비뇨|수술|홀뮴|CO2/;
+      allNews=allNews.concat((kd.items||[]).filter(x=>x.date).map(x=>({title:x.title,link:x.url,source:`KOTRA ${x.office||''}`.trim(),
+        pub_date:x.date+'T09:00:00+09:00',categories:['시장동향'],segments:[surg.test(x.title+' '+(x.keywords||[]).join(' '))?'써지컬':'에스테틱'],
+        is_overseas:true,country:x.country||'글로벌',kotra:true})))
+        .sort((a,b)=>(D(b.pub_date)||0)-(D(a.pub_date)||0));
+    }
+  }catch(e){}
 
   render();
   loadEvents();
@@ -1054,20 +1065,6 @@ async function loadDisclosures(){
 }
 loadDisclosures();
 
-// ───── KOTRA 해외시장뉴스 (원텍 관련 글, 제목·링크만) ─────
-let kotraShow=6;
-async function loadKotra(){
-  let d;try{const r=await fetch('data/kotra_news.json',{cache:'no-store'});if(!r.ok)return;d=await r.json()}catch(e){return}
-  const it=d.items||[];if(!it.length)return;
-  const now=new Date();
-  const draw=()=>{kotraList.innerHTML=it.slice(0,kotraShow).map(i=>{const dt=(i.date||'').slice(5).replace('-','.');const nw=(now-new Date(i.found))<3*864e5;
-      return `<a class="disc-row" href="${escH(i.url)}" target="_blank" rel="noopener"><div class="disc-top"><span class="disc-co">${escH(i.country||'글로벌')}</span><span class="disc-type">${escH(i.type||'')}</span><span>${dt}</span>${nw?'<span class="disc-new">NEW</span>':''}</div><div class="disc-title">${escH(i.title)}</div>${(i.keywords||[]).length?`<div class="kotra-kw">${i.keywords.slice(0,4).map(k=>'#'+escH(k)).join(' ')}</div>`:''}</a>`}).join('');
-    kotraMore.style.display=it.length>kotraShow?'':'none';kotraMore.textContent=`더보기 ▾ (${it.length-kotraShow}건 더)`};
-  kotraMore.onclick=()=>{kotraShow+=10;draw()};draw();
-  kotraNote.textContent=`출처: ${d.source} · ${d.note} · 갱신 ${d.updated_at}`;
-  kotraCard.style.display='';
-}
-loadKotra();
 
 // ───── 정부 지원사업 공고 (기업마당) ─────
 let supShow=6;

@@ -30,7 +30,7 @@ from datetime import datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from email.header import Header
-from email.utils import formataddr, getaddresses, parsedate_to_datetime
+from email.utils import format_datetime, formataddr, getaddresses, parsedate_to_datetime
 
 import requests
 
@@ -414,6 +414,8 @@ def article(i, info=None, accent=False):
     tag = ""
     if i.get("is_overseas"):
         tag = f'<span style="display:inline-block;background:{INK};color:#fff;font:700 10px {FONT};padding:2px 7px;border-radius:3px;margin-right:6px">{e(i.get("country") or "해외")}</span>'
+    if i.get("kotra"):
+        tag = f'<span style="display:inline-block;background:{OR};color:#fff;font:700 10px {FONT};padding:2px 7px;border-radius:3px;margin-right:4px">KOTRA</span>' + tag
     border = OR if accent else LINE
     return f"""<!--ART-->
 <tr><td style="padding:0 32px 12px">
@@ -430,8 +432,28 @@ def article(i, info=None, accent=False):
 
 
 TOC_SHORT = {"Today’s Top 3": "Top 3", "주요 경쟁사 주가": "주가", "경쟁사 신규 인허가": "신규 인허가",
-             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "KOTRA 해외시장 소식": "KOTRA", "지원사업 공고": "지원사업", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
+             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "지원사업 공고": "지원사업", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
              "다가오는 학회·전시회": "학회·전시회"}
+
+
+def pair_articles(rows):
+    """넓은 화면에서 세로 길이를 줄이려고, 같은 묶음 안에서 이어지는 기사 카드 2개를 한 줄(2단)에 배치.
+    휴대폰에서는 .stack 규칙으로 다시 한 줄에 하나씩."""
+    key = '<td style="padding:0 32px 12px">'
+    inner = lambda r: r[r.index(key) + len(key):r.rindex("</td></tr>")]
+    out, i = [], 0
+    while i < len(rows):
+        r = rows[i]
+        if r.startswith("<!--ART-->") and i + 1 < len(rows) and rows[i + 1].startswith("<!--ART-->"):
+            a, b = inner(r), inner(rows[i + 1])
+            out.append('<!--ART--><!--ART-->\n<tr><td style="padding:0 32px 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>'
+                       f'<td class="stack" width="50%" valign="top" style="padding-right:6px">{a}</td>'
+                       f'<td class="stack pr2" width="50%" valign="top" style="padding-left:6px">{b}</td></tr></table></td></tr>')
+            i += 2
+        else:
+            out.append(r)
+            i += 1
+    return out
 
 
 def toc_row(rows):
@@ -443,8 +465,8 @@ def toc_row(rows):
             if cur:
                 parts.append(f"{TOC_SHORT.get(cur, cur)}{f' <b>{n}</b>' if n else ''}")
             cur, n = html.unescape(m.group(1)), 0
-        elif r.startswith("<!--ART-->"):
-            n += 1
+        elif "<!--ART-->" in r:
+            n += r.count("<!--ART-->")
     if not parts:
         return ""
     return (f'<tr><td style="padding:14px 32px 0;font:400 12px/1.8 {FONT};color:{SUB}">'
@@ -651,28 +673,6 @@ def disc_alerts(disc, now):
 <tr><td style="padding:0 32px 6px">
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">{rows}</table>
  <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: {e(disc.get('source', ''))} · 실적·계약·투자·자금·지배구조 공시만 · 공시 원문은 제목 클릭</div>
-</td></tr>"""
-
-
-def kotra_alerts(kd, now, days=7, limit=6):
-    """KOTRA 해외시장뉴스 중 원텍 관련 글 (최근 days일 게시분). 제목·국가·무역관·키워드·원문 링크만 (본문 미게재)."""
-    since = (now - timedelta(days=days)).strftime("%Y-%m-%d")
-    out = [i for i in kd.get("items") or [] if (i.get("date") or i.get("found", "")) >= since][:limit]
-    if not out:
-        return ""
-    rows = "".join(
-        f'<tr><td style="padding:10px 14px;border-top:1px solid {LINE};vertical-align:top;white-space:nowrap">'
-        f'<span style="display:inline-block;background:{INK};color:#fff;font:700 10px {FONT};padding:2px 7px;border-radius:3px">{e(i.get("country") or "글로벌")}</span></td>'
-        f'<td style="padding:10px 14px 10px 0;border-top:1px solid {LINE}">'
-        f'<a href="{e(i.get("url", ""))}" target="_blank" style="font:700 14px/1.5 {FONT};color:{INK};text-decoration:none">{e(i.get("title", ""))}</a>'
-        f'<div style="font:400 11px {FONT};color:{MUTED};margin-top:3px">{e(i.get("office", ""))} · {e(i.get("type", ""))} · {e(i.get("date", ""))}'
-        + (f' · <span style="color:{SUB}">#{" #".join(e(k) for k in i.get("keywords", [])[:4])}</span>' if i.get("keywords") else "")
-        + '</div></td></tr>'
-        for i in out)
-    return f"""
-<tr><td style="padding:0 32px 6px">
- <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">{rows}</table>
- <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: KOTRA 해외시장뉴스(공공데이터포털) · 의료바이오·뷰티 분야 중 원텍 관련 글 · 본문은 제목을 누르면 KOTRA 원문에서 볼 수 있습니다</div>
 </td></tr>"""
 
 
@@ -1134,20 +1134,23 @@ def build(cfg, now):
     else:
         rows.append(empty("최근 7일 써지컬 관련 기사가 없습니다."))
 
-    # ④ 해외
-    rows.append(section(next(sec_no), "해외 시장 소식", f"{len(seen_c)}개국"))
+    # ④ 해외 (KOTRA 해외시장뉴스 중 원텍 관련 글을 앞에 함께 표시, KOTRA 배지)
+    kd = load_json("kotra_news.json", {})
+    k_since = (now - timedelta(days=7)).strftime("%Y-%m-%d")
+    kotra_items = [{"title": k.get("title", ""), "link": k.get("url", ""), "source": f"KOTRA {k.get('office', '')}".strip(),
+                    "pub_date": format_datetime(datetime.strptime(k["date"], "%Y-%m-%d").replace(hour=9, tzinfo=KST)),
+                    "summary": " ".join("#" + w for w in k.get("keywords", [])[:5]), "is_overseas": True,
+                    "country": k.get("country") or "글로벌", "kotra": True}
+                   for k in kd.get("items") or [] if (k.get("date") or "") >= k_since and k.get("date")][:3]
+    ov_pick = kotra_items + ov_pick
+    for k in kotra_items:
+        seen_c[k["country"]] = seen_c.get(k["country"], 0)
+    rows.append(section(next(sec_no), "해외 시장 소식", f"{len(seen_c)}개국" + (" · KOTRA 포함" if kotra_items else "")))
     if ov_pick:
         for i in ov_pick:
             rows.append(article(i, info.get(i["link"])))
     else:
         rows.append(empty("최근 해외 기사가 없습니다."))
-
-    # KOTRA 해외시장뉴스 (원텍 관련 글만)
-    kd = load_json("kotra_news.json", {})
-    if kd.get("items") is not None:
-        k_html = kotra_alerts(kd, now)
-        rows.append(section(next(sec_no), "KOTRA 해외시장 소식", "최근 7일 · 의료바이오·뷰티", more_link(dash, anchor="kotraCard")))
-        rows.append(k_html or empty("최근 7일 동안 원텍 관련 KOTRA 해외시장뉴스가 없습니다."))
 
     # 정부 지원사업 공고 (마감 임박, 의료기기·수출 관련)
     sp = load_json("support_programs.json", {})
@@ -1217,6 +1220,7 @@ def build(cfg, now):
  문의·수신 변경: 영업전략팀
 </td></tr>""")
 
+    rows = pair_articles(rows)
     toc = toc_row(rows)
     if toc:
         at = rows.index(brief) + 1 if brief in rows else 2
@@ -1227,10 +1231,10 @@ def build(cfg, now):
     # 휴대폰에서 좌우 여백 줄이기 (지원하는 메일 앱에서만 적용, PC 메일은 그대로)
     body = re.sub(r'<td([^>]*?) style="padding:(\S+) 32px', r'<td\1 class="px" style="padding:\2 32px', body)
     doc = f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WONTECH Sales Morning Brief</title>
-<style>@media only screen and (max-width:480px){{.px{{padding-left:14px!important;padding-right:14px!important}}.stack{{display:block!important;width:100%!important;box-sizing:border-box}}.hide-sm{{display:none!important}}}}</style></head>
+<style>@media only screen and (max-width:480px){{.px{{padding-left:14px!important;padding-right:14px!important}}.stack{{display:block!important;width:100%!important;box-sizing:border-box;padding-left:0!important;padding-right:0!important}}.pr2{{padding-top:12px!important}}.hide-sm{{display:none!important}}}}</style></head>
 <body style="margin:0;padding:0;background:{BG}">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:{BG}"><tr><td align="center" style="padding:24px 8px">
-<table role="presentation" width="680" cellpadding="0" cellspacing="0" style="max-width:680px;width:100%;background:#FAF9F7;border:1px solid {LINE}">
+<table role="presentation" width="960" cellpadding="0" cellspacing="0" style="max-width:960px;width:100%;background:#FAF9F7;border:1px solid {LINE}">
 {body}
 </table></td></tr></table></body></html>"""
 
