@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 20:52",
+  "updated_at": "2026-12-16 01:22",
   "source": "KOTRA 해외시장뉴스 (공공데이터포털 오픈API)",
   "note": "의료바이오·생활소비재 분야 중 미용의료기기·피부·에스테틱·수술용 레이저 관련 글 · 본문은 KOTRA 원문 링크에서 확인",
   "items": [
@@ -45,7 +45,7 @@
       ],
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245597",
       "license": "4유형",
-      "found": "2026-12-15"
+      "found": "2026-12-16"
     },
     {
       "id": "245528",
@@ -85,7 +85,7 @@
       ],
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245515",
       "license": "4유형",
-      "found": "2026-12-15"
+      "found": "2026-12-16"
     },
     {
       "id": "245492",
