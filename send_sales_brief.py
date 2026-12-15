@@ -430,7 +430,7 @@ def article(i, info=None, accent=False):
 
 
 TOC_SHORT = {"Today’s Top 3": "Top 3", "주요 경쟁사 주가": "주가", "경쟁사 신규 인허가": "신규 인허가",
-             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
+             "글로벌 시장 지역 비중": "시장 지도", "원텍 언급 기사": "원텍 언급", "해외 시장 소식": "해외", "KOTRA 해외시장 소식": "KOTRA", "SNS 브랜드 버즈": "SNS", "경쟁사 주요 공시": "공시",
              "다가오는 학회·전시회": "학회·전시회"}
 
 
@@ -651,6 +651,28 @@ def disc_alerts(disc, now):
 <tr><td style="padding:0 32px 6px">
  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">{rows}</table>
  <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: {e(disc.get('source', ''))} · 실적·계약·투자·자금·지배구조 공시만 · 공시 원문은 제목 클릭</div>
+</td></tr>"""
+
+
+def kotra_alerts(kd, now, days=7, limit=6):
+    """KOTRA 해외시장뉴스 중 원텍 관련 글 (최근 days일 게시분). 제목·국가·무역관·키워드·원문 링크만 (본문 미게재)."""
+    since = (now - timedelta(days=days)).strftime("%Y-%m-%d")
+    out = [i for i in kd.get("items") or [] if (i.get("date") or i.get("found", "")) >= since][:limit]
+    if not out:
+        return ""
+    rows = "".join(
+        f'<tr><td style="padding:10px 14px;border-top:1px solid {LINE};vertical-align:top;white-space:nowrap">'
+        f'<span style="display:inline-block;background:{INK};color:#fff;font:700 10px {FONT};padding:2px 7px;border-radius:3px">{e(i.get("country") or "글로벌")}</span></td>'
+        f'<td style="padding:10px 14px 10px 0;border-top:1px solid {LINE}">'
+        f'<a href="{e(i.get("url", ""))}" target="_blank" style="font:700 14px/1.5 {FONT};color:{INK};text-decoration:none">{e(i.get("title", ""))}</a>'
+        f'<div style="font:400 11px {FONT};color:{MUTED};margin-top:3px">{e(i.get("office", ""))} · {e(i.get("type", ""))} · {e(i.get("date", ""))}'
+        + (f' · <span style="color:{SUB}">#{" #".join(e(k) for k in i.get("keywords", [])[:4])}</span>' if i.get("keywords") else "")
+        + '</div></td></tr>'
+        for i in out)
+    return f"""
+<tr><td style="padding:0 32px 6px">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff;border:1px solid {LINE}">{rows}</table>
+ <div style="font:400 10px/1.6 {FONT};color:{MUTED};margin-top:6px">출처: KOTRA 해외시장뉴스(공공데이터포털) · 의료바이오·뷰티 분야 중 원텍 관련 글 · 본문은 제목을 누르면 KOTRA 원문에서 볼 수 있습니다</div>
 </td></tr>"""
 
 
@@ -1082,6 +1104,13 @@ def build(cfg, now):
     else:
         rows.append(empty("최근 해외 기사가 없습니다."))
 
+    # KOTRA 해외시장뉴스 (원텍 관련 글만)
+    kd = load_json("kotra_news.json", {})
+    if kd.get("items") is not None:
+        k_html = kotra_alerts(kd, now)
+        rows.append(section(next(sec_no), "KOTRA 해외시장 소식", "최근 7일 · 의료바이오·뷰티", more_link(dash, anchor="kotraCard")))
+        rows.append(k_html or empty("최근 7일 동안 원텍 관련 KOTRA 해외시장뉴스가 없습니다."))
+
     # ② 경쟁사 주가
     stocks = load_json("stocks.json", {})
     if stocks.get("items"):
@@ -1139,7 +1168,7 @@ def build(cfg, now):
  </td></tr></table>
 </td></tr>
 <tr><td style="padding:18px 32px 28px;font:400 11px/1.7 {FONT};color:{MUTED}">
- 영업전략팀 발행 · 평일 오전 9시 자동 발송 · 기사: {span} · 숫자 카드: 최근 7일 · 수집 범위: 네이버 뉴스, Google News 22개국판, DART, 식약처, 건강보험심사평가원<br>
+ 영업전략팀 발행 · 평일 오전 9시 자동 발송 · 기사: {span} · 숫자 카드: 최근 7일 · 수집 범위: 네이버 뉴스, Google News 22개국판, KOTRA 해외시장뉴스, DART, 식약처, 건강보험심사평가원<br>
  {'요약·영업 포인트는 원문 기사를 바탕으로 AI(Google Gemini)가 작성했습니다. 정확한 내용은 원문을 확인해 주세요.<br>' if ai else ''}
  문의·수신 변경: 영업전략팀
 </td></tr>""")
