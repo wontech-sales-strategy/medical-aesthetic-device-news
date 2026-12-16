@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 07:42",
+  "updated": "2026-12-16 19:11",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,19 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+      "type": "기타",
+      "important": false,
+      "date": "20261216",
+      "filer": "코스닥시장본부",
+      "rcept_no": "20261216901817",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901817",
+      "is_new": true,
+      "found": "2026-12-16"
+    },
     {
       "company": "클래시스",
       "own": false,

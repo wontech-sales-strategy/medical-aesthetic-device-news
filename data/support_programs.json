@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 07:42",
+  "updated_at": "2026-12-16 19:12",
   "source": "기업마당 지원사업 공고 (중소벤처기업부, 공공데이터포털 오픈API)",
   "note": "의료기기·미용·헬스케어 관련 또는 의료기기 관련 기관의 수출·해외진출 사업 · 신청기간 지난 공고 제외 · 지원대상은 공고 원문 확인",
   "items": [
@@ -155,6 +155,23 @@
       "kotra": false,
       "med_org": false,
       "elig": "중견 가능"
+    },
+    {
+      "id": "PBLN_000000000128418",
+      "title": "2026년 바이오헬스 글로벌 수출부대비용 지원 신청 공고(지원 확대)",
+      "org": "보건복지부",
+      "exec": "한국보건산업진흥원",
+      "period": "예산 소진시까지",
+      "start": "",
+      "end": "",
+      "target": "중소기업",
+      "category": "수출",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128418",
+      "posted": "2026-12-16",
+      "export": true,
+      "kotra": false,
+      "med_org": true,
+      "elig": "대상 확인"
     },
     {
       "id": "PBLN_000000000128016",
