@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 07:42",
+  "updated": "2026-12-17 12:06",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,19 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "type": "기타",
+      "important": false,
+      "date": "20261217",
+      "filer": "라메디텍",
+      "rcept_no": "20261217900168",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900168",
+      "is_new": true,
+      "found": "2026-12-17"
+    },
     {
       "company": "라메디텍",
       "own": false,

@@ -1,5 +1,841 @@
 [
   {
+    "title": "밴스의원 미사, 초단파 리프팅 장비 ‘올타이트’ 도입",
+    "summary": "밴스의원 미사는 이번 올타이트 도입을 통해 기존 울쎄라피프라임, 써마지, 온다리프팅, 인모드 등과 함께 개인별 피부 고민에 따른 리프팅 시술의 선택 폭을 넓혔다. 각 장비의 에너지 전달 방식과 작용 깊이가...",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161654020700663",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 11:22:00 +0900",
+    "matched_keyword": "써마지",
+    "categories": [
+      "RF",
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "인모드"
+    ],
+    "competitor_product_mentions": [
+      "울쎄라",
+      "써마지",
+      "온다리프팅"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "인모드",
+      "울쎄라",
+      "써마지",
+      "온다리프팅"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가…국내외 의료진...",
+    "summary": "피부미용 의료기기 전문 기업 솔타메디칼코리아가 지난 11일부터 13일까지 서울 코엑스 마곡에서 개최된 ‘KOREA DERMA 2026’에 골드 스폰서(Gold Sponsor) 참여했다고 17일 밝혔다....",
+    "link": "https://www.hankyung.com/article/202612175749O",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 11:04:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "﻿디와이피부과, 리프팅 장비 '소프웨이브' 도입",
+    "summary": "디와이피부과가 초음파 에너지 기반 리프팅 장비 '소프웨이브(Sofwave)'를 신규 도입했다고 17일 밝혔다. 소프웨이브는 피부 표면 아래 약 1.5mm 깊이의 진피층을 대상으로 초음파 에너지를 전달하는 비침습적 리프팅...",
+    "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632238",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 11:04:00 +0900",
+    "matched_keyword": "소프웨이브",
+    "categories": [
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "소프웨이브",
+      "Sofwave"
+    ],
+    "competitor_product_mentions": [
+      "소프웨이브",
+      "Sofwave"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "소프웨이브",
+      "Sofwave",
+      "소프웨이브",
+      "Sofwave"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "진화하는 피부미용 의료···켄델라, 차세대 레이저로 치료 영역 넓힌...",
+    "summary": "피부의 건강한 상태를 장기간 유지하는 치료로 소비자의 관심이 이동하면서 레이저와 고주파 등 에너지 기반 의료기기(Energy-Based Device, EBD)에 스킨부스터, 바이오스티뮬레이터 등을 결합하는 복합 치료 역시 확대되고...",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416505",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 11:04:00 +0900",
+    "matched_keyword": "에너지 기반 의료기기",
+    "categories": [
+      "RF",
+      "Laser·Pico"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "켄델라"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "켄델라"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 코엑스 'KOREA DERMA 2026' 골드 스폰서로 참가",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아'가 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서(Gold Sponsor) 참여했다고 밝혔다. 이번...",
+    "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251823",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:52:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, ‘KOREA DERMA 2026’ 골드 스폰서 참가",
+    "summary": "피부미용 의료기기 전문 기업 ‘솔타메디칼코리아’가 지난 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 ‘KOREA DERMA 2026’에 골드 스폰서(Gold Sponsor) 참여했다고 밝혔다....",
+    "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979041",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:40:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가…글로벌 리더십...",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아'가 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서(Gold Sponsor) 참여했다고 밝혔다. 이번 학회에서...",
+    "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37046",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:36:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "학회·임상",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가...글로벌 경영진...",
+    "summary": "피부미용 의료기기 전문기업 솔타메디칼코리아가 지난 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서(Gold Sponsor)로 참가했다고 밝혔다. 이번...",
+    "link": "https://www.etnews.com/20261217000159",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:26:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "반듯한방병원, 피부관리센터 개소…슈링크ㆍ볼뉴머ㆍ온다 리프팅 진료...",
+    "summary": "센터는 안면 비대칭과 피부 결의 변화로 고민하는 환자를 대상으로 하며, 주요 진료 항목으로 슈링크와... 슈링크는 고강도 집속초음파를 이용해 목표 지점에 에너지를 집중시키는 장비다. 볼뉴머는 고주파 에너지를...",
+    "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145657",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:24:00 +0900",
+    "matched_keyword": "슈링크",
+    "categories": [
+      "RF",
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "슈링크",
+      "볼뉴머",
+      "온다 리프팅"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "슈링크",
+      "볼뉴머",
+      "온다 리프팅"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "올리준의원, 초음파 영상 기반 HIFU 리프팅 장비 '지코어' 도입",
+    "summary": "HIFU 리프팅은 고강도 초음파 에너지를 피부 속 목표 지점에 집중시켜 열응고점을 형성하는 원리를 이용한다. 진피와 피하지방, 근막층(SMAS) 등의 위치와 두께는 개인마다 다르고 같은 얼굴에서도 부위에 따라 차이가...",
+    "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37045",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:22:00 +0900",
+    "matched_keyword": "HIFU 리프팅",
+    "categories": [
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "사치바이오 매쿰7, 대피모 '2026 올해의 시술 TOP 6' PLA 부문 수상",
+    "summary": "시상식은 대피모 제54차 추계 국제학술대회 및 미용의료기기 박람회에서 진행됐으며, 박민수 대피모 회장이 시상하고 이명훈 사치바이오 대표가 수상했다. 매쿰7은 폴리-L-젖산(Poly-L-lactic acid, PLLA)을 기반으로 한...",
+    "link": "https://www.goodkyung.com/news/articleView.html?idxno=294570",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:18:00 +0900",
+    "matched_keyword": "미용의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "덴서티 리프팅, 샷 수보다 중요한 것은 피부 상태에 맞는 시술 설계",
+    "summary": "피부 탄력 개선을 위한 방법으로 고주파 리프팅 시술을 고려하는 사람도 늘고 있다. 다만 리프팅 시술은 개인마다 피부 두께와 지방 분포, 탄력 저하 정도가 다른 만큼 장비의 종류뿐 아니라 에너지 강도와 조사 범위 등을...",
+    "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142480",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:12:00 +0900",
+    "matched_keyword": "고주파 리프팅",
+    "categories": [
+      "RF"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "덴서티"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "덴서티"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가…글로벌 리더십...",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아'가 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서(Gold Sponsor) 참여했다고 밝혔다. 이번 학회에서...",
+    "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=408283",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:10:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "학회·임상",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, ‘KOREA DERMA 2026’ 골드 스폰서 참가...써마지 FLX ...",
+    "summary": "피부미용 의료기기 전문기업 솔타메디칼코리아(대표 한상진)가 지난 11일부터 13일까지 서울 코엑스 마곡에서 열린 국제학술대회 ‘KOREA DERMA 2026’에 골드 스폰서(Gold Sponsor)로...",
+    "link": "https://www.thepowernews.co.kr/view.php?ud=2026121709500099089aeda69934_7",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:06:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "RF"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [
+      "써마지",
+      "써마지 FLX"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼",
+      "써마지",
+      "써마지 FLX"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서로 참가",
+    "summary": "| 내외경제TV=주현웅 기자 | 피부미용 의료기기 전문 기업 솔타메디칼코리아가 지난 11일부터 13일까지 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서로 참여했다. 솔타메디칼코리아는 지난 11일부터 13일까지...",
+    "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029204",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:02:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "‘KOREA DERMA 2026’ 코엑스 개최...솔타메디칼코리아, 골드 스폰서 참가",
+    "summary": "이번 학회에서 솔타메디칼코리아는 부스 4개를 운영하며, 써마지® FLX(Thermage® FLX)의 임상... 이를 통해 국내외 의료진이 실제 임상 경험과 다양한 시술 접근법을 공유하고, 써마지...",
+    "link": "https://www.dailian.co.kr/news/view/1728453/?sc=Naver",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:01:00 +0900",
+    "matched_keyword": "써마지",
+    "categories": [
+      "RF",
+      "학회·임상"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [
+      "써마지",
+      "Thermage"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼",
+      "써마지",
+      "Thermage"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, ‘KOREA DERMA 2026’ 골드 스폰서 참여… 학술 교류...",
+    "summary": "피부미용 의료기기 전문 기업 솔타메디칼코리아가 12월 11일부터 13일까지 서울 코엑스 마곡에서 열린 ‘KOREA DERMA 2026’에 골드 스폰서(Gold Sponsor)로 참여했다고 밝혔다....",
+    "link": "https://biz.heraldcorp.com/article/10972287?ref=naver",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 10:00:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가…글로벌 리더십...",
+    "summary": "피부미용 의료기기 전문 기업 솔타메디칼코리아가 12월 11일부터 13일까지 서울 코엑스 마곡에서 열린 'KOREA DERMA 2026'에 골드 스폰서로 참여하며 글로벌 브랜드 위상을 과시했다....",
+    "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69714",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:58:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, ‘코리아더마 2026’ 골드 스폰서 참여",
+    "summary": "피부미용 의료기기 기업 솔타메디칼코리아는 지난 11일부터 13일까지 서울 코엑스 마곡에서 열린 ‘코리아더마 2026(KOREA DERMA 2026)’에 골드 스폰서(Gold Sponsor)로 참여했다고 17일 밝혔다....",
+    "link": "https://www.donga.com/news/Health/article/all/20261217/135216443/1",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:53:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가···글로벌 리...",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아'가 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026' 골드 스폰서(Gold Sponsor)에 참여했다고 밝혔다. 이번 학회에서...",
+    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57582",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:50:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "학회·임상",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가…글로벌 리더십...",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아'가 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서(Gold Sponsor) 참여했다고 밝혔다. 이번 학회에서...",
+    "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97049",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:42:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "학회·임상",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아 ‘KOREA DERMA 2026’ 골드 스폰서 참가…글로벌 리더...",
+    "summary": "피부미용 의료기기 전문 기업 솔타메디칼코리아가 지난 11일부터 13일까지 서울 코엑스 마곡에서 열린 ‘코리아 더마 2026(KOREA DERMA 2026)’에 골드 스폰서로 참가해 학술 교류 프로그램을...",
+    "link": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500040?wlog_tag3=naver",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:27:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "켄델라 코리아, '오늘의 나로 오래, Every Day Every Me' 뷰티 클래스 진...",
+    "summary": "서비스를 지원하는 글로벌 에스테틱 전문 기업으로, 1970년 설립 이후 2018년 한국 지사를 세웠다\"며 \"주요 제품으로 브이빔™, 피코웨이®, 젠틀맥스® 프로 플러스 등 광범위한 포트폴리오를 보유하고 있다\"고 덧붙였다.",
+    "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251809",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:26:00 +0900",
+    "matched_keyword": "피코웨이",
+    "categories": [
+      "Laser·Pico",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "켄델라"
+    ],
+    "competitor_product_mentions": [
+      "피코웨이",
+      "브이빔",
+      "젠틀맥스"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "켄델라",
+      "피코웨이",
+      "브이빔",
+      "젠틀맥스"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "코리아 더마 2026서 임상 세션 진행… 솔타메디칼 경영진 방한",
+    "summary": "피부미용 의료기기 시장에서 글로벌 기업들이 학술대회를 활용해 각국 의료진과 임상 경험을 교류하는 행보가 이어지고 있다. 솔타메디칼코리아 역시 지난 11일부터 13일까지 서울 코엑스 마곡에서 열린 학술대회...",
+    "link": "https://economist.co.kr/article/view/ecn202612170004",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:15:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "시장동향",
+      "학회·임상",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "솔타메디칼코리아, 'KOREA DERMA 2026' 골드 스폰서 참가 … 글로벌 리더...",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아'가 12월 11일부터 13일까지 서울 코엑스 마곡에서 개최된 'KOREA DERMA 2026'에 골드 스폰서(Gold Sponsor) 참여했다고 밝혔다. 이번 학회에서...",
+    "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145637",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:06:00 +0900",
+    "matched_keyword": "피부미용 의료기기",
+    "categories": [
+      "학회·임상",
+      "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "솔타메디칼"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "솔타메디칼"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "밴스의원 미사, 12월 16일 세르프 리프팅 장비 도입…듀얼 모노폴라 고...",
+    "summary": "앞서 포토나 스타워커, 리팟레이저, 피코플러스 같은 색소 치료용 레이저 장비, 슈링크, 써마지, 인모드, 울쎄라피프라임 등 최신 리프팅 장비를 도입한 바 있다. 밴스의원 미사 정현진 대표원장은 고객 만족도를 높일 수...",
+    "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145636",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 09:02:00 +0900",
+    "matched_keyword": "슈링크",
+    "categories": [
+      "RF",
+      "HIFU",
+      "Laser·Pico"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "인모드",
+      "포토나"
+    ],
+    "competitor_product_mentions": [
+      "슈링크",
+      "세르프",
+      "피코플러스",
+      "울쎄라",
+      "써마지",
+      "리팟",
+      "스타워커"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "인모드",
+      "포토나",
+      "슈링크",
+      "세르프",
+      "피코플러스",
+      "울쎄라",
+      "써마지",
+      "리팟",
+      "스타워커"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "I Tried the New Body Contouring Treatment That Promises Results With Zero Downtime",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaHduMy1QMUFyaFdmejZ0eV9qVWZxS1FSN0NKTU4xbXBpaE5EY2IzYlFrQUV3cGRlX3I3dzh1Z3ZzdkhRQm9Nams2Z3hMZlA2TXNpNDM4VF9XRHlvTkFDWW9sdDNUODBKS0p6aE9JR3dsV3FPSFMxTjBBempQcllubw?oc=5",
+    "source": "Cosmopolitan",
+    "pub_date": "Wed, 16 Dec 2026 23:48:45 GMT",
+    "matched_keyword": "해외: 영국",
+    "is_overseas": true,
+    "country": "영국",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "K뷰티 대장주 에이피알, 33조 의료기기 시장 노리는 이유는 [이슈파이팅...",
+    "summary": "울세라, 슈링크라고 들어보셨나요? 피부과에서 리프팅 시술로 흔히 하는데, 고강도 집속 초음파 기술을... 에이피알은 울쎄라, 슈링크 보다 통증을 줄이고, 효과는 높인 것이 이번 신제품의 핵심이라고 설명합니다.기존...",
+    "link": "https://news.mtn.co.kr/article/2026121708475012459",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 08:48:00 +0900",
+    "matched_keyword": "슈링크",
+    "categories": [
+      "HIFU",
+      "시장동향",
+      "신제품·출시"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "슈링크",
+      "울쎄라"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "슈링크",
+      "울쎄라"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "BioBiju Joins Government-Funded Skin Biomarker Project, Expands Precision Wellness Business",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GM2hIdExqZ2hUNXZucDRqQjdGZWpiQmdxcmlzV0hLaUc4MW82WnA5TlNrM1VhMVJXVlFPZThYYXhUcmtONG5Fb1Joc1BBUGtTZDJhV1h3MGREM3p2Rk5PZk50MHpzbG85dGRNNmdJZlp3NXhXdk5jeHJwNA?oc=5",
+    "source": "아시아경제",
+    "pub_date": "Wed, 16 Dec 2026 23:29:34 GMT",
+    "matched_keyword": "해외: 업계 동향",
+    "is_overseas": true,
+    "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "K-beauty's latest skin obsession: What is LDM and what can it do for your skin?",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWZ4UkRpbmszaV9tUXFiY0xHV0hFZXhUMnVtWUFacTdxT182dGM3Snl1V0Y4MzFnMklOSHlOQU9Ea0xQczhlcUZFNkhyN2lEYU94SlpGZTVXOEswMmFYYjVMSmxjSko1TjhuYnB6UkZhV1FjY3Rqd1dzdzN0aG5GdmFhOGd1anJvNUxOYjZEZw?oc=5",
+    "source": "CNA",
+    "pub_date": "Wed, 16 Dec 2026 23:25:11 GMT",
+    "matched_keyword": "해외: 기술 트렌드",
+    "is_overseas": true,
+    "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "미용기기는 중국으로, 재활로봇은 AI로…K의료기기 성장판 넓힌다",
     "summary": "미용의료기기 분야에서는 제품군 다변화와 해외시장 개척이 활발하며 의료용 로봇 분야에서는 재활·보행보조 기술을 활용한 로봇 플랫폼 사업으로의 확장도 이뤄지고 있다. [사진=챗GPT] 의료기기 기업들이 기존 주력...",
     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81289",
@@ -20,6 +856,32 @@
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
     "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "[종목 브리핑] 하이로닉 3일 연속 상승, 3755원 마감",
+    "summary": "하이로닉(149980)은 16일 코스닥 정규장에서 전 거래일보다 235원(6.68%) 오른 3755원에 거래를 마쳤다. 장중 고가는 4500원, 저가는 3470원이었다. 종가 기준으로는 지난 14일 3460원, 15일 3520원에 이어...",
+    "link": "https://www.vegannews.co.kr/news/article.html?no=423864",
+    "source": "네이버 뉴스",
+    "pub_date": "Thu, 17 Dec 2026 06:12:00 +0900",
+    "matched_keyword": "하이로닉",
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [
+      "하이로닉"
+    ],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "하이로닉"
+    ],
     "ai_ok": true
   },
   {
@@ -62,6 +924,30 @@
     "matched_keyword": "해외: 시장·규제",
     "is_overseas": true,
     "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "Why a Salford nurse might tell someone considering cosmetic surgery ‘not today’",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORVZCWDNHV0hTVXJuTTUwRUVQcVd2RlpVZnFYdlRPNVdFQ3huUVVXRlJycGRDTFFaUlgwSGtLbkZTVTJrM0ViT29zQjJFRjFIRXFOazRiQlRZcHFLRENJMnIwdlU0SnJyb2cxN19xN0hzRFdrM2piNld0OWl0NHdYV3N6SjdGZHFMSGFYaA?oc=5",
+    "source": "I Love Manchester",
+    "pub_date": "Wed, 16 Dec 2026 20:21:57 GMT",
+    "matched_keyword": "해외: 호주",
+    "is_overseas": true,
+    "country": "호주",
     "local_lang": false,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -148,6 +1034,30 @@
     "ai_ok": true
   },
   {
+    "title": "جمال اصطناعي",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVS2cwY29RdnhWUFFpWERQQmNhZUlKRlA1b0R0RW9Nd1NMeU9KdTFoMml1NWNVa3FycFp3S0QtVUhyWDNpTVZLQmVWci04VWdYZVpV?oc=5",
+    "source": "Netflix",
+    "pub_date": "Wed, 16 Dec 2026 18:22:11 GMT",
+    "matched_keyword": "해외: 중동(아랍어)",
+    "is_overseas": true,
+    "country": "중동",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "L'Oréal buys into medical aesthetics with clinic and injectables stakes",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHhfUTBPNWF2d3FUSzFkeC1kNWxSa3dTeFI0aUpCMEJHSjlwdHd3T0FKZVRRR1p5WTNKeTZfQ0pKQ2ZlajRaTzdDbUh6Ny14Z2x6Z1hXc0dWakJLYXlucW4zN01LOFlwckJMM0pycF9GdzRfZlFfc213cWVJVU43TExaOGtzT2wyaDVJWWZqSHdLcDhuanVrWWlGUEZaLUQ5WFVqYmhha2s?oc=5",
@@ -157,6 +1067,30 @@
     "is_overseas": true,
     "country": "글로벌",
     "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "El tratamiento de belleza que ha probado Nuria Roca a los 54 años y que arrasa entre las famosas de Hollywo...",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNb1VQbWlWeWpuQmVqcVRXYk5ZQUVEMGRCYVpVYi03ai1EU21ZaGl6bUd6eHJsQUMtaTMzSjhCVFAyaFRSNVRsUk9Ya0NTMWFvWlM3WDN0SlpLWjFnOTBXU2YwRzNTXzlxSkF1S1d1Sko4WWQwRUk1dmtpbEV5M1pvTlNZMTBOZHRWV2NWWmZNS2hhSVRwUGJLMDYwLWFKWTRBel9kdFRiVGVsMVVfcW1FYzJ2RzFBQkNKTGZyRVMxMEtteEUyQWpRcXR2S3ZrNzRNNTBCM3puWk9kWDVDSWJhZHlST3hueTZlUlY4c2MyZDdmZ1Z1Qm5XeFhsNThyd9IBgwJBVV95cUxQZElka2VocGVTMUdoNC1WdHpTVGxzS1ZZNWFsajkyZVRtN2tVU1Jiem1fM3Z6U1VVREtXS3JxMmt1Z1pFaW1nQzFSeVJoQ0NPVGlNZHp0SU1CMHNLU3dhMGUwc3dNelVfVFczYTdjc3dYVWtodmpvV1RHc09IT3ZVWVNOT3NoRTYxb0FXcjlXUVRaMW9jRVpTT3lRbFRwSW43MUNrel9lRUN1elZnLTJfSFMwMjlzVXpIT1ZtR2lzM2pKSHFRY0ZxbVpFVmlyRXVaNndudUFJQWpTRnNCdkhnZ081cXY3UTdPNmJObE9fb01sZkU2VlhOYlI1eVE4RDBDcDdj?oc=5",
+    "source": "OkDiario",
+    "pub_date": "Wed, 16 Dec 2026 17:03:22 GMT",
+    "matched_keyword": "해외: 멕시코·중남미",
+    "is_overseas": true,
+    "country": "중남미",
+    "local_lang": true,
     "own_company_mentions": [],
     "own_product_mentions": [],
     "competitor_company_mentions": [],
@@ -252,6 +1186,30 @@
     "matched_keyword": "해외: 멕시코·중남미",
     "is_overseas": true,
     "country": "중남미",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "Clínica Mota Torres quer reforçar oferta e ampliar instalações",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE5vUWVWSFNiNFVzQnhmZThBalIzX25Kb0cxdERuUW5nWnFaWjl2ZUxiaGU4RFNCeF8tN3NBTFJaSVh4Z0tnX2xYcExsZ1hwaXI3UWYxTm9nTWlzZW1nd19qVk05bnRidkFYcUJBeFhfRnY1MnFVb2JZeHA1eThfUWdFLWM0MG13Qm1zbFgybENCd0w3ZkRabDVrN0tnUQ?oc=5",
+    "source": "A Voz de Trás-os-Montes",
+    "pub_date": "Wed, 16 Dec 2026 15:43:00 GMT",
+    "matched_keyword": "해외: 브라질",
+    "is_overseas": true,
+    "country": "브라질",
     "local_lang": true,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -452,6 +1410,30 @@
     "ai_ok": true
   },
   {
+    "title": "« Je n'ai rien fait » : accusée d'avoir eu recours au Botox, Faustine Bollaert, 47 ans, révèle sa seule opération de chirurgie esthétique",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTzQzeThENlJ2MkJOZXJGclpwZDc5TklYUmxoeGwta1BUMTlqY25SNS1xbm5OVmNlRmtuQUdkVG80S01kQWJKYjByZC1jQmF1N1c3TU9qbEFTejZvb3NXcENoQWpJOUh0UWZRZHBtNnlEc01PZW0zZ3V0S0hJN3ZiVHd6djBjSU9GTndyZURudUx3N0NiMEFZMTVXeDhxTWRJMDJnTmtmNnRia3Q5VWc5bkRiNXVwNDRXMjVIbFppT3VLRWxLVTdyYndTWUNmY2RseHZSQk5QTkNHb2p1VWFIMkh3OHBhZjZxZkVkNG5PUXZ2Ul9acGpFUVV0UmI?oc=5",
+    "source": "Grazia",
+    "pub_date": "Wed, 16 Dec 2026 11:45:42 GMT",
+    "matched_keyword": "해외: 프랑스",
+    "is_overseas": true,
+    "country": "프랑스",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "카리나, 살아 움직이는 비너스상..돌고래유괴단과 만난 '여신 비주얼'",
     "summary": "해당 영상은 홈뷰티 디바이스 브랜드 올리지오 블룸의 첫 광고 캠페인 'EVERYDAY GODDESS'로, 비너스상의 사라진 두 팔을 소재로 제작됐다. 돌고래유괴단이 제작을 맡았으며 신우석이 각본을, 이민섭이 연출을 담당했다....",
     "link": "https://www.starnewskorea.com/star/2026/12/16/2026121617554386234",
@@ -568,6 +1550,30 @@
     "own_product_mentions": [],
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "El Hospital Universitari Dexeus incorpora una nueva técnica de ultrasonidos",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYm1XR3pVeExNVjZrQ29Pa3pGVDE2VWhjbmhJYzNmM0VfRzk1bmxxUUxFTVIzNGhRUUZSajllQnRzdG1ZZzM3N1p3VXFlM0tqWkVPcDFkRlpXejVETU8wSjRRWk5EbHNRWWtZTTVWMWI1OHFtNGM1SXZWeHpMdWgzRVpXY1dSSjROWlR2UXlOYVFmaWtGTWh3UWpPMUJpRGExbDRGQTZ3Zk5vSWdpOWNr0gGvAUFVX3lxTFBibVdHelV4TE1WNmtDb09rekZUMTZVaGNuaEljM2YzRV9HOTVubHFRTEVNUjM0aFFRRlJqOWVCdHN0bVlnMzc3WndVcWUzS2paRU9wMWRGWld6NURNTzBKNFFaTkRsc1FZa1lNNVYxYjU4cW00YzVJdlZ4ekx1aDNFWldjV1JKNE5aVHZReU5hUWZpa0ZNaHdRak8xQmlEYTFsNEZBNndmTm9JZ2k5Y2s?oc=5",
+    "source": "PR Noticias",
+    "pub_date": "Wed, 16 Dec 2026 10:46:21 GMT",
+    "matched_keyword": "해외: 멕시코·중남미",
+    "is_overseas": true,
+    "country": "중남미",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
     "own_brand_mentions": [],
     "competitor_mentions": [],
     "ai_ok": true
@@ -922,6 +1928,30 @@
     "ai_ok": true
   },
   {
+    "title": "昔日浪子變精緻型男！高山峰50歲秘密進廠　網讚：帥出新高度",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CVGNqZjMwSWtHSGE0eUg3MUhGVkMtbEU1ZjdiVUE2TzdWeGo5ZzFqcDM4bjBsbk5IR2Y1SFY3ZGFBdVZEVTVMR0FnYXkzR296eHVqZ3gyNnpDVUFLOUHSAUtBVV95cUxORW9oVzZERmJqMVowRFMyLWR4MlJLTEYzZ3FUVlRvcHR5ZmxvM0w0T1hMckhuQ3Y4X01xTGRqTTZ6MUdhSkxRaERVX1E?oc=5",
+    "source": "ETtoday新聞雲",
+    "pub_date": "Wed, 16 Dec 2026 08:17:00 GMT",
+    "matched_keyword": "해외: 대만",
+    "is_overseas": true,
+    "country": "대만",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "휴젤, 美 LRM과 맞손…피부 재생 화장품·주사제 사업 추진",
     "summary": "아리에센스는 미국에서 에너지 기반 의료기기 시술이나 마이크로니들링 등 미용 시술 후 피부 외관과 시술 결과를 개선하기 위한 도포용 화장품으로 사용되고 있다. 이번 계약에는 rhPDGF-BB 기반 주사제...",
     "link": "https://www.mydaily.co.kr/page/view/2026121617121811419",
@@ -1043,30 +2073,6 @@
     "categories": [
       "시장동향",
       "학회·임상"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
-  },
-  {
-    "title": "신라면세점, 유망 'K-뷰티 브랜드' 발굴···단독 상품 출시",
-    "summary": "글로벌 시장조사기관 '더비즈니스리서치컴퍼니'에 따르면, 글로벌 홈뷰티 디바이스 시장 규모는 지난해 129억4000만달러에서 오는 2030년 218억5000만달러로 확대될 전망이다. 가정 내 피부관리 수요 증가와 미용기기 기술...",
-    "link": "https://www.cnbnews.com/news/articleView.html?idxno=1028636",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 16 Dec 2026 16:22:00 +0900",
-    "matched_keyword": "홈뷰티 디바이스",
-    "categories": [
-      "시장동향",
-      "신제품·출시",
-      "글로벌사업"
     ],
     "segments": [
       "에스테틱"
@@ -1226,6 +2232,30 @@
     "matched_keyword": "해외: 업계 동향",
     "is_overseas": true,
     "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "Heroes Among Us: Aesthetic doctor's mission to save street dogs",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fVDlORjM3cTJDS2VtejFDMlZEdlBHWTZ3UEdsSjAtbFNmWmVxZ0g3OVFHSThWV3N2ZHNwX245MmVLNWlUOU56d2swTW1fOGV2TGVTUDhOQnAwRUJNeFE?oc=5",
+    "source": "The Straits Times",
+    "pub_date": "Wed, 16 Dec 2026 07:12:16 GMT",
+    "matched_keyword": "해외: 싱가포르",
+    "is_overseas": true,
+    "country": "싱가포르",
     "local_lang": false,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -1682,6 +2712,30 @@
     "ai_ok": true
   },
   {
+    "title": "幕後特搜／圈內瘋傳！高山峰神秘出入XXX全被拍 兄弟牽線進廠「幹大事」",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJRHdvZm9faDNYQWkwNjR2NVlqQlVOTHBqaG43cEVtVktlV1A1bmFOYW1WdEJUaWl4b0gzUUYzOUFncnVDUU9FUVdiWnFqcHFiNExBTk9yUkp4ck0?oc=5",
+    "source": "鏡週刊Mirror Media",
+    "pub_date": "Wed, 16 Dec 2026 05:00:00 GMT",
+    "matched_keyword": "해외: 대만",
+    "is_overseas": true,
+    "country": "대만",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "레이저옵텍 ‘바스큐라589’ 美 FDA 510(k) 허가 획득",
     "summary": "김정아 기자 | 레이저옵텍의 혈관 치료용 레이저 장비 ‘바스큐라589(VASCURA589)’가 미국 식품의약국(FDA)의 510(k) 허가를 받았다. 16일 확인한 FDA 의료기기 허가 데이터베이스에는 바스큐라589가 지난 11일 실질적...",
     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680090.html",
@@ -1796,6 +2850,30 @@
       "하이로닉",
       "미글로우"
     ],
+    "ai_ok": true
+  },
+  {
+    "title": "La jeune fille est dans le coma après avoir subi une intervention de chirurgie esthétique pour une augmentation mammaire et une réduction des pommettes.",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGpfTTFFQ1R2b0FobDNPNUZNVzNraHZDX2NfM0w2YnQ5dUtIZjJfSnlLNnNHYzltaEpQaEhpRmozME5tWjl6a0tBQnA5d1lqTTZ6R2RZbTd0R3dWNmlCQ00zLVJVVm9qbUJJZVZBVjZZYVE4MXBvLWtwSTYtVUw1LXE4cTlCSmxNSldhSg?oc=5",
+    "source": "Vietnam.vn",
+    "pub_date": "Wed, 16 Dec 2026 04:10:23 GMT",
+    "matched_keyword": "해외: 프랑스",
+    "is_overseas": true,
+    "country": "프랑스",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
     "ai_ok": true
   },
   {
@@ -2490,6 +3568,30 @@
     "ai_ok": true
   },
   {
+    "title": "Bestie’s Dahye Says She Has Never Had Plastic Surgery, Only Cosmetic Procedures",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tX1phZk11N3pHcWNoSVZPN1VlNzNMbF9VakF2V0pBNllGNHZHLTBaSFpITDVRYkdaRGJwZWMxM05OWjRsUTZ5c0lIVDQ5aDMz?oc=5",
+    "source": "매일경제",
+    "pub_date": "Wed, 16 Dec 2026 01:07:52 GMT",
+    "matched_keyword": "해외: 호주",
+    "is_overseas": true,
+    "country": "호주",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "레이저옵텍, 해외 의료진 대상 '멜라클리어 리드 아카데미' 개최",
     "summary": "이번 아카데미에서 소개된 헬리오스785 피코는 785nm 피코초 레이저와 1064nm·532nm 나노초 큐스위치(Q-Switched) 레이저를 하나의 플랫폼에 구현한 장비다. 세 가지 파장과 두 가지 펄스폭을 활용해 색소 병변의...",
     "link": "https://www.rapportian.com/news/articleView.html?idxno=243706",
@@ -2751,6 +3853,30 @@
       "원텍",
       "올리지오"
     ],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "52kg Bestie Dahye \"Không phẫu thuật thẩm mỹ chút nào..đang cố gắng tăng cân vì quá gầy\" nói rõ[Star Issue]",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GZ3Y5TFNBQXVoOENIVVJXTVVhVWthTUZxbUJtQkJPSURKUkZEOFlSSU84dHNpYy1OTTdKbC1rVXlSalNsYjBTNnplVW1vcTZLM0hRRGZ1ZXlKLU5iSnd6VGFmdUZtTHZkWWVPLXVIYThaMlZZTXFv?oc=5",
+    "source": "스타뉴스",
+    "pub_date": "Wed, 16 Dec 2026 00:31:28 GMT",
+    "matched_keyword": "해외: 베트남",
+    "is_overseas": true,
+    "country": "베트남",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
     "competitor_mentions": [],
     "ai_ok": true
   },
@@ -3345,12 +4471,41 @@
     "ai_ok": true
   },
   {
+    "title": "베스티 다혜 \"어떠한 성형도 안 했다\"",
+    "summary": "이어 \"연 1회 정도 울쎄라·써마지 등 피부과 시술을 받고 홈케어를 꾸준히 병행한다\"면서도 \"필러 같은 시술은 추천하지 않는다\"고 말했다. 체형과 건강 관리 원칙도 전했다. 활동 전 55㎏이던 체중이 음악방송 일정을...",
+    "link": "https://www.newsis.com/view/NISX20261216_0003910560",
+    "source": "네이버 뉴스",
+    "pub_date": "Wed, 16 Dec 2026 07:29:00 +0900",
+    "matched_keyword": "울쎄라",
+    "categories": [
+      "RF",
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "울쎄라",
+      "써마지"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "울쎄라",
+      "써마지"
+    ],
+    "ai_ok": true
+  },
+  {
     "title": "L’Oréal expands into medical aesthetics with stakes in three companies",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWdIMmo2cU9rMzRSdmp1bkZOTlBabGVlS2hkYjJaWFE5WG9HSlpsV1FvTFFocHlyRXNKNlJoMXA4Slh1NE9EbnRUT1ZNRUwxelFWSzNUbEZzNkVkVF9DdTd3WjJpTlhWMDJ1ZGh6TUlmeUpzNzE3Y3hPOHBLQ2NQY0tQOV9XcXpBVzc1QUhSX0V0WWxjcXc?oc=5",
     "source": "Traders Union",
     "pub_date": "Tue, 15 Dec 2026 22:09:32 GMT",
-    "matched_keyword": "해외: 업계 동향",
+    "matched_keyword": "해외: 시장·규제",
     "is_overseas": true,
     "country": "글로벌",
     "local_lang": false,
@@ -3491,6 +4646,35 @@
     "ai_ok": true
   },
   {
+    "title": "베스티 다혜, 성형 의혹에 입 열었다…“몸·얼굴 어디도 안 했다”",
+    "summary": "1년에 한 번 정도 울쎄라와 써마지 시술을 받고 있으며 최근에는 음악방송 일정을 고려해 시술 강도를 조절했다고 밝혔다. 평소에는 가정용 미용기기를 활용해 피부를 관리한다고 했다. 최근에는 오히려 체중을 늘리기...",
+    "link": "https://sports.donga.com/ent/article/all/20261215/135207853/1",
+    "source": "네이버 뉴스",
+    "pub_date": "Wed, 16 Dec 2026 05:44:00 +0900",
+    "matched_keyword": "울쎄라",
+    "categories": [
+      "RF",
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "울쎄라",
+      "써마지"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "울쎄라",
+      "써마지"
+    ],
+    "ai_ok": true
+  },
+  {
     "title": "에이피알, 피부과 장비로 판 키운다…“5년 내 1만대”",
     "summary": "HIFU 리프팅 장비 ‘맥스트리’ 출시…업계 1위 클래시스에 도전장 선·면 방식 초음파에 냉각 기능 더해 통증 줄여 내년 일본 수출…2∼3년 뒤 미국·유럽 진출 [대한경제=문수아 기자] 에이피알이 의료 미용기기...",
     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151223215620341",
@@ -3517,6 +4701,30 @@
     "competitor_mentions": [
       "클래시스"
     ],
+    "ai_ok": true
+  },
+  {
+    "title": "\"J'ai peur de dénaturer mon visage\" : Estelle Lefébure regrette cet acte de médecine esthétique",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOalpVQWY4Q0x2aEhyTk9aRmd0Z0VJLU5DN3FObTNGV253WHU1X3dvZU9WSTZGRW9kd3hwcGlycldKUElGT1lpTVp5M0ZtZ1ZuTldmbTEtLVNRaV9KMkdrNW9DMVd6WlFheE52Z2haaHI4enE4YlBQUWE3d2hXWDFybDAtQ2dhQVdubGF5VUFLNXpXakNzN2M4eGQzY1RFYnVpbHZxWXV1ZHJRX1BWMFljSE1xZjRFZWdIRlZBYTFfWXhreUMx?oc=5",
+    "source": "Marie Claire",
+    "pub_date": "Tue, 15 Dec 2026 20:27:19 GMT",
+    "matched_keyword": "해외: 프랑스",
+    "is_overseas": true,
+    "country": "프랑스",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
     "ai_ok": true
   },
   {
@@ -3628,9 +4836,9 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnZMWm9fRERZYTh2YmlzLVFYakxVZTB1MU85V1hWb21BaE5UUDNYVVlEYlAzN3g4eTdjTFNlM3huNEpRY2E3TkxWTTZIMVMya1pJZW5PeVJhZ3Utb05yc3IybmRPRnp2ZS11TnFaTlFtZm5mWnMyZHFXOTJ0S1Y2M2ZudTVaTDlFUEx3N1psdk9nS0FQNko5T1FMNHQxaDV2N0h2X1YtdkRTWXNNb1ROVTM2ckdfMDJSLUhYQXU5VmZsNF9Sd1FHNkdxbUV3VF9xbm9lRkwzVQ?oc=5",
     "source": "Prensa Mercosur",
     "pub_date": "Tue, 15 Dec 2026 19:04:44 GMT",
-    "matched_keyword": "해외: 멕시코·중남미",
+    "matched_keyword": "해외: 스페인",
     "is_overseas": true,
-    "country": "중남미",
+    "country": "스페인",
     "local_lang": true,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -3644,6 +4852,32 @@
     ],
     "own_brand_mentions": [],
     "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "50만뷰 터진 '미모' 강사, 성형 의혹에…\"울쎄라, 쥬베룩 들인 돈이 얼만...",
+    "summary": "정말 솔직히 말씀드리면 성형은 하지 않았다\"면서 \"울쎄라라든지 쥬베룩이라든지 그런 시술로 관리를 꾸준히 해 왔다. 들인 돈이 얼만데 근거 없는 추측을 좀 남발하지 말아달라\"고 당부했다. 최 씨는 외모보다 강의력으로...",
+    "link": "https://www.news1.kr/society/general-society/6387142",
+    "source": "네이버 뉴스",
+    "pub_date": "Wed, 16 Dec 2026 04:04:00 +0900",
+    "matched_keyword": "울쎄라",
+    "categories": [
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "울쎄라"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "울쎄라"
+    ],
     "ai_ok": true
   },
   {
@@ -3719,6 +4953,60 @@
     "ai_ok": true
   },
   {
+    "title": "On a testé Emsculpt Neo, la machine phénomène qui redessine la silhouette en 30 minutes",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONndGSlRlX2VtWU9DemdUWjJDYjFYajJkV05MWS1IbFVWbTJQb25ZUEZoZFUtdGpQdHRNeE5oeTFtdXFPcS1NS2VKSTVIamE2QmZBYUFxRVRoaDlONEg4Zk9xV0k5aHRtRUhFYlZLazN6eEFRbm1CN01yc1FieUhQM1hsc0ROSWVQMmhzTHZQYTdEamhFaVc3SnNKcU01QmNzT3VZUFRhbkViOVJoZHU5Um56WQ?oc=5",
+    "source": "Marie Claire",
+    "pub_date": "Tue, 15 Dec 2026 17:03:24 GMT",
+    "matched_keyword": "해외: 프랑스",
+    "is_overseas": true,
+    "country": "프랑스",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "Emsculpt",
+      "EMSCULPT NEO"
+    ],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "Emsculpt",
+      "EMSCULPT NEO"
+    ],
+    "ai_ok": true
+  },
+  {
+    "title": "\"Quand on lit qu'on est des esthéticiennes super diplômées, c'est dur\" : dans la peau d'une dermato",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWjZyNUhjRVNNbjNCWW85bmEwWjB4b0ZIUkIwX3JRU2xjLWo1TWFKSXdfOTNEdkRMNEpEVlhoRUIyOWQzeXZreTZ0UXpXY0JXNGJPcXhodlRjc0NnXzc2bGRIQmJGMGlSVlJLdUNXeW5TSGRFZ3VrejZiWjlXSmhJbExVN1NmVXN6Sm5VWTRfVVV4c1kxUUZHZThMM053eTlQWlFjYW1Ic3lTWDZkR1h4T0t6VFNLZThWaXpJ?oc=5",
+    "source": "Egora",
+    "pub_date": "Tue, 15 Dec 2026 16:25:21 GMT",
+    "matched_keyword": "해외: 프랑스",
+    "is_overseas": true,
+    "country": "프랑스",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
     "title": "히알루론산 필러, 가격 천차만별… 5개 브랜드 뜯어보니 ‘이것’ 달랐...",
     "summary": "독일 멀츠 에스테틱스의 벨로테로는 CPM 기술로 밀도가 서로 다른 히알루론산 겔 구조를 형성한다. 피부 조직 안에 고르게 분포하고 주변 조직과 자연스럽게 융화되도록 설계했다는 설명이다. 멀츠 관계자는 \"이를...",
     "link": "https://health.chosun.com/site/data/html_dir/2026/12/15/2026121502539.html",
@@ -3764,6 +5052,30 @@
     "own_product_mentions": [],
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "Gebelikte botoks ve dolgu yapılır mı? Uzmanı yanıtladı",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2hqMUZkT2lrVjNSZjdndFlpWktxSzFhbmhOT05mNWpHemNTQzhhVVE0c2Ezak5WQ25pSVdzSG9EZklxeUVaM05ETjZDT1FQN1BaWVBGczc2QnVmLUdpLXQ3UHgzV3VJYWxRSE9UbVZQOEl4djZSai1lT1ptRkR3WG9rMlFTdw?oc=5",
+    "source": "Türkinform",
+    "pub_date": "Tue, 15 Dec 2026 14:36:00 GMT",
+    "matched_keyword": "해외: 튀르키예",
+    "is_overseas": true,
+    "country": "튀르키예",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
     "own_brand_mentions": [],
     "competitor_mentions": [],
     "ai_ok": true
@@ -3922,6 +5234,30 @@
     "competitor_mentions": [
       "InMode"
     ],
+    "ai_ok": true
+  },
+  {
+    "title": "Rajeunir sans bistouri : que peut vraiment la médecine esthétique ? en replay - Senior, et alors",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakk5dzBQaUdtXzdPTHdpZnhTWnhKZEYyZG1BSGk0VTZ0M2l5ME1ZZER3QVJIdVZVb2VZVllPMEhKbTdwX3picjZMekwzWXVaZmRXX29nNy1pN3FIZV9obEVKVE5YbHl5UE5ZcTVjRWZ1UUxPaTY0bWZjbFVTcVNQWndBZFM2STJZcC12a3RRcUxoNV9RVFRWMUdIVWt4NWxiekFWZU9JeElzdGM5OURHRTFUd0FmSlJvR0M4Zw?oc=5",
+    "source": "France TV",
+    "pub_date": "Tue, 15 Dec 2026 14:00:00 GMT",
+    "matched_keyword": "해외: 프랑스",
+    "is_overseas": true,
+    "country": "프랑스",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
     "ai_ok": true
   },
   {
@@ -4220,6 +5556,128 @@
     "ai_ok": true
   },
   {
+    "title": "A Massachusetts Medical Aesthetics Business Seeks Chapter 11 Protection",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaE1DeVFuNUFLcGZhd29MOHdhbFNSdWU4eVdEeFhFcmZpYUJTNnRNOXBNNzNNcGhXd0xmTDA2SEFwc0J2YlJ1UE0wY0J4NWE2cHJxQnJ0Z0t3Wkk4U0t3LWVzM0V5VmhiLUY0Tk5MTTlYMlA0V2d4ZVVRSkU3d19QaTNTWklDZ2V4SHNyTWFhT2VOcjBQNTc2cC1hcUtLWEgtTlZITUdSRV9SYl95?oc=5",
+    "source": "Whatnow",
+    "pub_date": "Tue, 15 Dec 2026 11:25:00 GMT",
+    "matched_keyword": "해외: 업계 동향",
+    "is_overseas": true,
+    "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "港怡解碼｜醫療美容點樣揀？醫生話你知安全與效果同樣重要",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOdWxWRUp6R1NzYkRqMkE4em5TYlZnV2tfWVM3NGhXUm9BckZyX19UVVlwMFpOTVBDUkZIdktXaU5OUE9EOXFVbkN1Ym1ONmc2akkyY3NZS2dNbGdQakhZYjBNUEhaa0xVcFpPcVdUZnBLNmdKeVVXWUU1MHBXdlZyVm5fazlyX1czczI1YmdmOTZjeG10RWsyeTVqRzNDYVZZUEIxY0Z0aXl5YVF4MTNldUQyZ1pES1h2a093ZnoyVFFqM0dsc2hYbS1vWEdreTFQUzRGVWhIcF9JOFB6WHZDdVpjUURRN0tKVFVqemNWSEQwRXdXZjFaMWV2bHdUSktMWDB3R0ZoOTJ0Z1NWZG1SWk5KU2tZWE11b0l6WkpzZHZHVkRzQ1AtdXJIZVlNRE8yM1BXUGtoR1dtT1J4bFE5UTNoYW1EYzlkczBLX0hjZllKejhYY2lLNHJWc0YxRC0xc2dZdFFtTDAtRjBJZEh2eXBuVkdvMW81MVBQUFZaMEU3SFVXekNPa3VfSGtla0g1RUE?oc=5",
+    "source": "香港01",
+    "pub_date": "Tue, 15 Dec 2026 11:00:46 GMT",
+    "matched_keyword": "해외: 홍콩",
+    "is_overseas": true,
+    "country": "홍콩",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "Los consumidores sénior, entre el ahorro y las ganas de disfrutar de la vida",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkd3enhYQUtIWm1qS3lCN1R6M2xxZE5ZNGxQeUhaYVhCQzlNX0gwVHNXaWh1cUJiekk5X2pCY0hkandxMUpYTFRpMWV0OXFPNm5xZTFBSElsbXl5clJsTEEwTHh4UE5rYWJoaWhPMEhhdDBUeFJnZ2R5MWVtQk5WVXhhdnd1bkhWNmZURW1IMnRUZjBRXzFJTE9iNE54dEFleUh1QzRZQlhmUW5rbkkxbGxCTTlzR0N1YmRkb3JYZGtabF9qLVHSAeABQVVfeXFMTnBQWk5jZzJrN3FQVXU2b2RwMUVoUXZpRzVBTm02TTQzaXhUZ1RPTUZKSm9BRzl5dTlZcjVhZWhqWlltazNxakJhM2FqRWZuYjMtRWc2bzVma01scTdwVFR4ay1zZUhSTE9uNGhreVpHeFZ0S1JSS3JBME9iMzk0aS1JNllNMThSUnlmQlZLZ2hybjlFTVdUQTRGb0tUVm5meEJvX3BlRWFtbTNZWDZYMUNJTmdtWGRwMjh0LUJuejhHeXpOT29Mel9RU2FsdTA5eE9PSExIMlRuaXhBemZId3c?oc=5",
+    "source": "Infobae",
+    "pub_date": "Tue, 15 Dec 2026 10:48:00 GMT",
+    "matched_keyword": "해외: 멕시코·중남미",
+    "is_overseas": true,
+    "country": "중남미",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "Yeong-sook thế hệ 34 tiết lộ số đo khi quay phim \"Cân nặng 52kg...thường chỉ quản lý nước\"",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00b0hnTy1EckJ0QlY3VG9XMngzdXR0MU4yRXNhQTRta1dZZzk1dEgzakZoS2RsUHhhNnFFMEs3YnFxRHhMY1EtZWhvWU1JOXlEcGM4WnRPQ2s4eS1adWZuY2ItWHFxTWhnTXV6dldrMXA0alUyUVdV?oc=5",
+    "source": "스타뉴스",
+    "pub_date": "Tue, 15 Dec 2026 10:32:20 GMT",
+    "matched_keyword": "해외: 베트남",
+    "is_overseas": true,
+    "country": "베트남",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
+    "ai_ok": true
+  },
+  {
+    "title": "34기 영숙, 촬영 당시 스펙 밝혔다 \"체중 52kg..평소엔 수분 관리만\"",
+    "summary": "울쎄라 등은 안 해봤다. 살면서 스킨보톡스 총 4회 정도 맞아봤는데 아프다. 기타 보톡스는 안 맞아봤다\"고 설명했다. 그러면서 \"평상시엔 기본 수분 관리만 한다. 협찬 같은 거 아니고 10년 넘게 다니는 1인숍\"이라고...",
+    "link": "https://www.starnewskorea.com/star/2026/12/15/2026121518404159360",
+    "source": "네이버 뉴스",
+    "pub_date": "Tue, 15 Dec 2026 19:10:00 +0900",
+    "matched_keyword": "울쎄라",
+    "categories": [
+      "HIFU"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [
+      "울쎄라"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [
+      "울쎄라"
+    ],
+    "ai_ok": true
+  },
+  {
     "title": "피부과 시장 뛰어든 에이피알 \"5년간 기기 1만대 판매\"",
     "summary": "맥스트리와 같은 고강도 집속 초음파(HIFU) 장비인 슈링크를 만드는 국내 1위 업체 클래시스는 지난해 매출 3368억원을 달성했다. 에이피알의 첫 미용 의료기기인 메디큐브 맥스트리는 출시 보름여 만에 전국 피부과 병...",
     "link": "https://www.fnnews.com/news/202612151850369319",
@@ -4275,6 +5733,30 @@
     "competitor_mentions": [
       "울쎄라"
     ],
+    "ai_ok": true
+  },
+  {
+    "title": "Jangan Asal Treatment! Simak Panduan Aman Laser dan Skincare",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUU9lc0hxMU90dENzd0lranFwX3QySVhxMi0wck5ETDNzdk5TUWJIOUFKcFFTeXJtTlVoX1ZMbXhHellQSWtDb2V3cjlYYVlyMzkya1N6NEpXM1JLbW5KQ2NOd0hrZFh3UGF0cF9kTU1mNE94V2pNRjNsa3VzRC1OQ2NNeGNXZlZBUURFbVFqQWpJTnpwZlM1dXJoVzRWMEhBcmdXag?oc=5",
+    "source": "RRI.co.id",
+    "pub_date": "Tue, 15 Dec 2026 09:23:00 GMT",
+    "matched_keyword": "해외: 인도네시아",
+    "is_overseas": true,
+    "country": "인도네시아",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "Laser·Pico"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": [],
     "ai_ok": true
   },
   {
@@ -4713,8 +6195,30 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
+  },
+  {
+    "title": "Sakalıyla Guinness rekoru kırmıştı! Şimdi bambaşka bir karar aldı",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1lDVTlxTUU3UkVfRUtMNnY3dkxVTWlHYjA1QmdzMkNhbG56T29UaW9Rc2F3cDhTSWpYb0xkZ1NpSTlaY2JMVS1WWTl1eTNnUE9MdHAzSTFwaGg0U2VrVEJzQlNid3QwS2dIalRHMjV5NFU1ZURMNXVacEFtSnJBSG12T1lhUWdIZUN5X05fOGx5S0hzcXJDS3BGY09oVHVfUDNNb2ZlM1FZYUJMTlU1X2Rn0gG0AUFVX3lxTE1lTkdkMWYwYnljS1hqQTduSDRQUmdaMjR6TmRXaGZlSDBpVWZjZHBFWk5GYXIyWUQxd2xiZlFqR3U0by0tUlljLVNsRVRVUS1udVcyM2U2bVJPb1FuYzA3dkZ6amZHUXdhTTdjOHc1eU9NQkxUSXE4MUN5VlVNTlItOEFEOU5iamt3WGFva1ZkaVljZzRodlBKeTFOaXlKY3p3b2tEeU9hdXIyemY4eXBsNTgtcQ?oc=5",
+    "source": "Bursada Bugün",
+    "pub_date": "Tue, 15 Dec 2026 08:06:00 GMT",
+    "matched_keyword": "해외: 튀르키예",
+    "is_overseas": true,
+    "country": "튀르키예",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": []
   },
   {
     "title": "홈뷰티 넘어 병원으로…에이피알, 미용 의료기기 시장 출사표",
@@ -4743,8 +6247,7 @@
     "competitor_mentions": [
       "클래시스",
       "슈링크"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "휴온스메디텍, '프리미엄 9핀 니들' 중국 특허 침해 소송 최종 승소…모...",
@@ -4765,8 +6268,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "메디온셀 '디온셀', 코리아더마 2026 참가…글로벌 메디컬 코스메틱 시...",
@@ -4790,8 +6292,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "“대당 최대 1억원” 한달간 주가 26% 오른 에이피알 ‘신무기’…40만...",
@@ -4821,8 +6322,7 @@
     "competitor_mentions": [
       "멀츠",
       "울쎄라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "일본 미용의료기기 총판 JMEC, 민클리닉 방문…미라드라이 시술 경험 공...",
@@ -4843,8 +6343,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "[K-뷰티 패권경쟁·中] 병·의원으로 향한 에이피알···울쎄라·슈링크...",
@@ -4885,8 +6384,7 @@
       "슈링크",
       "슈링크 유니버스",
       "울쎄라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "“홈뷰티 넘어 병의원으로” 에이피알의 도전장…맞불 놓는 원텍·클래...",
@@ -4915,6 +6413,29 @@
     "ai_ok": true
   },
   {
+    "title": "[저PBR 공표 이후②] 명단 공개에 상장사 ‘낙인’ 우려⋯업종별 기준 ...",
+    "summary": "산업용 레이저 장비 업체 관계자는 “중소·기술기업의 R&D 투자 비율과 미래 성장 잠재력을 기업가치 제고 노력으로 폭넓게 인정해 주는 평가 기준 보완이 있었으면 한다”고 말했다. 최근 지배구조 개편을 마친 한...",
+    "link": "https://www.viva100.com/article/20261214500031",
+    "source": "네이버 뉴스",
+    "pub_date": "Tue, 15 Dec 2026 16:32:00 +0900",
+    "matched_keyword": "레이저 장비",
+    "categories": [
+      "Laser·Pico",
+      "시장동향",
+      "신제품·출시"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": []
+  },
+  {
     "title": "점 대신 면 쏘는 HIFU…에이피알, 의료기기 1만대 청사진[현장+]",
     "summary": "R&D·설비 1000억 투입…'메디큐브' 브랜드 시너지 승부 맥스트리는 고강도 집속 초음파(HIFU) 방식의 리프팅 장비다. 기존 HIFU가 점 형태의 열응고점(TCP)을 찍는다면, 맥스트리는 독자 초음파 소자로 선(TCL)·면(TCA) 단위로...",
     "link": "https://www.bloter.net/news/articleView.html?idxno=681430",
@@ -4933,8 +6454,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "[제약업계 소식] 12월 15일",
@@ -4963,8 +6483,7 @@
     "competitor_mentions": [
       "멀츠",
       "울쎄라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "[의료기기업계 소식] 12월 15일",
@@ -4993,8 +6512,7 @@
     "competitor_mentions": [
       "멀츠",
       "울쎄라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "뷰티업계, 미용기기 시장 공략…전문 의료기기까지",
@@ -5016,8 +6534,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "에이피알, 전문 미용 의료기기 시장 공략···\"향후 5년간 1만대 판매 ...",
@@ -5039,8 +6556,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "Sculptra Awakens Collagen Beneath the Skin ... 15 Years of Evolution Since Its Launch in Korea",
@@ -5063,8 +6579,7 @@
       "에스테틱"
     ],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "에이피알 “차세대 성장동력은 의료기기”…“5년간 1만 대 판매, 국내...",
@@ -5086,8 +6601,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "[현장] 에이피알 \"메디큐브 맥스트리, 5년간 누적 1만대 목표\"",
@@ -5108,8 +6622,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "【ルラ美容クリニック】赤ら顔・毛穴の開き・ニキビ治療にアプローチする「アドバテックスレーザー」を新たに仙台院に導入",
@@ -5134,6 +6647,29 @@
     "own_brand_mentions": [],
     "competitor_mentions": [],
     "ai_ok": true
+  },
+  {
+    "title": "【ルラ美容クリニック】赤ら顔・毛穴の開き・ニキビ治療にアプローチする「アドバテックスレーザー」を新たに仙台院に導入",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53cVEwdzBtNnZEYzhFVzM3aVh5WllqaGxGc3JzMFVHNEFHaVhvVUlCQWtEQTRjQWYzVVMwbER1X0hZVkJoaGw0SzkwbDh1T3FfckFHdQ?oc=5",
+    "source": "ニコニコニュース",
+    "pub_date": "Tue, 15 Dec 2026 07:15:18 GMT",
+    "matched_keyword": "해외: 일본",
+    "is_overseas": true,
+    "country": "일본",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": []
   },
   {
     "title": "Medical Aesthetic Device Market to Reach US$20.4 Billion",
@@ -5186,8 +6722,7 @@
     "competitor_mentions": [
       "제이시스메디칼",
       "제이시스"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "멀츠 에스테틱스, 울쎄라·울쎄라피 프라임 정품 인증 캠페인 확대",
@@ -5222,8 +6757,7 @@
       "Ultherapy",
       "Ultherapy Prime",
       "Ultherapy PRIME"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "It’s tweakmas: aesthetic clinics at luxury retailers report surge in pre-festive work",
@@ -5268,8 +6802,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "“5년간 의료기기 1만대 판매 목표”…에이피알, 병원 시장 공략",
@@ -5295,8 +6828,28 @@
     "own_brand_mentions": [],
     "competitor_mentions": [
       "울쎄라"
+    ]
+  },
+  {
+    "title": "액스비스 1만610원, 장중 1만1190원까지…19.48% 상승",
+    "summary": "레이저 장비는 배터리 등 제조 과정에서 부품을 용접하거나 절단하는 데 쓰인다. 고객 공정에 맞춰 설비 구성을 바꾸는 경우가 있다. 수주한 장비는 제작과 설치, 고객 검수 과정을 거친다. 그 일정에 따라 수주...",
+    "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245464",
+    "source": "네이버 뉴스",
+    "pub_date": "Tue, 15 Dec 2026 15:58:00 +0900",
+    "matched_keyword": "레이저 장비",
+    "categories": [
+      "Laser·Pico"
     ],
-    "ai_ok": true
+    "segments": [
+      "에스테틱"
+    ],
+    "is_overseas": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "own_brand_mentions": [],
+    "competitor_mentions": []
   },
   {
     "title": "화장대서 피부과까지…에이피알 “미용 의료기기 5년간 1만대 목표”",
@@ -5318,8 +6871,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "레이저옵텍 ‘코리아더마 2026’ 성료…고체 혈관 레이저 ‘바스큐라58...",
@@ -5348,8 +6900,7 @@
     "competitor_mentions": [
       "레이저옵텍",
       "바스큐라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "휴온스메디텍, '프리미엄 9핀 니들' 특허 침해 소송 최종 승소",
@@ -5370,8 +6921,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "[미래성장동력] 매출 3조 바라보는 에이피알…화장품 넘어 ‘건강한 노...",
@@ -5393,8 +6943,7 @@
     "competitor_company_mentions": [],
     "competitor_product_mentions": [],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "美容醫學會培訓跨專科雷射人才 親授精準診斷與光電治療技術",
@@ -5417,8 +6966,7 @@
       "에스테틱"
     ],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "제이시스메디칼, 제 54차 KALDAT 추계 학술대회 부스 운영…신제품 '덴서...",
@@ -5448,8 +6996,7 @@
     "competitor_mentions": [
       "제이시스메디칼",
       "제이시스"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "美容醫學會培訓跨專科雷射人才 親授精準診斷與光電治療技術",
@@ -5502,8 +7049,7 @@
     "competitor_mentions": [
       "제이시스메디칼",
       "제이시스"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "APR expands 'Medicube universe' from home beauty devices to professional medical aesthetics",
@@ -5526,8 +7072,7 @@
       "에스테틱"
     ],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "APR steps into professional aesthetics market",
@@ -5550,8 +7095,7 @@
       "에스테틱"
     ],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "제이시스메디칼, KALDAT서 에스테틱 라인업 공개",
@@ -5580,8 +7124,7 @@
     "competitor_mentions": [
       "제이시스메디칼",
       "제이시스"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "에이피알, 첫 의료기기 '맥스트리' 출격…\"향후 5년간 1만대 판매\"(종합...",
@@ -5608,8 +7151,7 @@
     "competitor_mentions": [
       "슈링크",
       "울쎄라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "[현장] 울쎄라·슈링크에 도전…에이피알, ‘맥스트리’ 앞세워 글로벌...",
@@ -5642,8 +7184,7 @@
       "멀츠",
       "슈링크",
       "울쎄라"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "South Korea's APR Moves Beyond Cosmetics to Target Dermatology Market, Aims to Sell 10,000 Medical Devices Over 5 Years",
@@ -5666,8 +7207,7 @@
       "에스테틱"
     ],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "\"Target Layer Over Transducer Color\": Ultherapy PRIME Gold Standard 2.0 Unveiled, Classifying Patients into Eight Types",
@@ -5699,8 +7239,7 @@
       "Ultherapy",
       "Ultherapy Prime",
       "Ultherapy PRIME"
-    ],
-    "ai_ok": true
+    ]
   },
   {
     "title": "\"5년간 1만 대 목표\"…에이피알, 화장품·홈뷰티 넘어 의료기기 출사표",
@@ -7411,14 +8950,15 @@
   },
   {
     "title": "에이피알 첫 미용 의료기기 '맥스트리' 출격…'제2의 에이지알' 만든다",
-    "summary": "글로벌 시장에서 대표적인 K-뷰티 브랜드로 자리매김한 데 이어 글로벌 시장에서 에너지 기반 의료기기(EBD) 사업을 확대한다는 전략이다. 신재하 에이피알 부대표는 이날 서울 송파구 롯데월드타워에서 기자간담회를...",
+    "summary": "지난 1일 공식 출시된 '메디큐브 맥스트리(medicube MAXTRI)'는 식품의약품안전처 3등급 의료기기 허가를 받은 고강도 집속 초음파(HIFU) 기반 리프팅 장비로, 국내 뷰티 기업이 자체 R&D와 생산 인프라를 갖춰 병·의원용...",
     "link": "https://www.theguru.co.kr/news/article.html?no=111062",
     "source": "네이버 뉴스",
     "pub_date": "Tue, 15 Dec 2026 10:58:00 +0900",
-    "matched_keyword": "에너지 기반 의료기기",
+    "matched_keyword": "리프팅 장비",
     "categories": [
-      "시장동향",
-      "글로벌사업"
+      "HIFU",
+      "신제품·출시",
+      "인허가·규제"
     ],
     "segments": [
       "에스테틱"
@@ -8742,7 +10282,7 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbFVjejRoWEktUzgzMmVPM0hkbzRmcktMcHlpb1pDbE1MQnRpcnFhQ0gxckJEcEVuNWNLVmhtZXhIM3VVaWk3aU1jdGFRYm9yS0xpb1JpcWVXcWZ1bjhCUmMxS2ZuMEZvWmNnSmowUktCNHVNN0h0aG45cks3ZU9zTk9vY1UyTmNzWlIyMTdYQ3BqSHNSdUpRaS05X2hobEdhVDVDZ1FqaW5sOHFtVHBJbnlVa0xDcVZrRk5VVTBR?oc=5",
     "source": "StockTitan",
     "pub_date": "Mon, 14 Dec 2026 13:00:00 GMT",
-    "matched_keyword": "해외: 시장·규제",
+    "matched_keyword": "해외: 업계 동향",
     "is_overseas": true,
     "country": "글로벌",
     "local_lang": false,
@@ -8757,8 +10297,7 @@
       "에스테틱"
     ],
     "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
+    "competitor_mentions": []
   },
   {
     "title": "Pluri Inc. (PLUR) Adds Israeli Distributor for Two Skincare Products",
@@ -8776,6 +10315,29 @@
     "competitor_product_mentions": [],
     "categories": [
       "글로벌사업"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": []
+  },
+  {
+    "title": "Pluri’s Subsidiary Cellav™ Signs Agreement with Neopharm Group’s Eldan to Commercialize Aesthetics Products in Israel",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOGJUZk9YNmJTWWVibkQ5WFRxS0lueHp6b1JUQnNhQUVyNXhPdWVhMkI5c3J3RDhyWFBJcVlOWl8tS2xyTklrdW9TcGRHMzJhMWJGLWR3THVoRGtpd1NFRW9RNmtVcWlDdGhpbDhnWXhITlR2X2hrbURQVWpTeGo1TDhvYTBXemJLRllWOFh1RVE5djdnNElkQ1h4LXNENkNPeUE?oc=5",
+    "source": "Yahoo Finance",
+    "pub_date": "Mon, 14 Dec 2026 13:00:00 GMT",
+    "matched_keyword": "해외: 시장·규제",
+    "is_overseas": true,
+    "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
     ],
     "segments": [
       "에스테틱"
@@ -9260,6 +10822,29 @@
     "title": "【2026年】名古屋市の美容皮膚科 おすすめしたい12医院",
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd3cwdFhTNVRicm5nTnRQcW5XRzVsUTBKcWdwQVUwZnFpWENOMGQ3MkkxUV9kS2lUdlNzd3MxR0djTFh5dVdNQ2NOMlFuX0tMaVpDaHRDRUc2TzRhUlBsdDJidmR3ckY3RGlVdWx3Q09jUU40VUZOT2Fwa3pxX29hMVYxWmhxeUtsUFlYOGlVV3IzaEZXY09VYkVGRXNldDFJRTN3?oc=5",
+    "source": "メディカルドック",
+    "pub_date": "Mon, 14 Dec 2026 08:00:00 GMT",
+    "matched_keyword": "해외: 일본",
+    "is_overseas": true,
+    "country": "일본",
+    "local_lang": true,
+    "own_company_mentions": [],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [],
+    "competitor_mentions": []
+  },
+  {
+    "title": "【2026年】堺市の形成外科 おすすめしたい6医院",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZM0RRUk1kSW8zYlNpcFJLMHVxbXNvb3dCWmxHWTVoZXBsZHptZEY3OHJCbV9lTEJKdVM0ZTdQSzMtUksxMTRfakhYUG1RcnhYMkFZa1ltODlNTnFxWU1teGh0aUluVXZmdFp2N1Rn?oc=5",
     "source": "メディカルドック",
     "pub_date": "Mon, 14 Dec 2026 08:00:00 GMT",
     "matched_keyword": "해외: 일본",
@@ -11632,9 +13217,9 @@
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV2J2b0ZxSGJCZ2d1QmM0NW92eTREUE1aTC1VMHlsQ29ZTUFNSjB0MFh6S0VyZ2l4YVJhczhBYWEtNDhjYXpMbHdoN3NUWmM5Q2JiMGh6U2I2czc2TWhremFNbEhmVzlfcEo1Um5EUFBnTW5GaDBJQzl6YWpoSWR6Qw?oc=5",
     "source": "Byrdie",
     "pub_date": "Sun, 13 Dec 2026 12:15:00 GMT",
-    "matched_keyword": "해외: 호주",
+    "matched_keyword": "해외: 인도",
     "is_overseas": true,
-    "country": "호주",
+    "country": "인도",
     "local_lang": false,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -12731,7 +14316,7 @@
     "summary": "",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iZ3BwZ3BQZUxoNzZYUkFZTWlWQWZvYkRGWjZaNkZDN1N2M1RyTWJxaHVocy02SjZWb01SeFNpUWxHY2NxcGRDejJndTRZZzhyMXZRS0xtYTJ6VUIzM0hTNWRpOTluUDgxd2ZMRlEzemFNTVBEdFVkdw?oc=5",
     "source": "Palisades News",
-    "pub_date": "Sat, 12 Dec 2026 14:00:26 GMT",
+    "pub_date": "Sat, 12 Dec 2026 14:00:00 GMT",
     "matched_keyword": "해외: 영국",
     "is_overseas": true,
     "country": "영국",
@@ -12805,9 +14390,9 @@
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ldkVEWHFnM0ZWYzZ5Qjl3Z0Q5LVhacU9uM29VME1yMU04dGtvanZnQ3NOUUh3bm16eHNPcVZvRGdCeUJFQi0ybVp1MUdiUGE1ZERUYUxEYjVtamd5ZENVTTV4Q1RUcHZKb21VRWxQanhZcTlnanp4YQ?oc=5",
     "source": "InStyle",
     "pub_date": "Sat, 12 Dec 2026 11:30:00 GMT",
-    "matched_keyword": "해외: 싱가포르",
+    "matched_keyword": "해외: 인도",
     "is_overseas": true,
-    "country": "싱가포르",
+    "country": "인도",
     "local_lang": false,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -12920,9 +14505,9 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXFJY2JzUjlCNG5PUFJDOGdVQ1BZTXJpVDhkMDl5M2c4V0cxSHBDTjFDSW9yWjZCekVHdUxKNkpBT1M4MWxPUl9QWUhSaGpEeEV6N3l2MnNFYzE3b052OU9PTTdrWFFrYXBvYTNyV3VVYnZmWTh6U2VBNG5aR3dZUEZrczV5QUhOVm5UTGNxLVl5SGFLdHJfZ0paZVFwNURxVWJv?oc=5",
     "source": "Canal Sur",
     "pub_date": "Sat, 12 Dec 2026 09:53:00 GMT",
-    "matched_keyword": "해외: 스페인",
+    "matched_keyword": "해외: 멕시코·중남미",
     "is_overseas": true,
-    "country": "스페인",
+    "country": "중남미",
     "local_lang": true,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -16168,9 +17753,9 @@
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaEJnQ2hRWEFqTVVzb1Mtcm84NGlRa1ZTdGo4UkpqajduS09VeEFSR3JpLWtPVm1Say1SQ3A3V2tIT0l0eE16M0FiSnpmbm1ueGZCOEctTFlsZElOR2ZnMFdIaER6RFZRU2R3SG1uU1lHbTR1YkFZcm83Rmh1bHdyNldzS1Jtc1ZTY3pjbmpsSkpvaDd3QUpLbEZzX0ZaVUFLbmFnbDRsUHNlTW51NTk3Z3RybzlnNXRTeW9fVHlvZXNzQjhhb01CdjR1bEw1YWRGQzZkX0hGUlZCRDRxS0RpeV9RRQ?oc=5",
     "source": "PR Newswire",
     "pub_date": "Thu, 10 Dec 2026 19:52:00 GMT",
-    "matched_keyword": "해외: 호주",
+    "matched_keyword": "해외: 영국",
     "is_overseas": true,
-    "country": "호주",
+    "country": "영국",
     "local_lang": false,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -16261,9 +17846,9 @@
     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsVURac1JiQVlyTDlBUjZEMGpQQjNyd1QycE5KTElKTzF5ZzdCbWl1QzRpU21VcHMxQkg0bEMwd0V5Y3JtVElqemlR?oc=5",
     "source": "Soacha Ilustrada",
     "pub_date": "Thu, 10 Dec 2026 16:18:18 GMT",
-    "matched_keyword": "해외: 멕시코·중남미",
+    "matched_keyword": "해외: 스페인",
     "is_overseas": true,
-    "country": "중남미",
+    "country": "스페인",
     "local_lang": true,
     "own_company_mentions": [],
     "own_product_mentions": [],
@@ -33281,12 +34866,14 @@
   },
   {
     "title": "'의학회' 만든 한의사들, 양악수술·마취 교육까지…\"의사 면허를 따라...",
-    "summary": "의료계는 한의사들이 \"의사단체를 모방해 만든\" 학술단체를 통해 피부미용 의료기기 사용법뿐 아니라 외과적 시술과 마취까지 교육하고 있다고 비판했다. 기자회견에서는 이미 한의원에서 레이저를 이용한 피부미용...",
+    "summary": "특히 대한통합레이저의학회는 지난 11월 15일 개최한 연례학술대회에서 울쎄라·써마지·온다·티타늄 등 에너지 기반 의료기기를 활용한 시술부터 문신 제거, 흉터 치료, 모발이식, 양악수술, 임상마취학까지 다뤘다....",
     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045150",
     "source": "네이버 뉴스",
     "pub_date": "Thu, 03 Dec 2026 18:54:00 +0900",
-    "matched_keyword": "피부미용 의료기기",
+    "matched_keyword": "울쎄라",
     "categories": [
+      "RF",
+      "HIFU",
       "Laser·Pico",
       "학회·임상"
     ],
@@ -33297,9 +34884,15 @@
     "own_company_mentions": [],
     "own_product_mentions": [],
     "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
+    "competitor_product_mentions": [
+      "울쎄라",
+      "써마지"
+    ],
     "own_brand_mentions": [],
-    "competitor_mentions": []
+    "competitor_mentions": [
+      "울쎄라",
+      "써마지"
+    ]
   },
   {
     "title": "Medicina estetica svolta abusivamente in casa a Palermo, denunciate tre donne",
@@ -33526,7 +35119,7 @@
     "link": "https://www.fnnews.com/news/202612031808523846",
     "source": "네이버 뉴스",
     "pub_date": "Thu, 03 Dec 2026 18:10:00 +0900",
-    "matched_keyword": "피부미용 의료기기",
+    "matched_keyword": "클래시스",
     "categories": [
       "시장동향",
       "글로벌사업"
@@ -33933,15 +35526,14 @@
   },
   {
     "title": "울쎄라·써마지 넘어 모발이식·마취까지…한의계 직역 확대에 의료계 ...",
-    "summary": "울쎄라·써마지 등 에너지 기반 피부미용 의료기기를 둘러싼 의·한 직역 갈등이 모발이식과 마취 영역으로까지 번지고 있다. 한의계 일부 학술단체가 피부미용 시술을 넘어 모발이식과 임상마취학까지 교육과정에...",
+    "summary": "울쎄라·써마지 등 에너지 기반 피부미용 의료기기를 둘러싼 의·한 직역 갈등이 모발이식과 마취... 울쎄라·써마지·온다·티타늄…피부미용 넘어 마취·모발이식 교육 의료계는 한의계 학술단체의 교육과정이 피부미용...",
     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541236",
     "source": "네이버 뉴스",
     "pub_date": "Thu, 03 Dec 2026 17:04:00 +0900",
-    "matched_keyword": "피부미용 의료기기",
+    "matched_keyword": "울쎄라",
     "categories": [
       "RF",
-      "HIFU",
-      "학회·임상"
+      "HIFU"
     ],
     "segments": [
       "에스테틱"
@@ -43028,6 +44620,34 @@
     ],
     "own_brand_mentions": [],
     "competitor_mentions": []
+  },
+  {
+    "title": "Wontech Invests 7 Billion KRW in U.S. AI Firm Reflection AI, Explores AI Use in Medical Devices",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CeGdJOUpIYl9ydFlzUlpPU0hRNjdKaG5ZV2lBS3k4UFJmTnRYZklxSTB2bU92V2d0NDEwbWpWWmViMi11c24zRU1vRjRMRjh1b2VDa2dB?oc=5",
+    "source": "뉴스1",
+    "pub_date": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "matched_keyword": "해외: 원텍",
+    "is_overseas": true,
+    "country": "글로벌",
+    "local_lang": false,
+    "own_company_mentions": [
+      "WONTECH"
+    ],
+    "own_product_mentions": [],
+    "competitor_company_mentions": [],
+    "competitor_product_mentions": [],
+    "categories": [
+      "기타"
+    ],
+    "segments": [
+      "에스테틱"
+    ],
+    "own_brand_mentions": [
+      "WONTECH"
+    ],
+    "competitor_mentions": [],
+    "ai_ok": true
   },
   {
     "title": "겨울철 피부 건조와 탄력 저하, 피부과 리프팅ㆍ스킨부스터로 맞춤 관리...",
@@ -58273,13 +59893,12 @@
   },
   {
     "title": "건조한 계절 피부 탄력 관리, 올타이트 리프팅 등 맞춤 시술 중요",
-    "summary": "고주파 리프팅 장비로는 텐써마 등이 있으며, 모노폴라 고주파 에너지를 이용해 진피층을 비롯한 피부 조직에 열 자극을 전달하고 콜라겐의 수축과 리모델링을 유도한다. 초음파 리프팅 장비인 슈링크는 집속초음파...",
+    "summary": "초음파 리프팅 장비인 슈링크는 집속초음파 에너지를 피부 속 일정 깊이에 전달하는 방식이며 텐트리플은 세 개의 트랜스듀서를 활용해 초음파 에너지를 3개 라인에 동시에 조사하는 것이 특징이다. 이 가운데 초단파...",
     "link": "https://www.rapportian.com/news/articleView.html?idxno=242738",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 23 Nov 2026 09:20:00 +0900",
-    "matched_keyword": "고주파 리프팅",
+    "matched_keyword": "슈링크",
     "categories": [
-      "RF",
       "HIFU"
     ],
     "segments": [
@@ -58290,13 +59909,11 @@
     "own_product_mentions": [],
     "competitor_company_mentions": [],
     "competitor_product_mentions": [
-      "슈링크",
-      "텐써마"
+      "슈링크"
     ],
     "own_brand_mentions": [],
     "competitor_mentions": [
-      "슈링크",
-      "텐써마"
+      "슈링크"
     ]
   },
   {
@@ -62252,13 +63869,12 @@
   },
   {
     "title": "쓰리에이로직스, 멀츠 APAC에 정품인증 태그 칩·플랫폼 공급",
-    "summary": "이번 계약에 따라 쓰리에이로직스는 멀츠 에스테틱스 APAC의 초음파 리프팅 기기 ‘울쎄라(Ultherapy)’의... 시술 소비자는 전용 앱 설치 없이 스마트폰 태깅만으로 울쎄라 정품 팁(Transducer) 여부를 확인할 수...",
+    "summary": "쓰리에이로직스가 멀츠 에스테틱스 아시아퍼시픽(APAC)과 정품인증 태그 칩 공급 및 구독형(SaaS) 정품인증 플랫폼 서비스 계약을 체결했다고 20일 밝혔다. 이번 계약에 따라 쓰리에이로직스는 멀츠 에스테틱스...",
     "link": "https://www.sentv.co.kr/article/view/sentv202611200078",
     "source": "네이버 뉴스",
     "pub_date": "Fri, 20 Nov 2026 10:22:00 +0900",
-    "matched_keyword": "울쎄라",
+    "matched_keyword": "멀츠",
     "categories": [
-      "HIFU",
       "인허가·규제"
     ],
     "segments": [
@@ -62270,15 +63886,10 @@
     "competitor_company_mentions": [
       "멀츠"
     ],
-    "competitor_product_mentions": [
-      "울쎄라",
-      "Ultherapy"
-    ],
+    "competitor_product_mentions": [],
     "own_brand_mentions": [],
     "competitor_mentions": [
-      "멀츠",
-      "울쎄라",
-      "Ultherapy"
+      "멀츠"
     ]
   },
   {
@@ -62435,13 +64046,12 @@
   },
   {
     "title": "쓰리에이로직스, 글로벌 에스테틱 기업 멀츠와 정품인증 칩·SaaS 플랫폼...",
-    "summary": "이번 협약에 따라 쓰리에이로직스는 멀츠의 대표 초음파 리프팅 기기인 '울쎄라'의 아시아·태평양 지역... 쓰리에이로직스 관계자는 울쎄라를 사용하는 아시아·태평양 지역 의료진과 소비자들에게 최고 수준의...",
+    "summary": "쓰리에이로직스는 멀츠 에스테틱스 아시아퍼시픽과 정품인증 태그 칩 공급 및 구독형 소프트웨어(SaaS) 정품인증 플랫폼 서비스 계약을 체결했다고 20일 밝혔다. 이번 협약에 따라 쓰리에이로직스는 멀츠의 대표 초음파...",
     "link": "https://www.widedaily.com/news/articleView.html?idxno=304203",
     "source": "네이버 뉴스",
     "pub_date": "Fri, 20 Nov 2026 09:18:00 +0900",
-    "matched_keyword": "울쎄라",
+    "matched_keyword": "멀츠",
     "categories": [
-      "HIFU",
       "인허가·규제",
       "글로벌사업"
     ],
@@ -62454,13 +64064,10 @@
     "competitor_company_mentions": [
       "멀츠"
     ],
-    "competitor_product_mentions": [
-      "울쎄라"
-    ],
+    "competitor_product_mentions": [],
     "own_brand_mentions": [],
     "competitor_mentions": [
-      "멀츠",
-      "울쎄라"
+      "멀츠"
     ]
   },
   {
@@ -95823,14 +97430,13 @@
   },
   {
     "title": "주름은 피부과, 턱선은 집에서, 기기는 중고·렌탈로…부쩍 관심 늘어난...",
-    "summary": "이어 슈링크(173만994건), 써마지(169만5603건) 순이었다. 특히 슈링크의 경우 직전 1년간 5위에 그치다 최근 2위로 뛰었다. 볼뉴머는 6위에서 4위로, 온다리프팅은 8위에서 5위로 올라섰다. 써마지는 당초 2위였다 한 계단...",
+    "summary": "볼뉴머는 6위에서 4위로, 온다리프팅은 8위에서 5위로 올라섰다. 써마지는 당초 2위였다 한 계단 내려왔고 인모드는 3위에서 8위로 곤두박질쳤다. 덴서티는 6위에 그쳐 두 계단 내려앉았다. 컨슈머인서치는 \"2위권...",
     "link": "https://www.hankyung.com/article/202611020332g",
     "source": "네이버 뉴스",
     "pub_date": "Tue, 03 Nov 2026 06:02:00 +0900",
-    "matched_keyword": "슈링크",
+    "matched_keyword": "볼뉴머",
     "categories": [
-      "RF",
-      "HIFU"
+      "RF"
     ],
     "segments": [
       "에스테틱"
@@ -95838,17 +97444,20 @@
     "is_overseas": false,
     "own_company_mentions": [],
     "own_product_mentions": [],
-    "competitor_company_mentions": [],
+    "competitor_company_mentions": [
+      "인모드"
+    ],
     "competitor_product_mentions": [
-      "슈링크",
       "볼뉴머",
+      "덴서티",
       "써마지",
       "온다리프팅"
     ],
     "own_brand_mentions": [],
     "competitor_mentions": [
-      "슈링크",
+      "인모드",
       "볼뉴머",
+      "덴서티",
       "써마지",
       "온다리프팅"
     ]
@@ -97033,14 +98642,12 @@
   },
   {
     "title": "피부 탄력부터 피부톤까지…'4파장 포트라 레이저'의 원리와 특징은?",
-    "summary": "슈링크와 같은 고강도 집속초음파(HIFU) 장비는 초음파 에너지를 특정 깊이에 집중시켜 열응고점을 형성하는 원리를 이용한다. 고주파(RF) 장비는 전기에너지를 이용해 피부 조직에 열을 발생시키며, 니들RF는 미세침을...",
+    "summary": "필요한 경우에는 초음파 리프팅, 프락셔널 레이저, 니들RF, 피코 레이저 등 다른 방식의 치료를 별도로 검토할 수 있다. 박범진 원장은 \"최근에는 여러 피부 고민을 한 번에 해결하고 싶어 하는 환자들이 있지만, 모든...",
     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=622307",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 11:52:00 +0900",
-    "matched_keyword": "슈링크",
+    "matched_keyword": "피코 레이저",
     "categories": [
-      "RF",
-      "HIFU",
       "Laser·Pico"
     ],
     "segments": [
@@ -97051,12 +98658,10 @@
     "own_product_mentions": [],
     "competitor_company_mentions": [],
     "competitor_product_mentions": [
-      "슈링크",
       "포트라"
     ],
     "own_brand_mentions": [],
     "competitor_mentions": [
-      "슈링크",
       "포트라"
     ]
   },
@@ -97430,11 +99035,11 @@
   },
   {
     "title": "솔타메디칼코리아, 정은채 모델 발탁… 써마지 FLX 캠페인 진행",
-    "summary": "써마지® FLX의 신규 캠페인을 공개했다. 솔타메디칼코리아는 배우 정은채를 새로운 브랜드 모델로 선정하고, 3040 여성 소비자를 대상으로 하반기 마케팅 활동을 진행한다고 밝혔다. 이번 캠페인은 ‘나를 위해, 써마지...",
+    "summary": "▲ 솔타메디칼코리아 제공 이러한 흐름에 맞춰 피부미용 의료기기 전문 기업 솔타메디칼코리아 유한회사(이하 솔타메디칼코리아)가 2일 배우 정은채와 함께 써마지® FLX의 신규 캠페인을 공개했다. 솔타메디칼코리아는...",
     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588325118888",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 10:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97461,11 +99066,11 @@
   },
   {
     "title": "솔타메디칼코리아, 배우 정은채와 함께 '나를 위해, 써마지 FLX' 신규 캠...",
-    "summary": "함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우 정은채를 새로운 모델로 발탁하고... 이번 하반기 캠페인은 '나를 위해, 써마지 FLX'라는 신규 슬로건을 바탕으로 자신을 위한 피부 관리의 가치와...",
+    "summary": "이러한 흐름에 맞춰 피부미용 의료기기 전문 기업 '솔타메디칼코리아 유한회사(대표이사 한상진, 이하 '솔타메디칼코리아')'가 배우 정은채와 함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우...",
     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=35768",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 10:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97492,11 +99097,11 @@
   },
   {
     "title": "솔타메디칼코리아, 배우 정은채와 함께 '나를 위해, 써마지 FLX' 신규 캠...",
-    "summary": "함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우 정은채를 새로운 모델로 발탁하고... 이번 하반기 캠페인은 '나를 위해, 써마지 FLX'라는 신규 슬로건을 바탕으로 자신을 위한 피부 관리의 가치와...",
+    "summary": "이러한 흐름에 맞춰 피부미용 의료기기 전문 기업 '솔타메디칼코리아 유한회사(대표이사 한상진, 이하 '솔타메디칼코리아')'가 배우 정은채와 함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우...",
     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=396633",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 10:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97523,11 +99128,11 @@
   },
   {
     "title": "솔타메디칼코리아, '나를 위해, 써마지 FLX' 캠페인 공개…정은채 모델...",
-    "summary": "발탁하고 '써마지 FLX' 신규 캠페인을 공개했다. 30~40대 여성 소비자를 주요 대상으로 피부 관리와 콜라겐에 관한 정보를 전달하는 마케팅 활동에 나섰다. 솔타메디칼코리아는 '나를 위해, 써마지 FLX'를 슬로건으로 내건...",
+    "summary": "| 내외경제TV=주현웅 기자 | 피부미용 의료기기 기업 솔타메디칼코리아가 배우 정은채를 새 광고 모델로 발탁하고 '써마지 FLX' 신규 캠페인을 공개했다. 30~40대 여성 소비자를 주요 대상으로 피부 관리와 콜라겐에 관한...",
     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4026800",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 10:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97554,11 +99159,11 @@
   },
   {
     "title": "솔타메디칼코리아, 배우 정은채와 함께 '나를 위해, 써마지 FLX' 신규 캠...",
-    "summary": "함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우 정은채를 새로운 모델로 발탁하고... 이번 하반기 캠페인은 '나를 위해, 써마지 FLX'라는 신규 슬로건을 바탕으로 자신을 위한 피부 관리의 가치와...",
+    "summary": "이러한 흐름에 맞춰 피부미용 의료기기 전문 기업 '솔타메디칼코리아 유한회사(대표이사 한상진, 이하 '솔타메디칼코리아')'가 배우 정은채<사진>와 함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는...",
     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=143779",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 10:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97615,11 +99220,11 @@
   },
   {
     "title": "솔타메디칼코리아, 배우 정은채와 '나를 위해, 써마지 FLX' 신규 캠페인...",
-    "summary": "회사는 피부 관리의 선제적 관리에 대한 관심을 높이는 동시에, 써마지 FLX의 고주파 기술과 브랜드 전문성을 강조한다. 피부미용 의료기기 전문 기업 '솔타메디칼코리아 유한회사'가 배우 정은채와 함께 써마지 FLX의...",
+    "summary": "사진=솔타메디칼코리아 솔타메디칼코리아가 자기 관리에 많은 관심을 기울이는 3040 여성 소비자들에게 피부 콜라겐의 중요성을 알리고, 자신을 위한 꾸준한 피부 관리 가치를 전달하는 캠페인을 펼친다. 회사는 피부...",
     "link": "https://www.businessplus.kr/news/articleView.html?idxno=119024",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 10:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF"
     ],
@@ -97645,11 +99250,11 @@
   },
   {
     "title": "솔타메디칼코리아, 배우 정은채와 함께 '나를 위해, 써마지 FLX' 신규 캠...",
-    "summary": "함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우 정은채를 새로운 모델로 발탁하고... 이번 하반기 캠페인은 '나를 위해, 써마지 FLX'라는 신규 슬로건을 바탕으로 자신을 위한 피부 관리의 가치와...",
+    "summary": "이러한 흐름에 맞춰 피부미용 의료기기 전문 기업 '솔타메디칼코리아 유한회사(대표이사 한상진, 이하 '솔타메디칼코리아')'가 배우 정은채와 함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우...",
     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=55870",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 09:58:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97675,58 +99280,12 @@
     ]
   },
   {
-    "title": "【京都初上陸】医療機器メーカー発の美顔器体験POP UPを京都高島屋〈ベルサンパティック〉にて11月4日より開催",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpVGs4SXZFaUV0ckl0bDVFN3RkY2pVWnlzMlhOOGU3SzJwazdSbzQ5T21ONVpiamM0OTF5UFZQcFJiRWZvdFk3SWlaT0s1ZnBUSXF0Wg?oc=5",
-    "source": "ニコニコニュース",
-    "pub_date": "Mon, 02 Nov 2026 00:54:19 GMT",
-    "matched_keyword": "해외: 일본",
-    "is_overseas": true,
-    "country": "일본",
-    "local_lang": true,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
-    "categories": [
-      "기타"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": []
-  },
-  {
-    "title": "【京都初上陸】医療機器メーカー発の美顔器体験POP UPを京都高島屋〈ベルサンパティック〉にて11月4日より開催",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YYkZKejdLaTJTMDRKTEp2Zl9qTnNDZ3U3MGE5OVBQVkdDbDhSS0M4dzJQbjF3WGZZTjN6R0xwREZsOXhsaWpoUlMzOGtYU3R0al85UXA2ZGpxT3dFWVhwdA?oc=5",
-    "source": "Infoseek",
-    "pub_date": "Mon, 02 Nov 2026 00:45:00 GMT",
-    "matched_keyword": "해외: 일본",
-    "is_overseas": true,
-    "country": "일본",
-    "local_lang": true,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
-    "categories": [
-      "기타"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": []
-  },
-  {
     "title": "솔타메디칼코리아, 정은채 모델 발탁…써마지 FLX 캠페인 공개",
-    "summary": "이번 캠페인은 '나를 위해, 써마지 FLX'를 슬로건으로 자신을 위한 피부 관리의 가치와 콜라겐의 중요성을... 브랜드 측은 \"이번 캠페인은 자신을 위한 피부 관리의 가치를 강조하고 피부 콜라겐의 중요성과 '써마지'의...",
+    "summary": "솔타메디칼코리아는 최근 배우 정은채를 새로운 브랜드 모델로 선정하고 3040 여성 소비자를 대상으로 하반기 마케팅 활동을 확대한다고 밝혔다. 사진=솔타메디칼코리아  솔타메디칼코리아는 최근 배우 정은채를...",
     "link": "http://www.bizwnews.com/news/articleView.html?idxno=150476",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 09:42:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97782,7 +99341,7 @@
     "link": "https://www.donga.com/news/Economy/article/all/20261030/134938232/1",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 09:01:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97809,11 +99368,11 @@
   },
   {
     "title": "솔타메디칼코리아, 배우 정은채와 함께 '나를 위해, 써마지 FLX' 신규 캠...",
-    "summary": "함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우 정은채를 새로운 모델로 발탁하고... 이번 하반기 캠페인은 '나를 위해, 써마지 FLX'라는 신규 슬로건을 바탕으로 자신을 위한 피부 관리의 가치와...",
+    "summary": "피부미용 의료기기 전문 기업 '솔타메디칼코리아 유한회사(대표이사 한상진, 이하 '솔타메디칼코리아')'가 배우 정은채와 함께 써마지® FLX의 신규 캠페인을 론칭했다. 솔타메디칼코리아는 배우 정은채를 새로운 모델로...",
     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=248788",
     "source": "네이버 뉴스",
     "pub_date": "Mon, 02 Nov 2026 09:00:00 +0900",
-    "matched_keyword": "써마지",
+    "matched_keyword": "솔타메디칼",
     "categories": [
       "RF",
       "신제품·출시"
@@ -97837,30 +99396,6 @@
       "써마지",
       "써마지 FLX"
     ]
-  },
-  {
-    "title": "Enrichment Skin Solutions Showcases PRF Treatments at Brooklyn Park Wellness Fair",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkNsdTZTT0xqUzZodkE1d19tNDVORFhZdGdvODVEVGV4NDAzUUt2V05VY1JvUUd2LS1ud3M4M0V3ZHRwdEJZOXNacmVaMFh6Q2R6OHJWbTFpcWNnSzBmQ3A2SF9wMnpQeTBsX2N3Tk56cTREbmR4NC1acHpZbUREV2FhYkI1MTRBX3FCT1hDakFwNTVrSFY5RWp5VjVYYy1WejlnS3A4cE9GVzYzeDdoTW9fQUpUY1dxZW5XWUMyU3dvYlEzZE01R0hVXzA?oc=5",
-    "source": "Treasure Coast News",
-    "pub_date": "Sun, 01 Nov 2026 23:39:32 GMT",
-    "matched_keyword": "해외: 업계 동향",
-    "is_overseas": true,
-    "country": "글로벌",
-    "local_lang": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
-    "categories": [
-      "기타"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [],
-    "ai_ok": true
   },
   {
     "title": "[모닝 리포트] \"에이피알, 환율 부담에도 매출 최대…성장세 지속\"",
@@ -97963,29 +99498,6 @@
     "competitor_mentions": [
       "멀츠"
     ]
-  },
-  {
-    "title": "Alanyalı doktordan kritik uyarı: Merdiven altı güzellik uygulamalarına dikkat!",
-    "summary": "",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR1pkc0xCd0NuM0lFM1NGS0JVMFdNSTdMM0p2THo2WWxCWWtUdVMzaVhhTWpJRC1OSGJhVldIVzU4RUtHM2lxcVhJZWVxUG0tMDFCWVRySnFCWDFvYjVVMXNfclcxWnRDTGZ4SVFPU2FPc3RPY084aENUWFZTMlVqYU95MlhETTQySWFDeF85SFR5MmNwelpxMUl3ZXlkX1ZxaEhpNzRB?oc=5",
-    "source": "Yeni Alanya",
-    "pub_date": "Sun, 01 Nov 2026 22:40:00 GMT",
-    "matched_keyword": "해외: 튀르키예",
-    "is_overseas": true,
-    "country": "튀르키예",
-    "local_lang": true,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
-    "categories": [
-      "기타"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": []
   },
   {
     "title": "LG 프라엘, 피부과 전문의 참여 '피부과학 자문단' 발족…홈 뷰티 기술...",
@@ -156200,336 +157712,5 @@
     "competitor_mentions": [
       "멀츠"
     ]
-  },
-  {
-    "title": "픽셀랩성형외과 송종근 원장, 루메니스 'EyeLift Symposium' 연자 초청…...",
-    "summary": "이번 심포지엄은 루메니스코리아(대표 나지흐사브)가 눈가(Periorbital Area) 치료를 단일 주제로... 한편 루메니스는 1966년 이스라엘에서 설립된 글로벌 에너지 기반 의료기기 기업으로, 세계 최초로 CO₂...",
-    "link": "http://www.hemophilia.co.kr/news/articleView.html?idxno=43887",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 11:36:00 +0900",
-    "matched_keyword": "루메니스",
-    "categories": [
-      "학회·임상",
-      "글로벌사업"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "루메니스"
-    ],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "루메니스"
-    ]
-  },
-  {
-    "title": "삼정KPMG “뷰티 디바이스, AI·데이터 결합한 개인 맞춤형 헬스케어로...",
-    "summary": "클래시스는 병원용 HIFU 기술을 가정용으로 소형화했으며, 하이로닉은 HIFU·RF 기반 홈 뷰티 제품군을 전개하고 있다. 파마리서치는 리쥬란 브랜드의 신뢰도와 피부 재생 관련 기술을 바탕으로 화장품과 디바이스를...",
-    "link": "http://www.joseilbo.com/news/news_read.php?uid=574044&class=10&grp=",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 11:14:00 +0900",
-    "matched_keyword": "하이로닉",
-    "categories": [
-      "HIFU"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "클래시스",
-      "하이로닉"
-    ],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "클래시스",
-      "하이로닉"
-    ]
-  },
-  {
-    "title": "레이저리프팅, 같은 시술인데 왜 결과가 다를까?",
-    "summary": "울쎄라피프라임은 실시간 영상으로 근막층을 정확히 타깃팅해 강력한 타이트닝 효과를 내고, 세르프는 두 종류의 고주파를 교차 조사해 피부 깊은 층까지 고루 탄력을 강화한다. 온다리프팅은 극초단파를 이용해 콜라겐...",
-    "link": "http://www.medisobizanews.com/news/articleView.html?idxno=141309",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 11:10:00 +0900",
-    "matched_keyword": "세르프",
-    "categories": [
-      "RF",
-      "HIFU",
-      "Laser·Pico"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [
-      "세르프",
-      "울쎄라",
-      "온다리프팅"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "세르프",
-      "울쎄라",
-      "온다리프팅"
-    ],
-    "segments": [
-      "에스테틱"
-    ]
-  },
-  {
-    "title": "삼정KPMG “뷰티 디바이스, AI·데이터 결합한 개인 맞춤형 헬스케어로...",
-    "summary": "클래시스, 하이로닉, 파마리서치 등 병원 중심의 B2B(기업 간 거래) 사업에 주력해 온 미용 의료기기와 제약 기업들은 풍부한 임상 경험과 원천 기술을 토대로 B2C(기업·소비자 간 거래) 홈케어 시장까지 영역을...",
-    "link": "https://biz.heraldcorp.com/article/10845151?ref=naver",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 11:02:00 +0900",
-    "matched_keyword": "하이로닉",
-    "categories": [
-      "시장동향",
-      "학회·임상"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "클래시스",
-      "하이로닉"
-    ],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "클래시스",
-      "하이로닉"
-    ]
-  },
-  {
-    "title": "휴가 후 흐려진 턱선 자외선에 지친 피부, 탄력 관리 시점은?",
-    "summary": "덴서티 하이 리프팅은 모노폴라와 바이폴라 방식의 고주파 에너지를 활용해 피부의 깊은 층과 얕은 층에 열... 이어 \"탄력 저하가 확인된다면 덴서티 하이 리프팅과 함께 진정보습케어를 병행하는 등 피부 컨디션에 맞춰...",
-    "link": "http://www.bokuennews.com/news/article.html?no=282736",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 10:52:00 +0900",
-    "matched_keyword": "덴서티",
-    "categories": [
-      "RF"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [
-      "덴서티"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "덴서티"
-    ],
-    "segments": [
-      "에스테틱"
-    ]
-  },
-  {
-    "title": "삼정KPMG “뷰티 디바이스, AI·피부 데이터로 승부”",
-    "summary": "클래시스는 병원용 HIFU 기술을 가정용으로 소형화했고 하이로닉은 HIFU·RF 기반 홈 뷰티 제품을 선보였다. 파마리서치는 리쥬란 브랜드와 피부 재생 기술을 화장품·디바이스에 접목하고 있다. 적용 부위도 얼굴에서...",
-    "link": "http://www.metroseoul.co.kr/article/20260819500070",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 10:04:00 +0900",
-    "matched_keyword": "하이로닉",
-    "categories": [
-      "HIFU",
-      "신제품·출시"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "클래시스",
-      "하이로닉"
-    ],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "클래시스",
-      "하이로닉"
-    ]
-  },
-  {
-    "title": "오드의원, 세르프 실적 기준 전국 TOP10 선정 밝혀",
-    "summary": "병원 측에 따르면 이번 선정은 세르프 제조사 사이노슈어 루트로닉이 전국 의료기관의 2025년도 세르프 시술 데이터를 집계해 진행된 것으로 알려졌다. 최근 관계자가 오드의원을 방문해 공식 인증패를 전달했다고 한다....",
-    "link": "https://www.ikunkang.com/news/articleView.html?idxno=51365",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 10:00:00 +0900",
-    "matched_keyword": "루트로닉",
-    "categories": [
-      "RF",
-      "인허가·규제"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "루트로닉",
-      "사이노슈어 루트로닉",
-      "사이노슈어"
-    ],
-    "competitor_product_mentions": [
-      "세르프"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "루트로닉",
-      "사이노슈어 루트로닉",
-      "사이노슈어",
-      "세르프"
-    ]
-  },
-  {
-    "title": "얼굴선이 예전 같지 않다면… ‘슈링크’ 리프팅 전 고려할 부분",
-    "summary": "슈링크(SHURINK)는 고강도 집속 초음파(HIFU) 에너지를 활용하는 리프팅 장비로, 피부의 깊이에 따라 에너지를... 비티큐의원 이승민 원장은 \"슈링크 리프팅을 고려할 때는 장비 자체만 비교하기보다 현재 얼굴선이 변화한...",
-    "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583803413427",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 09:00:00 +0900",
-    "matched_keyword": "슈링크",
-    "categories": [
-      "HIFU"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [
-      "슈링크",
-      "Shurink"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "슈링크",
-      "Shurink"
-    ]
-  },
-  {
-    "title": "제이티성형외과 신사, 초음파ㆍ고주파 시너지 '브이로 리프팅' 도입… ...",
-    "summary": "제이티성형외과(대표원장 김진성)가 하이로닉(HIRONIC)의 브이로 리프팅(V-RO Lifting)을 도입하고, 개인별 피부 상태와 고민에 맞춘 복합 에너지 기반 리프팅 진료를 강화한다고 밝혔다. 최근 리프팅 시장은 단순히 늘어진...",
-    "link": "http://www.medisobizanews.com/news/articleView.html?idxno=141273",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 09:00:00 +0900",
-    "matched_keyword": "하이로닉",
-    "categories": [
-      "RF",
-      "시장동향"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "하이로닉",
-      "Hironic"
-    ],
-    "competitor_product_mentions": [
-      "브이로 리프팅",
-      "V-RO"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "하이로닉",
-      "Hironic",
-      "브이로 리프팅",
-      "V-RO"
-    ]
-  },
-  {
-    "title": "피부 리프팅 시술, '정품 확인' 필수… 효과·안전성 좌우한다",
-    "summary": "해당 프로그램은 기존 울쎄라 장비에도 적용된다. 최근 이러한 정품 인증 과정의 디지털화는 지속가능성 측면에서도 의미가 있다는 평가가 나온다. 종이 스티커나 인증서 등 기존에 사용되던 인쇄물을 디지털 인증으로...",
-    "link": "https://health.chosun.com/site/data/html_dir/2026/08/18/2026081802184.html",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 08:32:00 +0900",
-    "matched_keyword": "울쎄라",
-    "categories": [
-      "HIFU",
-      "인허가·규제"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [
-      "울쎄라"
-    ],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "울쎄라"
-    ]
-  },
-  {
-    "title": "[박정식의 국내 주식시황] 미 30년물 금리 19년 만에 최고…삼성전자·S...",
-    "summary": "18일 장 마감 후 대체거래소(NXT) 애프터마켓에서는 왕이 중국 외교부장의 방한 예정 소식에 위메이드맥스 등 게임주와 잇츠한불, 네오팜, 실리콘투, 아스테라시스 등 화장품·미용기기 관련주가 상승했다. 유니셈 등...",
-    "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=271963",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 08:28:00 +0900",
-    "matched_keyword": "아스테라시스",
-    "categories": [
-      "기타"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [
-      "아스테라시스"
-    ],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": [
-      "아스테라시스"
-    ]
-  },
-  {
-    "title": "성남시 KHF 2026 공동관 운영…의료기기 기업 시장 진출 지원",
-    "summary": "리브스메드는 다관절 복강경 수술기구를, 아주메디칼은 정형외과 수술용 의료기기를 각각 소개한다. 의료기관의 디지털 전환과 관련된 기술도 전시장에 나온다. 와이즈에이아이는 병의원용 인공지능 소프트웨어를...",
-    "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1098887",
-    "source": "네이버 뉴스",
-    "pub_date": "Wed, 19 Aug 2026 07:42:00 +0900",
-    "matched_keyword": "수술용 의료기기",
-    "categories": [
-      "Surgical",
-      "시장동향"
-    ],
-    "segments": [
-      "에스테틱"
-    ],
-    "is_overseas": false,
-    "own_company_mentions": [],
-    "own_product_mentions": [],
-    "competitor_company_mentions": [],
-    "competitor_product_mentions": [],
-    "own_brand_mentions": [],
-    "competitor_mentions": []
   }
 ]
