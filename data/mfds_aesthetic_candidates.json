@@ -11992,28 +11992,6 @@
       }
     },
     {
-      "category": "RF",
-      "query_product": "범용전기수술기",
-      "permit_date": "20150904",
-      "permit_no": "",
-      "product": "범용전기수술기",
-      "company": "한국스트라이커(주)",
-      "raw": {
-        "ENTRPS": "한국스트라이커(주)",
-        "PRDUCT": "범용전기수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 15-1483 호",
-        "PRMISN_DT": "20150904",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2015006612",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "STRYKER ENDOSCOPY",
-        "CHG_DT": "2021-02-18"
-      }
-    },
-    {
       "category": "LASER",
       "query_product": "레이저수술기",
       "permit_date": "20150904",
@@ -13660,7 +13638,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2023-09-22"
+        "CHG_DT": "2026-12-16"
       }
     },
     {
@@ -15179,28 +15157,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2014-03-19"
-      }
-    },
-    {
-      "category": "RF",
-      "query_product": "범용전기수술기",
-      "permit_date": "20140303",
-      "permit_no": "",
-      "product": "범용전기수술기",
-      "company": "메디우스아이앤티",
-      "raw": {
-        "ENTRPS": "메디우스아이앤티",
-        "PRDUCT": "범용전기수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 14-1119 호",
-        "PRMISN_DT": "20140303",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2014002958",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "EndyMed Medical Ltd.",
-        "MANUF_NM": "I.Sherman Electronic Packaging Ltd.",
-        "CHG_DT": "2026-11-03"
       }
     },
     {
@@ -19842,7 +19798,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "원텍(주)",
         "MANUF_NM": "",
-        "CHG_DT": "2018-04-20"
+        "CHG_DT": "2026-12-16"
       }
     },
     {
@@ -20018,7 +19974,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "원텍(주)",
         "MANUF_NM": "",
-        "CHG_DT": "2023-04-05"
+        "CHG_DT": "2026-12-16"
       }
     },
     {
@@ -20810,7 +20766,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2023-06-29"
+        "CHG_DT": "2026-12-16"
       }
     },
     {
@@ -20987,28 +20943,6 @@
         "MNFT_CLNT_NM": "PromoItalia Group S.p.A",
         "MANUF_NM": "",
         "CHG_DT": "2012-03-28"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "탄산가스레이저수술기",
-      "permit_date": "20101112",
-      "permit_no": "",
-      "product": "탄산가스레이저수술기",
-      "company": "루메니스비코리아 유한회사",
-      "raw": {
-        "ENTRPS": "루메니스비코리아 유한회사",
-        "PRDUCT": "탄산가스레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 10-1225 호",
-        "PRMISN_DT": "20101112",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2010006388",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "Lumenis Be Ltd.",
-        "MANUF_NM": "Tamuz F.T.K. Solutions Ltd.",
-        "CHG_DT": "2023-11-29"
       }
     },
     {
