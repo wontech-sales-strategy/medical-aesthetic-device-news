@@ -1,42 +1,8 @@
 {
-  "updated_at": "2026-12-18 10:52",
+  "updated_at": "2026-12-21 07:44",
   "source": "기업마당 지원사업 공고 (중소벤처기업부, 공공데이터포털 오픈API)",
   "note": "의료기기·미용·헬스케어 관련 또는 의료기기 관련 기관의 수출·해외진출 사업 · 신청기간 지난 공고 제외 · 지원대상은 공고 원문 확인",
   "items": [
-    {
-      "id": "PBLN_000000000128299",
-      "title": "2027년 제31회 중국 상하이 미용 전시회(CBE)(The 31th China Beauty Expo - Shanghai 2027) 한국관 참가기업 모집 공고",
-      "org": "산업통상부",
-      "exec": "대한무역투자진흥공사",
-      "period": "2026-12-07 ~ 2026-12-18",
-      "start": "2026-12-07",
-      "end": "2026-12-18",
-      "target": "중소기업",
-      "category": "수출",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128299",
-      "posted": "2026-12-08",
-      "export": true,
-      "kotra": true,
-      "med_org": false,
-      "elig": "대상 확인"
-    },
-    {
-      "id": "PBLN_000000000128232",
-      "title": "2027년 글로벌 의료기기 수출상담회 (Global Medical Equipment Plaza, GMEP 2027) 참가기업 모집 공고",
-      "org": "산업통상부",
-      "exec": "대한무역투자진흥공사",
-      "period": "2026-12-01 ~ 2026-12-18",
-      "start": "2026-12-01",
-      "end": "2026-12-18",
-      "target": "중소기업",
-      "category": "수출",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128232",
-      "posted": "2026-12-02",
-      "export": true,
-      "kotra": true,
-      "med_org": false,
-      "elig": "대상 확인"
-    },
     {
       "id": "PBLN_000000000128339",
       "title": "2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관 참가기업 모집 공고",
