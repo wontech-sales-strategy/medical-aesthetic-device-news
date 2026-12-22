@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-22 07:49",
+  "updated_at": "2026-12-23 07:51",
   "source": "KOTRA 해외시장뉴스 (공공데이터포털 오픈API)",
   "note": "의료바이오·생활소비재 분야 중 미용의료기기·피부·에스테틱·수술용 레이저 관련 글 · 본문은 KOTRA 원문 링크에서 확인",
   "items": [
+    {
+      "id": "245593",
+      "title": "러시아 의료기기 시장의 새로운 경쟁 구도, Russian Health Care Week 2026 참관기",
+      "country": "러시아연방",
+      "region": "유럽",
+      "office": "모스크바무역관",
+      "date": "2026-12-22",
+      "type": "현장·인터뷰",
+      "industry": "전자/전기,의료바이오,IT,관광/교육/서비스,산업일반",
+      "industry_cd": "I001202,I001206,I001205,I001210,I001307",
+      "keywords": [
+        "러시아",
+        "의료",
+        "의료기기",
+        "헬스케어"
+      ],
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245593",
+      "license": "4유형",
+      "found": "2026-12-23"
+    },
     {
       "id": "245538",
       "title": "미국 시카고 방사선 의료기기 전시회 RSNA 2026에서 살펴본 의료영상 기술의 미래",
@@ -45,7 +65,7 @@
       ],
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245597",
       "license": "4유형",
-      "found": "2026-12-22"
+      "found": "2026-12-23"
     },
     {
       "id": "245528",
@@ -85,7 +105,7 @@
       ],
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245515",
       "license": "4유형",
-      "found": "2026-12-22"
+      "found": "2026-12-23"
     },
     {
       "id": "245492",

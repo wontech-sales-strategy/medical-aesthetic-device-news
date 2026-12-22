@@ -2,79 +2,79 @@
   "전체": [
     {
       "year": 2021,
-      "count": 5434
+      "count": 5440
     },
     {
       "year": 2022,
-      "count": 3842
+      "count": 3848
     },
     {
       "year": 2023,
-      "count": 2884
+      "count": 2887
     },
     {
       "year": 2024,
-      "count": 1786
+      "count": 1792
     },
     {
       "year": 2025,
-      "count": 1028
+      "count": 1031
     },
     {
       "year": 2026,
-      "count": 313
+      "count": 317
     }
   ],
   "에스테틱": [
     {
       "year": 2021,
-      "count": 955
+      "count": 961
     },
     {
       "year": 2022,
-      "count": 684
+      "count": 689
     },
     {
       "year": 2023,
-      "count": 551
+      "count": 552
     },
     {
       "year": 2024,
-      "count": 313
+      "count": 318
     },
     {
       "year": 2025,
-      "count": 279
+      "count": 281
     },
     {
       "year": 2026,
-      "count": 95
+      "count": 96
     }
   ],
   "써지컬": [
     {
       "year": 2021,
-      "count": 4815
+      "count": 4817
     },
     {
       "year": 2022,
-      "count": 3411
+      "count": 3414
     },
     {
       "year": 2023,
-      "count": 2531
+      "count": 2533
     },
     {
       "year": 2024,
-      "count": 1582
+      "count": 1584
     },
     {
       "year": 2025,
-      "count": 846
+      "count": 847
     },
     {
       "year": 2026,
-      "count": 243
+      "count": 246
     }
   ]
 }
