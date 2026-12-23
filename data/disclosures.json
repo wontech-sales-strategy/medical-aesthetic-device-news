@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 11:59",
+  "updated": "2026-12-24 07:40",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -813,45 +813,6 @@
       "filer": "클래시스",
       "rcept_no": "20260715000529",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260715000529",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "최대주주변경을수반하는주식담보제공계약체결",
-      "type": "지배구조",
-      "important": true,
-      "date": "20260626",
-      "filer": "클래시스",
-      "rcept_no": "20260626900920",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626900920",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "최대주주변경을수반하는주식담보제공계약체결",
-      "type": "지배구조",
-      "important": true,
-      "date": "20260626",
-      "filer": "클래시스",
-      "rcept_no": "20260626900913",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626900913",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "최대주주변경을수반하는주식담보제공계약체결",
-      "type": "지배구조",
-      "important": true,
-      "date": "20260626",
-      "filer": "클래시스",
-      "rcept_no": "20260626900906",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626900906",
       "is_new": false,
       "found": "2026-11-11"
     }
