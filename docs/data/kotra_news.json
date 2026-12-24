@@ -1,8 +1,29 @@
 {
-  "updated_at": "2026-12-24 12:06",
+  "updated_at": "2026-12-25 07:43",
   "source": "KOTRA 해외시장뉴스 (공공데이터포털 오픈API)",
   "note": "의료바이오·생활소비재 분야 중 미용의료기기·피부·에스테틱·수술용 레이저 관련 글 · 본문은 KOTRA 원문 링크에서 확인",
   "items": [
+    {
+      "id": "245612",
+      "title": "한국 의료기기 찾는 탄자니아: 「한-탄자니아 헬스케어 이노베이션」 참관기",
+      "country": "탄자니아",
+      "region": "아프리카",
+      "office": "다레살람무역관",
+      "date": "2026-12-24",
+      "type": "현장·인터뷰",
+      "industry": "의료바이오",
+      "industry_cd": "I001206",
+      "keywords": [
+        "탄자니아 의료기기",
+        "한-탄자니아 헬스케어 이노베이션",
+        "산모·신생아 의료장비",
+        "현장진단(POCT)",
+        "디지털헬스"
+      ],
+      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245612",
+      "license": "4유형",
+      "found": "2026-12-25"
+    },
     {
       "id": "245593",
       "title": "러시아 의료기기 시장의 새로운 경쟁 구도, Russian Health Care Week 2026 참관기",
@@ -65,7 +86,7 @@
       ],
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245597",
       "license": "4유형",
-      "found": "2026-12-24"
+      "found": "2026-12-25"
     },
     {
       "id": "245528",
@@ -105,7 +126,7 @@
       ],
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245515",
       "license": "4유형",
-      "found": "2026-12-24"
+      "found": "2026-12-25"
     },
     {
       "id": "245492",
