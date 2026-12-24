@@ -1586,28 +1586,6 @@
       }
     },
     {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20220831",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 22-587 호",
-        "PRMISN_DT": "20220831",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022004446",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-05-26"
-      }
-    },
-    {
       "category": "RF",
       "query_product": "범용전기수술기",
       "permit_date": "20220810",
@@ -2198,7 +2176,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "Quanta System S.p.A.",
-        "CHG_DT": "2025-12-08"
+        "CHG_DT": "2026-12-22"
       }
     },
     {
@@ -2286,7 +2264,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "HLS Hypertech Laser Systems GmbH",
-        "CHG_DT": "2026-11-19"
+        "CHG_DT": "2026-12-22"
       }
     },
     {
@@ -2972,28 +2950,6 @@
       }
     },
     {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20210223",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 21-142 호",
-        "PRMISN_DT": "20210223",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2021000919",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2021-12-30"
-      }
-    },
-    {
       "category": "RF",
       "query_product": "범용전기수술기",
       "permit_date": "20210216",
@@ -3079,28 +3035,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2026-05-18"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20201218",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 20-1110 호",
-        "PRMISN_DT": "20201218",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2020007918",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2025-02-12"
       }
     },
     {
@@ -14848,7 +14782,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "Carl Zeiss Meditec AG",
         "MANUF_NM": "Carl Zeiss Meditec AG",
-        "CHG_DT": "2021-09-27"
+        "CHG_DT": "2026-12-22"
       }
     },
     {
