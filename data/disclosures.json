@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 07:43",
+  "updated": "2026-12-25 11:52",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -20,7 +20,7 @@
       "filer": "라메디텍",
       "rcept_no": "20261224000563",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000563",
-      "is_new": true,
+      "is_new": false,
       "found": "2026-12-25"
     },
     {

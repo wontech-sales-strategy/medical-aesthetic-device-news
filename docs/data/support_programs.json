@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:43",
+  "updated_at": "2026-12-25 11:52",
   "source": "기업마당 지원사업 공고 (중소벤처기업부, 공공데이터포털 오픈API)",
   "note": "의료기기·미용·헬스케어 관련 또는 의료기기 관련 기관의 수출·해외진출 사업 · 신청기간 지난 공고 제외 · 지원대상은 공고 원문 확인",
   "items": [
@@ -202,6 +202,23 @@
       "category": "기술",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122268",
       "posted": "2026-05-21",
+      "export": true,
+      "kotra": false,
+      "med_org": false,
+      "elig": "중견 가능"
+    },
+    {
+      "id": "PBLN_000000000119124",
+      "title": "2026년 의료기기 분야 기술지도 지원사업 공고(메카노바이오활성소재 혁신의료기기 실증 기반구축)",
+      "org": "전북특별자치도",
+      "exec": "전북대학교산학협력단",
+      "period": "예산 소진시까지",
+      "start": "",
+      "end": "",
+      "target": "중소기업",
+      "category": "기술",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119124",
+      "posted": "2026-03-05",
       "export": true,
       "kotra": false,
       "med_org": false,
