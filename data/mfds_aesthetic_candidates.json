@@ -2114,28 +2114,6 @@
       }
     },
     {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20220217",
-      "permit_no": "",
-      "product": "반도체레이저수술기",
-      "company": "한국싱클레어 유한회사",
-      "raw": {
-        "ENTRPS": "한국싱클레어 유한회사",
-        "PRDUCT": "반도체레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 22-31 호",
-        "PRMISN_DT": "20220217",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000746",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "High Technology Products, S.L.U",
-        "MANUF_NM": "Cocoon Medical International, Ltd.",
-        "CHG_DT": "2026-12-18"
-      }
-    },
-    {
       "category": "RF",
       "query_product": "범용전기수술기",
       "permit_date": "20220215",
@@ -2155,28 +2133,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2026-06-24"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "엔디야그레이저수술기",
-      "permit_date": "20220215",
-      "permit_no": "",
-      "product": "엔디야그레이저수술기",
-      "company": "(주)에코라",
-      "raw": {
-        "ENTRPS": "(주)에코라",
-        "PRDUCT": "엔디야그레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 22-27 호",
-        "PRMISN_DT": "20220215",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000734",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "Quanta System S.p.A.",
-        "CHG_DT": "2026-12-22"
       }
     },
     {
@@ -2243,28 +2199,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2024-04-09"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "엔디야그레이저수술기",
-      "permit_date": "20220118",
-      "permit_no": "",
-      "product": "엔디야그레이저수술기",
-      "company": "(주)스타로닉",
-      "raw": {
-        "ENTRPS": "(주)스타로닉",
-        "PRDUCT": "엔디야그레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 22-12 호",
-        "PRMISN_DT": "20220118",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000287",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "HLS Hypertech Laser Systems GmbH",
-        "CHG_DT": "2026-12-22"
       }
     },
     {
@@ -10368,50 +10302,6 @@
       "query_product": "레이저수술기",
       "permit_date": "20160603",
       "permit_no": "",
-      "product": "기타레이저수술기",
-      "company": "에이엘티",
-      "raw": {
-        "ENTRPS": "에이엘티",
-        "PRDUCT": "기타레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 16-301 호",
-        "PRMISN_DT": "20160603",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2016002948",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "Asclepion Laser Technologies GmbH",
-        "CHG_DT": "2019-06-12"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20160603",
-      "permit_no": "",
-      "product": "루비레이저수술기",
-      "company": "에이엘티",
-      "raw": {
-        "ENTRPS": "에이엘티",
-        "PRDUCT": "루비레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 16-302 호",
-        "PRMISN_DT": "20160603",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2016002949",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "Asclepion Laser Technologies GmbH",
-        "CHG_DT": "2019-06-12"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20160603",
-      "permit_no": "",
       "product": "홀뮴야그레이저수술기",
       "company": "(주)세원메디텍",
       "raw": {
@@ -14695,28 +14585,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "Asclepion Laser Technologies GmbH",
         "CHG_DT": "2021-10-18"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20140512",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)제이시스메디칼",
-      "raw": {
-        "ENTRPS": "(주)제이시스메디칼",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 14-1012 호",
-        "PRMISN_DT": "20140512",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2014005409",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2025-08-08"
       }
     },
     {
@@ -19715,50 +19583,6 @@
     },
     {
       "category": "LASER",
-      "query_product": "엔디야그레이저수술기",
-      "permit_date": "20110915",
-      "permit_no": "",
-      "product": "엔디야그레이저수술기",
-      "company": "원텍(주)",
-      "raw": {
-        "ENTRPS": "원텍(주)",
-        "PRDUCT": "엔디야그레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-1003 호",
-        "PRMISN_DT": "20110915",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011004565",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "원텍(주)",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-12-16"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20110829",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-946 호",
-        "PRMISN_DT": "20110829",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011004326",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-12-15"
-      }
-    },
-    {
-      "category": "LASER",
       "query_product": "레이저수술기",
       "permit_date": "20110823",
       "permit_no": "",
@@ -19887,28 +19711,6 @@
         "MNFT_CLNT_NM": "Candela Corporation",
         "MANUF_NM": "U.S.R. Electronics Systems(1987) Ltd.",
         "CHG_DT": "2024-11-08"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20110726",
-      "permit_no": "",
-      "product": "기타레이저수술기",
-      "company": "원텍(주)",
-      "raw": {
-        "ENTRPS": "원텍(주)",
-        "PRDUCT": "기타레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-827 호",
-        "PRMISN_DT": "20110726",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011003733",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "원텍(주)",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-12-16"
       }
     },
     {
@@ -20679,28 +20481,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2022-09-27"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "탄산가스레이저수술기",
-      "permit_date": "20110221",
-      "permit_no": "",
-      "product": "탄산가스레이저수술기",
-      "company": "(주)은성글로벌",
-      "raw": {
-        "ENTRPS": "(주)은성글로벌",
-        "PRDUCT": "탄산가스레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-165 호",
-        "PRMISN_DT": "20110221",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011000777",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-12-16"
       }
     },
     {
