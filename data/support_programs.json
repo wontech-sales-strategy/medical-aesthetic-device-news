@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:32",
+  "updated_at": "2026-12-30 07:42",
   "source": "기업마당 지원사업 공고 (중소벤처기업부, 공공데이터포털 오픈API)",
   "note": "의료기기·미용·헬스케어 관련 또는 의료기기 관련 기관의 수출·해외진출 사업 · 신청기간 지난 공고 제외 · 지원대상은 공고 원문 확인",
   "items": [
@@ -106,6 +106,23 @@
       "elig": "대상 확인"
     },
     {
+      "id": "PBLN_000000000128567",
+      "title": "2027년 말레이시아 쿠알라룸푸르 의료기기 전시회 (WHX Kuala Lumpur 2027) 한국관 참가기업 모집 공고",
+      "org": "산업통상부",
+      "exec": "대한무역투자진흥공사",
+      "period": "2026-12-28 ~ 2027-01-18",
+      "start": "2026-12-28",
+      "end": "2027-01-18",
+      "target": "중소기업",
+      "category": "수출",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128567",
+      "posted": "2026-12-29",
+      "export": true,
+      "kotra": true,
+      "med_org": false,
+      "elig": "대상 확인"
+    },
+    {
       "id": "PBLN_000000000128542",
       "title": "2027년 1차 식품의약품안전처 출연연구개발사업 신규과제 통합 공고",
       "org": "식품의약품안전처",
@@ -134,6 +151,23 @@
       "category": "기술",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128375",
       "posted": "2026-12-14",
+      "export": true,
+      "kotra": false,
+      "med_org": true,
+      "elig": "대상 확인"
+    },
+    {
+      "id": "PBLN_000000000128577",
+      "title": "2027년 혁신의료기기 시범보급 지원사업 모집 공고",
+      "org": "보건복지부",
+      "exec": "한국보건산업진흥원",
+      "period": "2026-12-28 ~ 2027-02-05",
+      "start": "2026-12-28",
+      "end": "2027-02-05",
+      "target": "중소기업",
+      "category": "기술",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128577",
+      "posted": "2026-12-29",
       "export": true,
       "kotra": false,
       "med_org": true,
@@ -271,23 +305,6 @@
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126213",
       "posted": "2026-09-07",
       "export": true,
-      "kotra": false,
-      "med_org": false,
-      "elig": "대상 확인"
-    },
-    {
-      "id": "PBLN_000000000121718",
-      "title": "2026년 디지털트윈 플랫폼 활용 수요기업 모집 수정 공고(디지털트윈 융합 의료혁신 선도사업)",
-      "org": "과학기술정보통신부",
-      "exec": "강원테크노파크",
-      "period": "상시 접수",
-      "start": "",
-      "end": "",
-      "target": "중소기업",
-      "category": "경영",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121718",
-      "posted": "2026-05-07",
-      "export": false,
       "kotra": false,
       "med_org": false,
       "elig": "대상 확인"
