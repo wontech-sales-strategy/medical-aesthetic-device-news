@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 20:51",
+  "updated": "2026-12-30 12:16",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,45 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "주요사항보고서(자기전환사채만기전취득결정)",
+      "type": "자금",
+      "important": true,
+      "date": "20261224",
+      "filer": "라메디텍",
+      "rcept_no": "20261224000563",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000563",
+      "is_new": false,
+      "found": "2026-12-25"
+    },
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "type": "기타",
+      "important": false,
+      "date": "20261217",
+      "filer": "라메디텍",
+      "rcept_no": "20261217900168",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900168",
+      "is_new": false,
+      "found": "2026-12-17"
+    },
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+      "type": "기타",
+      "important": false,
+      "date": "20261216",
+      "filer": "코스닥시장본부",
+      "rcept_no": "20261216901817",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901817",
+      "is_new": false,
+      "found": "2026-12-16"
+    },
     {
       "company": "클래시스",
       "own": false,
@@ -787,71 +826,6 @@
       "filer": "클래시스",
       "rcept_no": "20260715000529",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260715000529",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "최대주주변경을수반하는주식담보제공계약체결",
-      "type": "지배구조",
-      "important": true,
-      "date": "20260626",
-      "filer": "클래시스",
-      "rcept_no": "20260626900920",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626900920",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "최대주주변경을수반하는주식담보제공계약체결",
-      "type": "지배구조",
-      "important": true,
-      "date": "20260626",
-      "filer": "클래시스",
-      "rcept_no": "20260626900913",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626900913",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "최대주주변경을수반하는주식담보제공계약체결",
-      "type": "지배구조",
-      "important": true,
-      "date": "20260626",
-      "filer": "클래시스",
-      "rcept_no": "20260626900906",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260626900906",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "클래시스",
-      "own": false,
-      "title": "기업설명회(IR)개최",
-      "type": "참고",
-      "important": false,
-      "date": "20260624",
-      "filer": "클래시스",
-      "rcept_no": "20260624900416",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260624900416",
-      "is_new": false,
-      "found": "2026-11-11"
-    },
-    {
-      "company": "라메디텍",
-      "own": false,
-      "title": "주식등의대량보유상황보고서(일반)",
-      "type": "참고",
-      "important": false,
-      "date": "20260624",
-      "filer": "최종석",
-      "rcept_no": "20260624000286",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260624000286",
       "is_new": false,
       "found": "2026-11-11"
     }

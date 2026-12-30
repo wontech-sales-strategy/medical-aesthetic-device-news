@@ -570,7 +570,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "Lumenis Ltd.",
-        "CHG_DT": "2025-11-11"
+        "CHG_DT": "2026-12-10"
       }
     },
     {
@@ -1142,7 +1142,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "Carl Zeiss Meditec AG",
         "MANUF_NM": "Carl Zeiss Meditec AG",
-        "CHG_DT": "2026-06-22"
+        "CHG_DT": "2026-12-04"
       }
     },
     {
@@ -1312,13 +1312,13 @@
         "PRMISN_STTEMNT": "1",
         "PRDUCT_PRMISN_NO": "제허 22-752 호",
         "PRMISN_DT": "20221109",
-        "RTRCN_DSCTN_DIVS_CD": "",
+        "RTRCN_DSCTN_DIVS_CD": "1",
         "RTRCN_DSCTN_DT": "",
         "MDEQ_PRDLST_SN": "2022005691",
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-05-15"
+        "CHG_DT": "2026-12-10"
       }
     },
     {
@@ -1583,28 +1583,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2025-06-26"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20220831",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 22-587 호",
-        "PRMISN_DT": "20220831",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022004446",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-05-26"
       }
     },
     {
@@ -2066,7 +2044,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -2132,29 +2110,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20220217",
-      "permit_no": "",
-      "product": "반도체레이저수술기",
-      "company": "한국싱클레어 유한회사",
-      "raw": {
-        "ENTRPS": "한국싱클레어 유한회사",
-        "PRDUCT": "반도체레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 22-31 호",
-        "PRMISN_DT": "20220217",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000746",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "High Technology Products, S.L.U",
-        "MANUF_NM": "Cocoon Medical International, Ltd.",
-        "CHG_DT": "2026-11-25"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -2180,28 +2136,6 @@
       }
     },
     {
-      "category": "LASER",
-      "query_product": "엔디야그레이저수술기",
-      "permit_date": "20220215",
-      "permit_no": "",
-      "product": "엔디야그레이저수술기",
-      "company": "(주)에코라",
-      "raw": {
-        "ENTRPS": "(주)에코라",
-        "PRDUCT": "엔디야그레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 22-27 호",
-        "PRMISN_DT": "20220215",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000734",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "Quanta System S.p.A.",
-        "CHG_DT": "2025-12-08"
-      }
-    },
-    {
       "category": "RF",
       "query_product": "범용전기수술기",
       "permit_date": "20220210",
@@ -2221,28 +2155,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2024-05-20"
-      }
-    },
-    {
-      "category": "RF",
-      "query_product": "범용전기수술기",
-      "permit_date": "20220208",
-      "permit_no": "",
-      "product": "범용전기수술기",
-      "company": "(주)메드로메디칼디비젼",
-      "raw": {
-        "ENTRPS": "(주)메드로메디칼디비젼",
-        "PRDUCT": "범용전기수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 22-79 호",
-        "PRMISN_DT": "20220208",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000568",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-11-25"
       }
     },
     {
@@ -2287,28 +2199,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2024-04-09"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "엔디야그레이저수술기",
-      "permit_date": "20220118",
-      "permit_no": "",
-      "product": "엔디야그레이저수술기",
-      "company": "(주)스타로닉",
-      "raw": {
-        "ENTRPS": "(주)스타로닉",
-        "PRDUCT": "엔디야그레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 22-12 호",
-        "PRMISN_DT": "20220118",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2022000287",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "HLS Hypertech Laser Systems GmbH",
-        "CHG_DT": "2026-11-19"
       }
     },
     {
@@ -2994,28 +2884,6 @@
       }
     },
     {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20210223",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 21-142 호",
-        "PRMISN_DT": "20210223",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2021000919",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2021-12-30"
-      }
-    },
-    {
       "category": "RF",
       "query_product": "범용전기수술기",
       "permit_date": "20210216",
@@ -3101,28 +2969,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2026-05-18"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20201218",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 20-1110 호",
-        "PRMISN_DT": "20201218",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2020007918",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2025-02-12"
       }
     },
     {
@@ -3804,7 +3650,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -4332,7 +4178,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "(주)클래시스",
         "MANUF_NM": "(주)엔슨",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -4376,7 +4222,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -4640,7 +4486,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -4750,7 +4596,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-12-04"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -5586,7 +5432,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -7302,7 +7148,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -7412,7 +7258,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2025-04-15"
+        "CHG_DT": "2026-12-15"
       }
     },
     {
@@ -7478,7 +7324,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -7852,7 +7698,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -8226,7 +8072,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -9458,7 +9304,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -10140,7 +9986,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -10404,7 +10250,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2022-08-10"
+        "CHG_DT": "2026-12-10"
       }
     },
     {
@@ -10449,50 +10295,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2025-01-07"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20160603",
-      "permit_no": "",
-      "product": "기타레이저수술기",
-      "company": "에이엘티",
-      "raw": {
-        "ENTRPS": "에이엘티",
-        "PRDUCT": "기타레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 16-301 호",
-        "PRMISN_DT": "20160603",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2016002948",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "Asclepion Laser Technologies GmbH",
-        "CHG_DT": "2019-06-12"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20160603",
-      "permit_no": "",
-      "product": "루비레이저수술기",
-      "company": "에이엘티",
-      "raw": {
-        "ENTRPS": "에이엘티",
-        "PRDUCT": "루비레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 16-302 호",
-        "PRMISN_DT": "20160603",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2016002949",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "Asclepion Laser Technologies GmbH",
-        "CHG_DT": "2019-06-12"
       }
     },
     {
@@ -10580,7 +10382,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -11394,7 +11196,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -11856,7 +11658,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-12-04"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -12011,28 +11813,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2023-10-23"
-      }
-    },
-    {
-      "category": "RF",
-      "query_product": "범용전기수술기",
-      "permit_date": "20150904",
-      "permit_no": "",
-      "product": "범용전기수술기",
-      "company": "한국스트라이커(주)",
-      "raw": {
-        "ENTRPS": "한국스트라이커(주)",
-        "PRDUCT": "범용전기수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 15-1483 호",
-        "PRMISN_DT": "20150904",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2015006612",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "STRYKER ENDOSCOPY",
-        "CHG_DT": "2021-02-18"
       }
     },
     {
@@ -12956,7 +12736,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-12-04"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -13132,7 +12912,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -13572,7 +13352,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -13682,7 +13462,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2023-09-22"
+        "CHG_DT": "2026-12-16"
       }
     },
     {
@@ -14716,7 +14496,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-12-04"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -14810,28 +14590,6 @@
     {
       "category": "HIFU",
       "query_product": "집속형초음파자극시스템",
-      "permit_date": "20140512",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)제이시스메디칼",
-      "raw": {
-        "ENTRPS": "(주)제이시스메디칼",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 14-1012 호",
-        "PRMISN_DT": "20140512",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2014005409",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2025-08-08"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
       "permit_date": "20140501",
       "permit_no": "",
       "product": "집속형초음파자극시스템",
@@ -14892,7 +14650,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "Carl Zeiss Meditec AG",
         "MANUF_NM": "Carl Zeiss Meditec AG",
-        "CHG_DT": "2021-09-27"
+        "CHG_DT": "2026-12-22"
       }
     },
     {
@@ -14980,7 +14738,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -15046,7 +14804,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -15090,7 +14848,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "Quanta System S.p.A.",
-        "CHG_DT": "2016-11-24"
+        "CHG_DT": "2026-12-10"
       }
     },
     {
@@ -15201,28 +14959,6 @@
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
         "CHG_DT": "2014-03-19"
-      }
-    },
-    {
-      "category": "RF",
-      "query_product": "범용전기수술기",
-      "permit_date": "20140303",
-      "permit_no": "",
-      "product": "범용전기수술기",
-      "company": "메디우스아이앤티",
-      "raw": {
-        "ENTRPS": "메디우스아이앤티",
-        "PRDUCT": "범용전기수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 14-1119 호",
-        "PRMISN_DT": "20140303",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2014002958",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "EndyMed Medical Ltd.",
-        "MANUF_NM": "I.Sherman Electronic Packaging Ltd.",
-        "CHG_DT": "2026-11-03"
       }
     },
     {
@@ -17444,7 +17180,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "Depuy Mitek a Johnson & Johnson Company",
         "MANUF_NM": "Gyrus Medical Ltd.",
-        "CHG_DT": "2022-05-23"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -19847,50 +19583,6 @@
     },
     {
       "category": "LASER",
-      "query_product": "엔디야그레이저수술기",
-      "permit_date": "20110915",
-      "permit_no": "",
-      "product": "엔디야그레이저수술기",
-      "company": "원텍(주)",
-      "raw": {
-        "ENTRPS": "원텍(주)",
-        "PRDUCT": "엔디야그레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-1003 호",
-        "PRMISN_DT": "20110915",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011004565",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "원텍(주)",
-        "MANUF_NM": "",
-        "CHG_DT": "2018-04-20"
-      }
-    },
-    {
-      "category": "HIFU",
-      "query_product": "집속형초음파자극시스템",
-      "permit_date": "20110829",
-      "permit_no": "",
-      "product": "집속형초음파자극시스템",
-      "company": "(주)하이로닉",
-      "raw": {
-        "ENTRPS": "(주)하이로닉",
-        "PRDUCT": "집속형초음파자극시스템",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-946 호",
-        "PRMISN_DT": "20110829",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011004326",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2026-11-09"
-      }
-    },
-    {
-      "category": "LASER",
       "query_product": "레이저수술기",
       "permit_date": "20110823",
       "permit_no": "",
@@ -19974,7 +19666,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -20019,28 +19711,6 @@
         "MNFT_CLNT_NM": "Candela Corporation",
         "MANUF_NM": "U.S.R. Electronics Systems(1987) Ltd.",
         "CHG_DT": "2024-11-08"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20110726",
-      "permit_no": "",
-      "product": "기타레이저수술기",
-      "company": "원텍(주)",
-      "raw": {
-        "ENTRPS": "원텍(주)",
-        "PRDUCT": "기타레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-827 호",
-        "PRMISN_DT": "20110726",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011003733",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "원텍(주)",
-        "MANUF_NM": "",
-        "CHG_DT": "2023-04-05"
       }
     },
     {
@@ -20397,28 +20067,6 @@
     },
     {
       "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20110525",
-      "permit_no": "",
-      "product": "기타레이저수술기",
-      "company": "(주)루트로닉",
-      "raw": {
-        "ENTRPS": "(주)루트로닉",
-        "PRDUCT": "기타레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-575 호",
-        "PRMISN_DT": "20110525",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011002489",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2019-08-26"
-      }
-    },
-    {
-      "category": "LASER",
       "query_product": "엔디야그레이저수술기",
       "permit_date": "20110516",
       "permit_no": "",
@@ -20480,7 +20128,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-12-02"
+        "CHG_DT": "2026-12-11"
       }
     },
     {
@@ -20552,28 +20200,6 @@
     {
       "category": "LASER",
       "query_product": "레이저수술기",
-      "permit_date": "20110429",
-      "permit_no": "",
-      "product": "기타안과용레이저수술기",
-      "company": "한국알콘(주)",
-      "raw": {
-        "ENTRPS": "한국알콘(주)",
-        "PRDUCT": "기타안과용레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 11-491 호",
-        "PRMISN_DT": "20110429",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011002061",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "Alcon Laboratories, Inc.",
-        "MANUF_NM": "WaveLight GmbH.",
-        "CHG_DT": "2026-12-02"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
       "permit_date": "20110425",
       "permit_no": "",
       "product": "반도체레이저수술기",
@@ -20612,29 +20238,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "IRIDEX Corporation",
         "MANUF_NM": "Gener8, LLC",
-        "CHG_DT": "2025-09-11"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "레이저수술기",
-      "permit_date": "20110422",
-      "permit_no": "",
-      "product": "안과용반도체레이저수술기",
-      "company": "한국알콘(주)",
-      "raw": {
-        "ENTRPS": "한국알콘(주)",
-        "PRDUCT": "안과용반도체레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 11-469 호",
-        "PRMISN_DT": "20110422",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011001935",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "Alcon Laboratories, Inc.",
-        "MANUF_NM": "WaveLight GmbH.",
-        "CHG_DT": "2026-12-02"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -20881,28 +20485,6 @@
     },
     {
       "category": "LASER",
-      "query_product": "탄산가스레이저수술기",
-      "permit_date": "20110221",
-      "permit_no": "",
-      "product": "탄산가스레이저수술기",
-      "company": "(주)은성글로벌",
-      "raw": {
-        "ENTRPS": "(주)은성글로벌",
-        "PRDUCT": "탄산가스레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "제허 11-165 호",
-        "PRMISN_DT": "20110221",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2011000777",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "",
-        "MANUF_NM": "",
-        "CHG_DT": "2023-06-29"
-      }
-    },
-    {
-      "category": "LASER",
       "query_product": "레이저수술기",
       "permit_date": "20110208",
       "permit_no": "",
@@ -21075,28 +20657,6 @@
         "MNFT_CLNT_NM": "PromoItalia Group S.p.A",
         "MANUF_NM": "",
         "CHG_DT": "2012-03-28"
-      }
-    },
-    {
-      "category": "LASER",
-      "query_product": "탄산가스레이저수술기",
-      "permit_date": "20101112",
-      "permit_no": "",
-      "product": "탄산가스레이저수술기",
-      "company": "루메니스비코리아 유한회사",
-      "raw": {
-        "ENTRPS": "루메니스비코리아 유한회사",
-        "PRDUCT": "탄산가스레이저수술기",
-        "PRMISN_STTEMNT": "1",
-        "PRDUCT_PRMISN_NO": "수허 10-1225 호",
-        "PRMISN_DT": "20101112",
-        "RTRCN_DSCTN_DIVS_CD": "",
-        "RTRCN_DSCTN_DT": "",
-        "MDEQ_PRDLST_SN": "2010006388",
-        "TRCK_MNG_TRGT_YN": "N",
-        "MNFT_CLNT_NM": "Lumenis Be Ltd.",
-        "MANUF_NM": "Tamuz F.T.K. Solutions Ltd.",
-        "CHG_DT": "2023-11-29"
       }
     },
     {
@@ -22306,7 +21866,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -22570,7 +22130,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
@@ -22790,7 +22350,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "Ulthera, Inc.",
         "MANUF_NM": "Jabil Inc.",
-        "CHG_DT": "2026-10-26"
+        "CHG_DT": "2026-12-29"
       }
     },
     {
@@ -23846,7 +23406,7 @@
         "TRCK_MNG_TRGT_YN": "N",
         "MNFT_CLNT_NM": "",
         "MANUF_NM": "",
-        "CHG_DT": "2026-11-20"
+        "CHG_DT": "2026-12-28"
       }
     },
     {
