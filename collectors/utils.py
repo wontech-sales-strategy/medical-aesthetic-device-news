@@ -10,6 +10,11 @@ from email.utils import parsedate_to_datetime
 
 import yaml
 
+try:
+    from country_infer import fix_country
+except ImportError:  # collectors 폴더 밖에서 불러올 때
+    from collectors.country_infer import fix_country
+
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG_PATH = os.path.join(BASE_DIR, "config.yaml")
 DATA_PATH = os.path.join(BASE_DIR, "data", "news.json")
@@ -211,6 +216,8 @@ def retag(item, cfg):
     item["segments"] = classify_segments(text, cfg)
     item["own_brand_mentions"] = mentions["own_company_mentions"] + mentions["own_product_mentions"]
     item["competitor_mentions"] = mentions["competitor_company_mentions"] + mentions["competitor_product_mentions"]
+    # 해외 기사: 검색한 국가판이 아니라 기사 내용·매체 기준으로 국가 표시 (country_infer.py)
+    fix_country(item)
     return item
 
 
