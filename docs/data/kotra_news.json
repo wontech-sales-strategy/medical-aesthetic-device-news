@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:53",
+  "updated_at": "2026-12-31 07:43",
   "source": "KOTRA 해외시장뉴스 (공공데이터포털 오픈API)",
   "note": "의료바이오·생활소비재 분야 중 미용의료기기·피부·에스테틱·수술용 레이저 관련 글 · 본문은 KOTRA 원문 링크에서 확인",
   "items": [
@@ -67,28 +67,6 @@
       "found": "2026-12-15"
     },
     {
-      "id": "245597",
-      "title": "중국에서 다시 선택받는 법, 제품에 서비스와 교육을 더하다",
-      "country": "중국",
-      "region": "아시아",
-      "office": "정저우무역관",
-      "date": "2026-12-09",
-      "type": "트렌드",
-      "industry": "생활소비재,의료바이오,산업일반",
-      "industry_cd": "I001198,I001206,I001307",
-      "keywords": [
-        "중국 시장",
-        "제품",
-        "서비스",
-        "교육",
-        "감동",
-        "수용도"
-      ],
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245597",
-      "license": "4유형",
-      "found": "2026-12-30"
-    },
-    {
       "id": "245528",
       "title": "이스라엘 바이어 미팅서 들어본 한국 소비재·헬스케어 시장 반응",
       "country": "이스라엘",
@@ -108,25 +86,6 @@
       "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245528",
       "license": "4유형",
       "found": "2026-12-15"
-    },
-    {
-      "id": "245515",
-      "title": "카타르 바이오테크 산업…정밀의료와 연구개발을 중심으로 성장",
-      "country": "카타르",
-      "region": "중동",
-      "office": "도하무역관",
-      "date": "2026-12-09",
-      "type": "트렌드",
-      "industry": "의료바이오",
-      "industry_cd": "I001206",
-      "keywords": [
-        "바이오",
-        "의료",
-        "투자"
-      ],
-      "url": "https://dream.kotra.or.kr/user/extra/kotranews/bbs/linkView/jsp/Page.do?dataIdx=245515",
-      "license": "4유형",
-      "found": "2026-12-30"
     },
     {
       "id": "245492",

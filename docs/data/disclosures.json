@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 17:53",
+  "updated": "2026-12-31 07:43",
   "source": "금융감독원 전자공시시스템(DART) 오픈API",
   "companies": [
     "클래시스",
@@ -10,6 +10,19 @@
     "비올"
   ],
   "items": [
+    {
+      "company": "라메디텍",
+      "own": false,
+      "title": "기타시장안내 (코스닥시장 상장규정 개정에 따른 경과조치 안내)",
+      "type": "기타",
+      "important": false,
+      "date": "20261230",
+      "filer": "코스닥시장본부",
+      "rcept_no": "20261230901359",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901359",
+      "is_new": true,
+      "found": "2026-12-31"
+    },
     {
       "company": "라메디텍",
       "own": false,
